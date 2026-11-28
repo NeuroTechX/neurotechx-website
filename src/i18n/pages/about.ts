@@ -26,7 +26,7 @@ export default bilingual(
         period: '2015',
         title: 'La fondation à Montréal',
         paragraphs: [
-          "NeuroTechX est née à Montréal en 2015, à partir de Société BCI Montréal. L'atelier pratique d'introduction aux ICM créé par BCI Montréal au District 3 en mai 2015 (Raymundo Cassani et Hubert Banville) est conservé sur notre GitHub — ses versions historiques de 2015 à 2018 sont archivées par étiquettes Git aux côtés de la trousse modernisée destinée aux sections et aux clubs étudiants.",
+          "NeuroTechX est née à Montréal en 2015, à partir de Société BCI Montréal. L'atelier pratique d'introduction aux ICM créé par BCI Montréal au District 3 en mai 2015 (Raymundo Cassani et Hubert Banville) est conservé sur notre GitHub. Ses versions historiques de 2015 à 2018 sont archivées par étiquettes Git aux côtés de la trousse modernisée destinée aux sections et aux clubs étudiants.",
           "Dès le départ, l'idée était simple : un endroit où des gens de la recherche, du génie et du design apprennent la neurotechnologie en la construisant ensemble.",
         ],
         links: [{ label: "Trousse d'atelier ICM (depuis 2015)", href: 'https://github.com/NeuroTechX/bci-workshop' }],

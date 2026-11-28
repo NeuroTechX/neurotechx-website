@@ -91,7 +91,7 @@ export default bilingual(
       name: 'bci-workshop (v2.0)',
       description:
         "Trousse d'atelier pratique ICM de 2,5 h pour les sections locales et les clubs étudiants : simulation LSL sans casque, 18+ cartes EEG, neurofeedback alpha, pyRiemann et Timeflux.",
-      topics: ['Atelier', 'LSL', 'pyRiemann', 'Chapitres'],
+      topics: ['Atelier', 'LSL', 'pyRiemann', 'Sections'],
       kind: 'Python · Trousse éducative',
     },
     timeflux: {
