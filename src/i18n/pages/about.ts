@@ -160,6 +160,7 @@ export default bilingual(
         links: [
           { label: 'Le hackathon de 2022 (archive)', href: 'https://web.archive.org/web/20240129163529/https://neurotechx.com/hackathon2022/' },
           { label: 'Le défi sur l’âge du cerveau', href: 'https://tailor-network.eu/brain-age-prediction-challenge/' },
+          { label: 'Leçon : âge cérébral M/EEG', href: '/learn/brain-age-and-biomarkers' },
           { label: 'Le hackathon de 2023 (archive)', href: 'https://web.archive.org/web/20240129173541/https://neurotechx.com/hackathon2023/' },
           { label: 'Global NeuroHack 2026', href: 'https://global-neurohack.github.io/' },
           { label: 'Les prochains événements', href: '/events' },
@@ -399,6 +400,7 @@ export default bilingual(
         links: [
           { label: 'The 2022 hackathon (archive)', href: 'https://web.archive.org/web/20240129163529/https://neurotechx.com/hackathon2022/' },
           { label: 'The brain-age challenge', href: 'https://tailor-network.eu/brain-age-prediction-challenge/' },
+          { label: 'Lesson: M/EEG brain age', href: '/learn/brain-age-and-biomarkers' },
           { label: 'The 2023 hackathon (archive)', href: 'https://web.archive.org/web/20240129173541/https://neurotechx.com/hackathon2023/' },
           { label: 'Global NeuroHack 2026', href: 'https://global-neurohack.github.io/' },
           { label: 'Upcoming events', href: '/events' },
