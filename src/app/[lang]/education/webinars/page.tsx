@@ -62,22 +62,23 @@ export default async function WebinarsPage({ params }: PageProps<'/[lang]/educat
 
             <section className="mb-16">
                 <h2 className="text-2xl font-bold mb-8 flex items-center gap-2 border-b pb-2">
-                    <Play className="text-neuro-accent" size={24} /> {t.seriesTitle}
+                    <Building2 className="text-neuro-accent" size={24} /> {t.partnersTitle}
                 </h2>
                 <div className={styles.grid}>
-                    {webinarVideos.map((video) => (
-                        <VideoCard key={video.id} video={video} lang={lang} watch={t.watch} />
+                    {companyVideos.map((video) => (
+                        <VideoCard key={`${video.id}-${video.channelTitle}`} video={video} lang={lang} watch={t.watch} />
                     ))}
                 </div>
             </section>
 
             <section>
                 <h2 className="text-2xl font-bold mb-8 flex items-center gap-2 border-b pb-2">
-                    <Building2 className="text-neuro-accent" size={24} /> {t.partnersTitle}
+                    <Play className="text-neuro-accent" size={24} /> {t.seriesTitle}
                 </h2>
+                <p className="text-muted-foreground max-w-3xl -mt-4 mb-8">{t.seriesNote}</p>
                 <div className={styles.grid}>
-                    {companyVideos.map((video) => (
-                        <VideoCard key={`${video.id}-${video.channelTitle}`} video={video} lang={lang} watch={t.watch} />
+                    {webinarVideos.map((video) => (
+                        <VideoCard key={video.id} video={video} lang={lang} watch={t.watch} />
                     ))}
                 </div>
             </section>
