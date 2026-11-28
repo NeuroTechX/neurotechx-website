@@ -59,6 +59,7 @@ function footerSections(t: Dictionary['footer']) {
                 { name: l.funding, href: '/funding' },
                 { name: l.jobs, href: '/jobs' },
                 { name: l.ecosystem, href: '/ecosystem' },
+                { name: l.compute, href: '/compute' },
                 { name: l.guide, href: '/guide' },
                 { name: l.handbook, href: '/handbook' },
             ],
@@ -68,6 +69,7 @@ function footerSections(t: Dictionary['footer']) {
             links: [
                 { name: l.about, href: '/about' },
                 { name: l.events, href: '/events' },
+                { name: l.news, href: '/news' },
                 { name: l.projects, href: '/projects' },
                 { name: l.transparency, href: '/transparency' },
             ],
