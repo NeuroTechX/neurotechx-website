@@ -5,6 +5,7 @@ import { fetchFeeds, REPORTS_FEEDS } from '@/lib/rss';
 import type { FeedConfig, NewsItem } from '@/lib/types';
 import PageHeader from '@/components/PageHeader';
 import { publications } from '@/data/publications';
+import { podcasts } from '@/data/podcasts';
 import { formatDistanceToNow } from 'date-fns';
 import { fr as frLocale } from 'date-fns/locale';
 import { alternatesFor, pageLocale, type Locale } from '@/i18n';
@@ -114,6 +115,28 @@ export default async function ReportsPage({ params }: PageProps<'/[lang]/reports
                         </article>
                         );
                     })}
+                </div>
+            </section>
+
+            <section className="mb-14">
+                <h2 className="mb-2 text-2xl font-bold">{t.listenTitle}</h2>
+                <p className="mb-6 max-w-3xl text-muted-foreground">{t.listenBody}</p>
+                <div className="grid gap-6 md:grid-cols-2">
+                    {podcasts.map((p) => (
+                        <article key={p.name} className="flex flex-col rounded-xl border border-[var(--border)] bg-[var(--surface-1)] p-6">
+                            <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-neuro-accent">{p.by}</p>
+                            <h3 className="mb-2 text-lg font-bold">{p.name}</h3>
+                            <p className="flex-1 text-sm text-muted-foreground">{lang === 'fr' ? p.fr : p.about}</p>
+                            <a
+                                href={p.href}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-neuro-accent hover:underline"
+                            >
+                                {t.listenCta} <ArrowUpRight width={15} height={15} />
+                            </a>
+                        </article>
+                    ))}
                 </div>
             </section>
 
