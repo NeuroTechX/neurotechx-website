@@ -216,6 +216,31 @@ export default async function ProjectsPage({ params }: PageProps<'/[lang]/projec
                         </div>
                     </div>
 
+                    {/* dl-eeg-playground */}
+                    <div className={`${styles.card} ${styles.featured}`}>
+                        <div className={styles.cardHeader}>
+                            <div className={styles.repoOwner}>
+                                <div className={`${styles.avatar} bg-cyan-100 text-cyan-800 flex items-center justify-center`}>NX</div>
+                                <span>NeuroTechX</span>
+                            </div>
+                        </div>
+                        <h3 className={styles.repoName}>
+                            <a href="https://github.com/NeuroTechX/dl-eeg-playground" target="_blank" rel="noopener noreferrer">{t.dlPlayground.name}</a>
+                        </h3>
+                        <p className={styles.description}>
+                            {t.dlPlayground.description}
+                        </p>
+                        <div className={styles.topics}>
+                            {t.dlPlayground.topics.map((topic) => <span key={topic} className={styles.topic}>{topic}</span>)}
+                        </div>
+                        <div className={styles.cardFooter}>
+                            <span className={styles.language}>{t.dlPlayground.kind}</span>
+                            <a href="https://github.com/NeuroTechX/dl-eeg-playground" target="_blank" rel="noopener noreferrer" className={styles.link}>
+                                {t.viewCode} <ExternalLink size={14} />
+                            </a>
+                        </div>
+                    </div>
+
                     {/* Timeflux */}
                     <div className={`${styles.card} ${styles.featured}`}>
                         <div className={styles.cardHeader}>
@@ -392,6 +417,33 @@ export default async function ProjectsPage({ params }: PageProps<'/[lang]/projec
                             <span className={styles.language}>{t.dleeg.kind}</span>
                             <a href="https://github.com/NeuroTechX/ComputationalReviewDLEEG" target="_blank" rel="noopener noreferrer" className={styles.link}>
                                 {t.viewCode} <ExternalLink size={14} />
+                            </a>
+                        </div>
+                    </div>
+
+                    {/* M/EEG Brain-Age Benchmark (Inria / Roche) */}
+                    <div className={styles.card}>
+                        <div className={styles.cardHeader}>
+                            <div className={styles.repoOwner}>
+                                <div className={`${styles.avatar} bg-teal-100 text-teal-800 flex items-center justify-center`}>BA</div>
+                                <span>Inria · Roche</span>
+                            </div>
+                        </div>
+                        <h3 className={styles.repoName}>
+                            <a href="https://meeg-ml-benchmarks.github.io/brain-age-benchmark-paper/" target="_blank" rel="noopener noreferrer">{t.brainAge.name}</a>
+                        </h3>
+                        <p className={styles.description}>
+                            {t.brainAge.description}
+                        </p>
+                        <div className={styles.topics}>
+                            {t.brainAge.topics.map((topic) => <span key={topic} className={styles.topic}>{topic}</span>)}
+                        </div>
+                        <div className={styles.cardFooter}>
+                            <Link href="/learn/brain-age-and-biomarkers" className={styles.link}>
+                                {t.brainAge.lesson} <ArrowRight size={14} />
+                            </Link>
+                            <a href="https://meeg-ml-benchmarks.github.io/brain-age-benchmark-paper/" target="_blank" rel="noopener noreferrer" className={styles.link}>
+                                {t.visitWebsite} <ExternalLink size={14} />
                             </a>
                         </div>
                     </div>

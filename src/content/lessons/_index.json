@@ -98,6 +98,15 @@
       }
     },
     {
+      "slug": "brain-age-and-biomarkers",
+      "title": "Electrophysiological Brain Age and Population Biomarkers",
+      "description": "How resting-state M/EEG predicts chronological age at population scale, what covariance harmonization and clinical biomarker studies at Inria and Roche revealed, and the statistical pitfalls learned from MRI brain-age research.",
+      "fr": {
+        "title": "Âge cérébral électrophysiologique et biomarqueurs populationnels",
+        "description": "Comment la M/EEG au repos prédit l'âge chronologique à l'échelle d'une population, ce qu'ont révélé l'harmonisation par covariance et les travaux cliniques d'Inria et de Roche, et les pièges statistiques mis en évidence par l'IRM."
+      }
+    },
+    {
       "slug": "neuro-data-skills",
       "title": "Working with Open Neuro Data",
       "description": "Where to find open EEG and other brain datasets, how the BIDS format organizes them, how to load them with MNE-BIDS, and how to handle licences, privacy and reproducibility.",

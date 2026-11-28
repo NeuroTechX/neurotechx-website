@@ -108,6 +108,21 @@ export default bilingual(
       topics: ['PyTorch', 'Riemannien', 'EEG'],
       kind: 'Bibliothèque',
     },
+    dlPlayground: {
+      name: 'dl-eeg-playground (v2026)',
+      description:
+        "Bac à sable pour entraîner, comparer et auditer les modèles de fondation EEG (LaBraM, REVE, LUNA, CBraMod, BENDR) face à EEGNet, pyRiemann et SPD Learn, avec contrôle des fuites d'identité (FMScope) et analyse spectrale (WeightWatcher).",
+      topics: ['Modèles de fondation', 'Audit', 'Braindecode', 'pyRiemann'],
+      kind: 'Python · Bac à sable',
+    },
+    brainAge: {
+      name: 'Banc d’essai M/EEG sur l’âge cérébral et Coffeine',
+      description:
+        "Banc d'essai reproductible de prédiction de l'âge cérébral à partir de signaux M/EEG au repos (Engemann, Gramfort, Banville et coll., NeuroImage 2022, N > 2 500) et bibliothèque Coffeine de régression par covariance, accompagnés de notre leçon sur l'harmonisation multicentrique, les travaux à Roche et les pièges statistiques issus de l'IRM.",
+      topics: ['Âge cérébral', 'Biomarqueurs', 'Riemannien', 'Clinique'],
+      kind: 'Banc d’essai et leçon',
+      lesson: 'Lire la leçon',
+    },
   },
   {
     title: 'Open Source Projects',
@@ -212,6 +227,21 @@ export default bilingual(
         'Pure PyTorch library for geometric deep learning on Symmetric Positive Definite covariance matrices (SPDNet, TSMNet, EEGSPDNet) for neural decoding.',
       topics: ['PyTorch', 'Riemannian', 'EEG'],
       kind: 'Library',
+    },
+    dlPlayground: {
+      name: 'dl-eeg-playground (v2026)',
+      description:
+        'Hands-on sandbox to train, benchmark, and audit EEG foundation models (LaBraM, REVE, LUNA, CBraMod, BENDR) against EEGNet, pyRiemann, and SPD Learn, with FMScope identity-leakage and WeightWatcher spectral gates.',
+      topics: ['Foundation Models', 'Audit', 'Braindecode', 'pyRiemann'],
+      kind: 'Python · Sandbox',
+    },
+    brainAge: {
+      name: 'M/EEG Brain-Age Benchmark & Coffeine',
+      description:
+        'Reusable resting-state M/EEG brain-age benchmark (Engemann, Gramfort, Banville et al., NeuroImage 2022, N > 2,500) and the Coffeine covariance regression toolkit, paired with our lesson on multi-site harmonization, Roche CNS biomarker specificity, and statistical pitfalls learned from MRI.',
+      topics: ['Brain Age', 'Biomarkers', 'Riemannian', 'Clinical'],
+      kind: 'Benchmark & Lesson',
+      lesson: 'Read the lesson',
     },
   },
 );
