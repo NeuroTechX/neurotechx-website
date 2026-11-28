@@ -11,6 +11,9 @@ export default bilingual(
     whoToReadTitle: 'Qui lire',
     whoToReadBody:
       "Des infolettres et des analystes indépendants qui couvrent l'industrie de la neurotech. Abonnez-vous directement auprès d'eux.",
+    listenTitle: 'Qui écouter',
+    listenBody: "Des balados sur l'industrie et la recherche en neurotech. Écoutez-les là où vous écoutez vos balados.",
+    listenCta: 'Écouter',
     latestTitle: 'Les dernières parutions de ces publications',
     newsTitle: "Plus d'actualités de l'industrie",
     noNews: 'Rien pour le moment. Revenez bientôt.',
@@ -34,6 +37,9 @@ export default bilingual(
     whoToReadTitle: 'Who to read',
     whoToReadBody:
       'Independent newsletters and analysts covering the neurotech industry. Subscribe to them directly.',
+    listenTitle: 'Who to listen to',
+    listenBody: 'Podcasts on the neurotech industry and its research. Listen wherever you get your podcasts.',
+    listenCta: 'Listen',
     latestTitle: 'Latest from these publications',
     newsTitle: 'More industry news',
     noNews: 'No items right now. Check back soon.',
