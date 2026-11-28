@@ -118,8 +118,8 @@ export default bilingual(
     brainAge: {
       name: 'Banc d’essai M/EEG sur l’âge cérébral et Coffeine',
       description:
-        "Banc d'essai reproductible de prédiction de l'âge cérébral à partir de signaux M/EEG au repos (Engemann, Gramfort, Banville et coll., NeuroImage 2022, N > 2 500) et bibliothèque Coffeine de régression par covariance, accompagnés de notre leçon sur l'harmonisation multicentrique, les travaux à Roche et les pièges statistiques issus de l'IRM.",
-      topics: ['Âge cérébral', 'Biomarqueurs', 'Riemannien', 'Clinique'],
+        "Banc d'essai reproductible de prédiction de l'âge cérébral par M/EEG au repos (Engemann, Gramfort, Banville et coll., NeuroImage 2022) et bibliothèque Coffeine, accompagnés de notre leçon couvrant notre extension en cours aux modèles de fondation sur TDBRAIN et HBN, les travaux cliniques chez Roche et les pièges statistiques issus de l'IRM.",
+      topics: ['Âge cérébral', 'Biomarqueurs', 'Riemannien', 'Modèles de fondation'],
       kind: 'Banc d’essai et leçon',
       lesson: 'Lire la leçon',
     },
@@ -238,8 +238,8 @@ export default bilingual(
     brainAge: {
       name: 'M/EEG Brain-Age Benchmark & Coffeine',
       description:
-        'Reusable resting-state M/EEG brain-age benchmark (Engemann, Gramfort, Banville et al., NeuroImage 2022, N > 2,500) and the Coffeine covariance regression toolkit, paired with our lesson on multi-site harmonization, Roche CNS biomarker specificity, and statistical pitfalls learned from MRI.',
-      topics: ['Brain Age', 'Biomarkers', 'Riemannian', 'Clinical'],
+        'Reusable resting-state M/EEG brain-age benchmark (Engemann, Gramfort, Banville et al., NeuroImage 2022) and the Coffeine covariance toolkit, paired with our lesson covering our ongoing foundation-model benchmark extension on TDBRAIN and HBN, Roche clinical biomarker studies, and statistical pitfalls learned from MRI.',
+      topics: ['Brain Age', 'Biomarkers', 'Riemannian', 'Foundation Models'],
       kind: 'Benchmark & Lesson',
       lesson: 'Read the lesson',
     },
