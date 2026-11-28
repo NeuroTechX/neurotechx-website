@@ -21,6 +21,7 @@ export interface GitHubRepo {
 const FEATURED_PROJECTS = [
     'NeuroTechX/moabb',
     'NeuroTechX/eeg-expy',
+    'NeuroTechX/awesome-bci',
     'cbrnr/mnelab',
     'fooof-tools/specparam',
     'simnibs/simnibs',

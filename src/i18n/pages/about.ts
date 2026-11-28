@@ -105,6 +105,8 @@ export default bilingual(
         links: [
           { label: 'EEG-ExPy', href: 'https://github.com/NeuroTechX/EEG-ExPy' },
           { label: 'MOABB', href: 'https://github.com/NeuroTechX/moabb' },
+          { label: 'dl-eeg-playground', href: 'https://github.com/NeuroTechX/dl-eeg-playground' },
+          { label: 'awesome-bci', href: 'https://github.com/NeuroTechX/awesome-bci' },
           { label: "L'étude MOABB (2024)", href: 'https://arxiv.org/abs/2404.15319' },
           { label: 'La revue de Roy et coll. (2019)', href: 'https://doi.org/10.1088/1741-2552/ab260c' },
           { label: 'Contribuer aux projets', href: '/projects' },
@@ -344,6 +346,8 @@ export default bilingual(
         links: [
           { label: 'EEG-ExPy', href: 'https://github.com/NeuroTechX/EEG-ExPy' },
           { label: 'MOABB', href: 'https://github.com/NeuroTechX/moabb' },
+          { label: 'dl-eeg-playground', href: 'https://github.com/NeuroTechX/dl-eeg-playground' },
+          { label: 'awesome-bci', href: 'https://github.com/NeuroTechX/awesome-bci' },
           { label: 'The MOABB study (2024)', href: 'https://arxiv.org/abs/2404.15319' },
           { label: 'Roy et al. review (2019)', href: 'https://doi.org/10.1088/1741-2552/ab260c' },
           { label: 'Contribute to projects', href: '/projects' },

@@ -94,6 +94,13 @@ export default bilingual(
       topics: ['Atelier', 'LSL', 'pyRiemann', 'Sections'],
       kind: 'Python · Trousse éducative',
     },
+    dlPlayground: {
+      name: 'dl-eeg-playground (v2026)',
+      description:
+        "Bac à sable d'entraînement, d'évaluation et d'audit des modèles de fondation EEG (LaBraM, REVE, BENDR) face à EEGNet et pyRiemann, avec détection des fuites d'identité (FMScope) et audit spectral WeightWatcher.",
+      topics: ['Modèles de fondation', 'Audit', 'EEG', 'pyRiemann'],
+      kind: 'Python · Laboratoire ouvert',
+    },
     timeflux: {
       name: 'Timeflux',
       description:
@@ -198,6 +205,13 @@ export default bilingual(
         'Turnkey 2.5-hour hands-on BCI workshop kit for chapters and student clubs: zero-hardware LSL simulation, 18+ EEG boards, alpha neurofeedback, pyRiemann, and Timeflux.',
       topics: ['Workshop', 'LSL', 'pyRiemann', 'Chapters'],
       kind: 'Python · Workshop Kit',
+    },
+    dlPlayground: {
+      name: 'dl-eeg-playground (v2026)',
+      description:
+        'Low-friction sandbox to train, benchmark, and audit EEG foundation models (LaBraM, REVE, BENDR) against EEGNet and pyRiemann, with FMScope subject-identity leakage and WeightWatcher spectral checks.',
+      topics: ['Foundation Models', 'Audit', 'EEG', 'pyRiemann'],
+      kind: 'Python · Open Lab',
     },
     timeflux: {
       name: 'Timeflux',

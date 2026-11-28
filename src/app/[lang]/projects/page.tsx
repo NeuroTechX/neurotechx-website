@@ -50,10 +50,14 @@ function ProjectCard({ repo, featured = false, viewCode }: { repo: GitHubRepo, f
             </div>
 
             <div className={styles.cardFooter}>
-                <span className={styles.language}>
-                    <span className={styles.langColor} style={{ backgroundColor: getLanguageColor(repo.language) }}></span>
-                    {repo.language}
-                </span>
+                {repo.language ? (
+                    <span className={styles.language}>
+                        <span className={styles.langColor} style={{ backgroundColor: getLanguageColor(repo.language) }}></span>
+                        {repo.language}
+                    </span>
+                ) : (
+                    <span className={styles.language}>Markdown</span>
+                )}
                 <a href={repo.html_url} target="_blank" rel="noopener noreferrer" className={styles.link}>
                     {viewCode} <ExternalLink size={14} />
                 </a>
@@ -211,6 +215,31 @@ export default async function ProjectsPage({ params }: PageProps<'/[lang]/projec
                         <div className={styles.cardFooter}>
                             <span className={styles.language}>{t.bciWorkshop.kind}</span>
                             <a href="https://github.com/NeuroTechX/bci-workshop" target="_blank" rel="noopener noreferrer" className={styles.link}>
+                                {t.viewCode} <ExternalLink size={14} />
+                            </a>
+                        </div>
+                    </div>
+
+                    {/* dl-eeg-playground */}
+                    <div className={`${styles.card} ${styles.featured}`}>
+                        <div className={styles.cardHeader}>
+                            <div className={styles.repoOwner}>
+                                <div className={`${styles.avatar} bg-cyan-100 text-cyan-800 flex items-center justify-center`}>NX</div>
+                                <span>NeuroTechX</span>
+                            </div>
+                        </div>
+                        <h3 className={styles.repoName}>
+                            <a href="https://github.com/NeuroTechX/dl-eeg-playground" target="_blank" rel="noopener noreferrer">{t.dlPlayground.name}</a>
+                        </h3>
+                        <p className={styles.description}>
+                            {t.dlPlayground.description}
+                        </p>
+                        <div className={styles.topics}>
+                            {t.dlPlayground.topics.map((topic) => <span key={topic} className={styles.topic}>{topic}</span>)}
+                        </div>
+                        <div className={styles.cardFooter}>
+                            <span className={styles.language}>{t.dlPlayground.kind}</span>
+                            <a href="https://github.com/NeuroTechX/dl-eeg-playground" target="_blank" rel="noopener noreferrer" className={styles.link}>
                                 {t.viewCode} <ExternalLink size={14} />
                             </a>
                         </div>
