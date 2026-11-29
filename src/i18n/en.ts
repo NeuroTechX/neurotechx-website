@@ -63,8 +63,6 @@ const en: Dictionary = {
   banner: {
     badge: 'Abstracts due Jan 15',
     title: '12th International BCI Meeting',
-    details: 'Šibenik, Croatia • Jun 7–10, 2027',
-    cta: 'Learn more',
     close: 'Hide this announcement',
   },
   notTranslated: 'This page is not translated yet.',

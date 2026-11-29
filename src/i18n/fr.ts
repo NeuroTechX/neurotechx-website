@@ -65,8 +65,6 @@ const fr = {
   banner: {
     badge: 'Résumés avant le 15 janv.',
     title: '12e Rencontre internationale sur les ICM',
-    details: 'Šibenik, Croatie • 7 au 10 juin 2027',
-    cta: 'En savoir plus',
     close: 'Masquer cette annonce',
   },
   notTranslated:

@@ -72,7 +72,7 @@ function buildMenus(t: Dictionary['nav']): Menu[] {
 }
 
 // Change the id when the banner changes, so visitors who closed the old one see the new one.
-const BANNER_ID = 'bci-meeting-2027';
+const BANNER_ID = 'bci-meeting-and-fun27';
 const BANNER_EVENT = 'ntx-banner-dismissed';
 
 function bannerDismissed() {
@@ -234,17 +234,16 @@ export default function Header({ lang, t }: { lang: Locale; t: Dictionary }) {
                     <div className={styles.bannerContainer}>
                         <div className={styles.bannerContent}>
                             <span className={styles.badge}>{t.banner.badge}</span>
-                            <span className={styles.bannerTitle}>{t.banner.title}</span>
-                            <span className={styles.bannerDetails}>{t.banner.details}</span>
-                        </div>
-                        <div className={styles.bannerActions}>
                             <a href="https://bcisociety.org/bci-meeting/abstract-submission/" target="_blank" rel="noopener noreferrer" className={styles.ticketLink}>
-                                {t.banner.cta} <ArrowRight width={14} height={14} />
+                                {t.banner.title} <ArrowRight width={14} height={14} aria-hidden="true" />
                             </a>
-                            <button type="button" className={styles.bannerClose} onClick={dismissBanner} aria-label={t.banner.close}>
-                                <X width={16} height={16} />
-                            </button>
+                            <a href="https://itrusst.org/fun27/submission/" target="_blank" rel="noopener noreferrer" className={styles.ticketLink}>
+                                FUN27 <ArrowRight width={14} height={14} aria-hidden="true" />
+                            </a>
                         </div>
+                        <button type="button" className={styles.bannerClose} onClick={dismissBanner} aria-label={t.banner.close}>
+                            <X width={16} height={16} />
+                        </button>
                     </div>
                 </div>
             )}

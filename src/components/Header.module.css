@@ -226,7 +226,6 @@ nav>.joinButton {
     gap: 1rem;
     font-size: 0.875rem;
     /* text-sm */
-    flex-wrap: wrap;
 }
 
 .bannerContent {
@@ -234,6 +233,7 @@ nav>.joinButton {
     align-items: center;
     gap: 0.75rem;
     flex-wrap: wrap;
+    min-width: 0;
 }
 
 .badge {
@@ -249,19 +249,13 @@ nav>.joinButton {
     letter-spacing: 0.05em;
 }
 
-.bannerActions {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    flex-shrink: 0;
-}
-
 .bannerClose {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     width: 1.75rem;
     height: 1.75rem;
+    flex-shrink: 0;
     border-radius: 9999px;
     color: var(--muted-foreground);
     transition: color 0.2s, background-color 0.2s;
@@ -270,25 +264,6 @@ nav>.joinButton {
 .bannerClose:hover {
     color: var(--foreground);
     background-color: rgba(34, 211, 238, 0.15);
-}
-
-.bannerTitle {
-    font-weight: 700;
-    font-size: 1rem;
-    color: var(--foreground);
-}
-
-.bannerDetails {
-    color: var(--muted-foreground);
-    display: none;
-}
-
-@media (min-width: 768px) {
-    .bannerDetails {
-        display: inline;
-        border-left: 1px solid var(--border-strong);
-        padding-left: 0.75rem;
-    }
 }
 
 .ticketLink {
