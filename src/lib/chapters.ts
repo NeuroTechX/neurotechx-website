@@ -32,8 +32,8 @@ export const CHAPTERS: Chapter[] = [
   {
     name: 'NeuroTechSF', city: 'San Francisco', status: 'active', featured: true,
     note: 'One of our largest and most active chapters, anchoring the Bay Area neurotech scene.',
-    url: 'https://x.com/neurotechsf', linkLabel: '@neurotechsf', slack: '#_san-francisco',
-    fr: { note: "L'une de nos sections les plus grandes et les plus actives, pilier de la neurotech dans la région de la baie de San Francisco." },
+    url: '/chapters/san-francisco', linkLabel: 'Visit San Francisco', slack: '#_san-francisco',
+    fr: { note: "L'une de nos sections les plus grandes et les plus actives, pilier de la neurotech dans la région de la baie de San Francisco.", linkLabel: 'Voir la section de San Francisco' },
   },
   {
     name: 'NeuroNYC', city: 'New York', status: 'active', featured: true,

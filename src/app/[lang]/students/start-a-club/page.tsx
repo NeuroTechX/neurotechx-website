@@ -7,5 +7,12 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/students/s
 }
 
 export default async function StartAClubPage({ params }: PageProps<'/[lang]/students/start-a-club'>) {
-    return <DockitPage slug="student-club-onboarding" lang={await pageLocale(params)} />;
+    const lang = await pageLocale(params);
+    return (
+        <DockitPage slug="student-club-onboarding" lang={lang}>
+            <a className="mb-5 inline-block font-semibold text-neuro-accent hover:underline" href="https://github.com/NeuroTechX/ntx-student-club-site-template">
+                {lang === 'fr' ? 'Utiliser le modèle de site pour un club étudiant' : 'Use the student club website template'}
+            </a>
+        </DockitPage>
+    );
 }

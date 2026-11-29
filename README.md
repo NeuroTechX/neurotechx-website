@@ -61,3 +61,9 @@ The site is deployed on Vercel. Use a preview deployment to check both language 
 Chapter leads update the mission, community, education, networking, join, and contact sections in `NeuroTechX/neurotechslc`'s `index.md`. Add local news in `_posts/` using Jekyll's dated Markdown filename format. The .org page shows the three latest published posts as plain text.
 
 The **Sync Salt Lake City chapter** workflow opens a content pull request when the imported fields or posts change. Set the website repository's `CHAPTER_SOURCE_TOKEN` Actions secret to a credential with read-only Contents access to the private chapter repository, then run the workflow from the Actions tab to verify access. Merging the content pull request publishes the update with the next site deployment.
+
+### Chapter and student club websites
+
+Start with the [chapter template](https://github.com/NeuroTechX/ntx-chapter-site-template) or the [student club template](https://github.com/NeuroTechX/ntx-student-club-site-template). Each starter serves a standalone website from its own public `community.json`. Register a group with the .org maintainers to have its site linked or its content imported.
+
+[NeuroTechSF](https://github.com/NeuroTechX/neurotechsf-site) is the first chapter using that format. The **Sync San Francisco chapter** workflow fetches its public data and opens a content pull request when the page changes.

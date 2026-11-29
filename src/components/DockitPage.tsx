@@ -19,11 +19,12 @@ export function dockitMetadata(slug: Slug, path: string, lang: Locale): Metadata
     };
 }
 
-export default function DockitPage({ slug, lang }: { slug: Slug; lang: Locale }) {
+export default function DockitPage({ slug, lang, children }: { slug: Slug; lang: Locale; children?: React.ReactNode }) {
     const content = getDockitContent(slug, lang);
     if (!content) notFound();
     return (
         <div className="container mx-auto px-4 py-8">
+            {children}
             <DockitRenderer content={content} />
         </div>
     );

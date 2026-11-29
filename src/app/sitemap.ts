@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const base = 'https://neurotechx.org';
   const routes = [
     '', '/about', '/community', '/community/growth', '/community/chapter-guidelines',
-    '/community/start-a-chapter', '/chapters/salt-lake-city',
+    '/community/start-a-chapter', '/chapters/salt-lake-city', '/chapters/san-francisco',
     '/learn', '/education', '/education/webinars', '/education/getting-started', '/education/resources', '/primer',
     '/glossary', '/safety-and-ethics', '/learn/syllabus', '/compute',
     ...LEARN_LAB_PATHS, ...PRIMER_CHECKS.map(({ slug }) => primerCheckPath(slug)),

@@ -7,5 +7,12 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/community/
 }
 
 export default async function StartAChapterPage({ params }: PageProps<'/[lang]/community/start-a-chapter'>) {
-    return <DockitPage slug="chapter-onboarding" lang={await pageLocale(params)} />;
+    const lang = await pageLocale(params);
+    return (
+        <DockitPage slug="chapter-onboarding" lang={lang}>
+            <a className="mb-5 inline-block font-semibold text-neuro-accent hover:underline" href="https://github.com/NeuroTechX/ntx-chapter-site-template">
+                {lang === 'fr' ? 'Utiliser le modèle de site pour une section' : 'Use the chapter website template'}
+            </a>
+        </DockitPage>
+    );
 }
