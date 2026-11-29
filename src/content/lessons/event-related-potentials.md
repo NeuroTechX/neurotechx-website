@@ -6,6 +6,8 @@ sourceUrl: "https://learn.neurotechedu.com/erp/"
 ---
 *Updated November 2026: code examples updated for MNE-Python 1.13.*
 
+**Run the code:** [open the notebook in Google Colab](https://colab.research.google.com/github/NeuroTechX/neurotechx-website/blob/main/public/learn/notebooks/event-related-potentials.ipynb) or [download it](/learn/notebooks/event-related-potentials.ipynb) to run in Jupyter.
+
 ## Goals
 
 -   Readers should know which ERP to use in which situation

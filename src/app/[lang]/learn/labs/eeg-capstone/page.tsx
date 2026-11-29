@@ -3,7 +3,7 @@ import PageHeader from '@/components/PageHeader';
 import Link from '@/components/LocaleLink';
 import { alternatesFor, pageLocale } from '@/i18n';
 import { EEG_CAPSTONE_PATH, FIRST_EEG_PATH } from '@/content/learn/primer-chapters';
-import { capstoneText, CAPSTONE_NOTEBOOK } from '@/content/learn/eeg-capstone';
+import { capstoneText, CAPSTONE_COLAB, CAPSTONE_NOTEBOOK } from '@/content/learn/eeg-capstone';
 
 type Props = PageProps<'/[lang]/learn/labs/eeg-capstone'>;
 
@@ -26,7 +26,10 @@ export default async function EegCapstonePage({ params }: Props) {
                 <ol className="mb-5 grid list-decimal gap-2 pl-5 text-sm marker:text-neuro-accent sm:text-base">
                     {t.steps.map((step) => <li key={step} className="pl-1">{step}</li>)}
                 </ol>
-                <a href={CAPSTONE_NOTEBOOK} download className="inline-flex rounded-full bg-neuro-accent px-5 py-2 text-sm font-bold text-background hover:text-background hover:brightness-110">{t.download}</a>
+                <div className="flex flex-wrap gap-3">
+                    <a href={CAPSTONE_NOTEBOOK} download className="inline-flex rounded-full bg-neuro-accent px-5 py-2 text-sm font-bold text-background hover:text-background hover:brightness-110">{t.download}</a>
+                    <a href={CAPSTONE_COLAB} target="_blank" rel="noopener noreferrer" className="inline-flex rounded-full border border-[var(--border-strong)] px-5 py-2 text-sm font-bold hover:brightness-110">{t.colab}</a>
+                </div>
                 <p className="mt-2 text-sm text-muted-foreground">{t.setup}</p>
             </section>
             <details className="mt-6 rounded-lg border border-[var(--border-strong)] p-4">

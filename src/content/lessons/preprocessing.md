@@ -6,7 +6,7 @@ sourceUrl: "https://learn.neurotechedu.com/preprocessing/"
 ---
 *Updated November 2026: code examples updated for MNE-Python 1.13.*
 
-[Link to notebook](https://github.com/NeuroTechX/learn.neurotechedu.com/blob/ubc-preprocessing/scripts/preprocessing.ipynb)
+**Run the code:** [open the notebook in Google Colab](https://colab.research.google.com/github/NeuroTechX/neurotechx-website/blob/main/public/learn/notebooks/preprocessing.ipynb) or [download it](/learn/notebooks/preprocessing.ipynb) to run in Jupyter.
 
 ## 1\. What Is Preprocessing?
 
@@ -376,7 +376,7 @@ As you compile the data into epochs for further analysis, the marked segments wi
 Note that finding artifacts based on their visualization can be unreliable since it relies on observer judgement. However, there are ways to detect bad segments automatically, for example, based on the variance of the signal, the probability of the pattern of activity being seen in a particular channel, or the magnitude of voltage increases. MNE provides support for automatic epoch rejection based on the peak-to-peak amplitude: each Epoch has a *reject* dictionary that contains the channel types and the threshold amplitude values. You can set those values by creating a dictionary:
 
 ```python
-reject = dict(eeg=5e-6)  # if you have EOG, MEG or other data, you can set the thresholds for those as well
+reject = dict(eeg=300e-6)  # 300 µV; if you have EOG, MEG or other data, you can set thresholds for those as well
 ```
 
 ...passing this dictionary you created when you construct your epochs...

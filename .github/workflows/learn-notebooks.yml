@@ -1,0 +1,47 @@
+name: Learn notebooks
+
+# Runs every notebook in public/learn/notebooks from top to bottom, so a library
+# update that breaks one is caught here and not by a learner.
+on:
+  pull_request:
+    paths:
+      - 'public/learn/notebooks/**'
+      - '.github/workflows/learn-notebooks.yml'
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cache downloaded datasets
+        uses: actions/cache@v4
+        with:
+          path: ~/mne_data
+          key: learn-mne-data-v1
+      - name: Install packages
+        run: |
+          python -m pip install --upgrade pip
+          pip install mne scikit-learn matplotlib pyriemann moabb nbclient ipykernel
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Execute notebooks
+        working-directory: ${{ runner.temp }}
+        run: |
+          for notebook in "$GITHUB_WORKSPACE"/public/learn/notebooks/*.ipynb; do
+            echo "::group::$(basename "$notebook")"
+            cp "$notebook" .
+            jupyter execute "$(basename "$notebook")"
+            echo "::endgroup::"
+          done
