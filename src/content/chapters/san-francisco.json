@@ -16,11 +16,15 @@
   ],
   "links": [
     {
-      "label": "Join NeuroTechX Slack",
+      "label": "Email sf@neurotechx.com",
+      "href": "mailto:sf@neurotechx.com"
+    },
+    {
+      "label": "Join NeuroTechX Slack and find #_san-francisco",
       "href": "https://bit.ly/ntx-slack"
     },
     {
-      "label": "Follow NeuroTechSF",
+      "label": "Follow @neurotechsf on X",
       "href": "https://x.com/neurotechsf"
     },
     {
