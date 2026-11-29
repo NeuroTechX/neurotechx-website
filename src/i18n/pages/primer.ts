@@ -13,6 +13,7 @@ export default bilingual(
     freeBody:
       "NeuroTechX s'est donné pour mission de rendre le domaine de la neurotechnologie accessible à toutes et à tous. Le livre complet (en anglais) est offert gratuitement en PDF : aucun formulaire, aucune inscription.",
     printBody: "Vous préférez le papier? L'achat de l'édition imprimée soutient NeuroTechX.",
+    readOnline: 'Lire en ligne (en anglais)',
     downloadPdf: 'Télécharger le PDF',
     getPrint: "Obtenir l'édition imprimée",
     fileInfo: "PDF, 267 pages, 20 Mo. L'édition imprimée est vendue sur Amazon.",
@@ -55,6 +56,7 @@ export default bilingual(
     freeBody:
       'NeuroTechX is on a mission to make the field of neurotechnology accessible to all. The full book is free as a PDF: no form, no sign-up.',
     printBody: 'Prefer paper? Buying the print edition supports NeuroTechX.',
+    readOnline: 'Read online',
     downloadPdf: 'Download the PDF',
     getPrint: 'Get the print edition',
     fileInfo: 'PDF, 267 pages, 20 MB. The print edition is sold on Amazon.',
