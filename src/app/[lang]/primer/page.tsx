@@ -55,6 +55,12 @@ export default async function PrimerPage({ params }: PageProps<'/[lang]/primer'>
                             <Download className="h-5 w-5" /> {t.downloadPdf}
                         </a>
                         <a
+                            href="https://neurotechx.github.io/neurotech-primer/"
+                            className="inline-flex items-center gap-2 rounded-full border border-foreground/20 px-7 py-3 font-bold transition-colors hover:bg-muted-foreground/10"
+                        >
+                            <BookOpen aria-hidden="true" className="h-5 w-5" /> {t.readOnline}
+                        </a>
+                        <a
                             href={AMAZON}
                             target="_blank"
                             rel="noopener noreferrer"
