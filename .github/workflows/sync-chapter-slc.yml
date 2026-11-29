@@ -1,0 +1,49 @@
+name: Sync Salt Lake City chapter
+
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+concurrency: sync-chapter-slc
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Check source access
+        env:
+          CHAPTER_SOURCE_TOKEN: ${{ secrets.CHAPTER_SOURCE_TOKEN }}
+        run: |
+          if [ -z "$CHAPTER_SOURCE_TOKEN" ]; then
+            echo "::error::Configure CHAPTER_SOURCE_TOKEN with read-only access to NeuroTechX/neurotechslc."
+            exit 1
+          fi
+
+      - name: Check out the website
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Check out the chapter source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: NeuroTechX/neurotechslc
+          ref: main
+          token: ${{ secrets.CHAPTER_SOURCE_TOKEN }}
+          path: chapter-source
+          persist-credentials: false
+
+      - name: Import chapter content
+        run: python3 scripts/sync-chapter-slc.py chapter-source
+
+      - name: Open a content update pull request
+        uses: peter-evans/create-pull-request@22a9089034f40e5a961c8808d113e2c98fb63676 # v7
+        with:
+          branch: chore/sync-chapter-slc
+          delete-branch: true
+          commit-message: "chore: sync Salt Lake City chapter content"
+          title: "Update Salt Lake City chapter content"
+          body: "Review the public-facing text and links imported from the NeurotechSLC site before merging."
+          add-paths: src/content/chapters/salt-lake-city.json

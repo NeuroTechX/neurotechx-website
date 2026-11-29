@@ -17,6 +17,7 @@ export const isLocale = (value: string): value is Locale => (LOCALES as readonly
 const FR_SEGMENTS: Record<string, string> = {
   about: 'a-propos',
   community: 'communaute',
+  chapters: 'sections',
   growth: 'croissance',
   'chapter-guidelines': 'lignes-directrices',
   'start-a-chapter': 'fonder-une-section',

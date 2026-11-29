@@ -74,8 +74,8 @@ export const CHAPTERS: Chapter[] = [
   {
     name: 'NeuroTechX Salt Lake City', city: 'Salt Lake City', status: 'active', featured: true,
     note: 'The Utah community for neurotech and neuroengineering.',
-    url: JOIN, linkLabel: 'Get involved',
-    fr: { note: "La communauté de l'Utah en neurotech et en neuro-ingénierie.", linkLabel: 'Participer' },
+    url: '/chapters/salt-lake-city', linkLabel: 'Visit Salt Lake City',
+    fr: { note: "La communauté de l'Utah en neurotech et en neuro-ingénierie.", linkLabel: 'Voir la section de Salt Lake City' },
   },
   {
     name: 'NeuroTechX Berlin', city: 'Berlin', status: 'active', featured: true,

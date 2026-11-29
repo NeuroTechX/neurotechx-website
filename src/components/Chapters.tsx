@@ -49,36 +49,40 @@ export default function Chapters({ lang, t }: { lang: Locale; t: Text }) {
 
       {/* Featured / largest chapters */}
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {FEATURED_CHAPTERS.map((c) => (
-          <a
-            key={c.name}
-            href={c.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group flex flex-col rounded-xl border border-[var(--border)] bg-[var(--surface-1)] p-6 transition hover:border-neuro-accent hover:-translate-y-0.5"
-          >
-            <div className="mb-3 flex items-center justify-between gap-2">
-              <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">{cityIn(c.city, lang)}</span>
-              <span className="rounded-full px-2.5 py-0.5 text-xs font-semibold" style={statusStyle(c.status)}>
-                {t.status[c.status]}
-              </span>
-            </div>
-            <h3 className="mb-2 text-lg font-bold leading-snug group-hover:text-neuro-accent transition-colors">{c.name}</h3>
-            {c.note && (
-              <p className="mb-4 flex-1 text-sm text-muted-foreground">{(lang === 'fr' && c.fr?.note) || c.note}</p>
-            )}
-            <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
-              <span className="inline-flex items-center gap-1 font-semibold text-neuro-accent">
-                {(lang === 'fr' && c.fr?.linkLabel) || c.linkLabel || t.visit} <ArrowUpRight width={15} height={15} />
-              </span>
-              {c.slack && (
-                <span className="rounded bg-[var(--surface-2)] px-2 py-0.5 font-mono text-xs text-muted-foreground">
-                  Slack: {c.slack}
+        {FEATURED_CHAPTERS.map((c) => {
+          const internal = c.url.startsWith('/');
+          const ChapterLink = internal ? Link : 'a';
+          return (
+            <ChapterLink
+              key={c.name}
+              href={c.url}
+              target={internal ? undefined : '_blank'}
+              rel={internal ? undefined : 'noopener noreferrer'}
+              className="group flex flex-col rounded-xl border border-[var(--border)] bg-[var(--surface-1)] p-6 transition hover:border-neuro-accent hover:-translate-y-0.5"
+            >
+              <div className="mb-3 flex items-center justify-between gap-2">
+                <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">{cityIn(c.city, lang)}</span>
+                <span className="rounded-full px-2.5 py-0.5 text-xs font-semibold" style={statusStyle(c.status)}>
+                  {t.status[c.status]}
                 </span>
+              </div>
+              <h3 className="mb-2 text-lg font-bold leading-snug group-hover:text-neuro-accent transition-colors">{c.name}</h3>
+              {c.note && (
+                <p className="mb-4 flex-1 text-sm text-muted-foreground">{(lang === 'fr' && c.fr?.note) || c.note}</p>
               )}
-            </div>
-          </a>
-        ))}
+              <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+                <span className="inline-flex items-center gap-1 font-semibold text-neuro-accent">
+                  {(lang === 'fr' && c.fr?.linkLabel) || c.linkLabel || t.visit} <ArrowUpRight width={15} height={15} />
+                </span>
+                {c.slack && (
+                  <span className="rounded bg-[var(--surface-2)] px-2 py-0.5 font-mono text-xs text-muted-foreground">
+                    Slack: {c.slack}
+                  </span>
+                )}
+              </div>
+            </ChapterLink>
+          );
+        })}
       </div>
 
       {/* All other chapters */}

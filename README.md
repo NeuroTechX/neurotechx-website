@@ -55,3 +55,9 @@ For lessons and interactive labs, start with the [Learn contributor guide](docs/
 ## Deployment and troubleshooting
 
 The site is deployed on Vercel. Use a preview deployment to check both language variants of changed pages and confirm that any external sources load with the preview environment’s credentials. For a missing feed, check the deployment logs for the relevant loader and verify its API credentials, quota, and upstream response. For an empty partner grid, start with the YouTube loader’s per-channel HTTP status and confirm that the configured channels still have public uploads.
+
+### Salt Lake City chapter
+
+Chapter leads update the mission, community, education, networking, join, and contact sections in `NeuroTechX/neurotechslc`'s `index.md`. Add local news in `_posts/` using Jekyll's dated Markdown filename format. The .org page shows the three latest published posts as plain text.
+
+The **Sync Salt Lake City chapter** workflow opens a content pull request when the imported fields or posts change. Set the website repository's `CHAPTER_SOURCE_TOKEN` Actions secret to a credential with read-only Contents access to the private chapter repository, then run the workflow from the Actions tab to verify access. Merging the content pull request publishes the update with the next site deployment.
