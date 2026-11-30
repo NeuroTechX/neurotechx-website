@@ -1,6 +1,8 @@
 import { bilingual } from '@/i18n/text';
+import { colabUrl } from './colab';
 
 export const MOTOR_IMAGERY_NOTEBOOK = '/learn/notebooks/motor-imagery-moabb.ipynb';
+export const MOTOR_IMAGERY_COLAB = colabUrl(MOTOR_IMAGERY_NOTEBOOK);
 export const MOABB_REPO = 'https://github.com/NeuroTechX/moabb';
 export const MOABB_DOCS = 'https://moabb.neurotechx.com/docs/';
 export const BRAINDECODE_GPU_LAB = 'https://github.com/NeuroTechX/nsg-agent-kit/tree/master/lessons/braindecode-gpu';
@@ -73,6 +75,7 @@ export const motorImageryText = bilingual(
         pyBody: 'Le notebook refait cette analyse avec MNE-Python sur les mêmes 10 participants, avec CSP + LDA et une méthode riemannienne (espace tangent de pyRiemann suivi d’une régression logistique). Il compare ensuite les deux méthodes avec WithinSessionEvaluation de MOABB sur le jeu BNCI 2014-001, pour 2 participants.',
         moabbBody: 'MOABB (Mother of All BCI Benchmarks) est un projet de NeuroTechX. Il télécharge des jeux de données publics, applique le même prétraitement et évalue chaque méthode de la même façon, ce qui rend les comparaisons reproductibles (Jayaram et Barachant, 2018).',
         download: 'Télécharger le notebook Jupyter (en anglais)',
+        colab: 'Ouvrir dans Google Colab',
         setup: 'Ouvrez-le dans Jupyter ou Colab après avoir installé mne, scikit-learn, pyriemann et moabb. Le premier lancement télécharge environ 250 Mo de données publiques.',
         resultsTitle: 'Ce que nous avons obtenu en exécutant le notebook',
         results: [
@@ -159,6 +162,7 @@ export const motorImageryText = bilingual(
         pyBody: 'The notebook repeats this analysis with MNE-Python on the same 10 participants, using CSP + LDA and a Riemannian method (pyRiemann tangent space followed by logistic regression). It then compares both methods with MOABB’s WithinSessionEvaluation on the BNCI 2014-001 dataset for 2 participants.',
         moabbBody: 'MOABB (Mother of All BCI Benchmarks) is a NeuroTechX project. It downloads public datasets, applies the same preprocessing, and evaluates every method the same way, which makes comparisons reproducible (Jayaram and Barachant, 2018).',
         download: 'Download the Jupyter notebook',
+        colab: 'Open in Google Colab',
         setup: 'Open it in Jupyter or Colab after installing mne, scikit-learn, pyriemann and moabb. The first run downloads about 250 MB of public data.',
         resultsTitle: 'What we got when we ran the notebook',
         results: [
