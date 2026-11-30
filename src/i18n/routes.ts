@@ -50,6 +50,8 @@ const FR_SEGMENTS: Record<string, string> = {
   syllabus: 'plan-de-session',
   compute: 'calcul',
   news: 'nouvelles',
+  neurohack: 'neurohack',
+  'california-neurotechnology-conference': 'conference-californienne-neurotechnologie',
 };
 const EN_SEGMENTS: Record<string, string> = Object.fromEntries(
   Object.entries(FR_SEGMENTS).map(([en, fr]) => [fr, en])
@@ -87,6 +89,7 @@ export const TRANSLATED_ROUTES = new Set<string>([
   '/join-the-team', '/donate', '/transparency', '/code-of-conduct', '/privacy',
   '/learn', '/education', '/education/webinars', '/primer', '/glossary', '/safety-and-ethics', '/students', '/newsletter',
   '/content-lab', '/reports', '/ecosystem', '/funding', '/projects', '/learn/syllabus', '/compute', '/news',
+  '/events/neurohack', '/events/california-neurotechnology-conference',
   ...LEARN_LAB_PATHS, ...PRIMER_CHECKS.map(({ slug }) => primerCheckPath(slug)),
 ]);
 

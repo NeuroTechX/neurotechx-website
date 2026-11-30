@@ -247,6 +247,37 @@ export const EVENTS: NtxEvent[] = [
       desc: 'La rencontre de la BCI Society. Les résumés pour les présentations orales et par affiches sont attendus le 15 janvier 2027.',
     },
   },
+  {
+    name: 'SBMT 2027: 24th Annual Neurotech Convention', tag: 'Conference', dateLabel: 'Mar 14–17, 2027', end: '2027-03-17',
+    location: 'Los Angeles Convention Center', url: 'https://www.worldbrainmapping.org/sbmt_2027/',
+    desc: 'The annual convention of the Society for Brain Mapping and Therapeutics, on brain mapping, neuroscience, AI, medicine and neurotechnology.',
+    fr: {
+      dateLabel: '14 au 17 mars 2027',
+      location: 'Los Angeles Convention Center',
+      desc: 'Le congrès annuel de la Society for Brain Mapping and Therapeutics : cartographie du cerveau, neurosciences, IA, médecine et neurotechnologie.',
+    },
+  },
+  // Date to be announced: `end` only keeps this listed as upcoming, after the dated events.
+  {
+    name: 'California Neurotechnology Conference 2027', tag: 'Conference', dateLabel: '2027 · date to be announced', end: '2027-12-30',
+    location: 'California', url: '/events/california-neurotechnology-conference',
+    desc: 'Being planned. The student-organized California neurotechnology conference; see past editions and follow for the date and host.',
+    fr: {
+      dateLabel: '2027 · date à venir',
+      location: 'Californie',
+      desc: 'En préparation. La conférence californienne de neurotechnologie organisée par des étudiants : voyez les éditions passées et suivez-la pour la date et le lieu.',
+    },
+  },
+  {
+    name: 'Global NeuroHack 2027', tag: 'Hackathon', dateLabel: 'Apr 9–11, 2027', end: '2027-04-11',
+    location: 'Frontier Tower, San Francisco', url: '/events/neurohack',
+    desc: 'A free, in-person 48-hour neurotech hackathon, in association with NeuroTechX. Two tracks: Open Blue-Sky and Sponsor.',
+    fr: {
+      dateLabel: '9 au 11 avr. 2027',
+      location: 'Frontier Tower, San Francisco',
+      desc: 'Un hackathon de neurotech gratuit de 48 heures, en personne, en association avec NeuroTechX. Deux volets : libre (Blue-Sky) et commanditaires.',
+    },
+  },
 ];
 
 export function sortedEvents(now: Date = new Date()): (NtxEvent & { past: boolean })[] {

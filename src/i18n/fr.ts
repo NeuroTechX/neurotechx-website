@@ -34,6 +34,8 @@ const fr = {
       overview: 'La communauté',
       chapters: 'Fonder une section locale',
       students: 'Clubs étudiants',
+      neurohack: 'Global NeuroHack',
+      californiaConference: 'Conférence neurotech de Californie',
       contentLab: 'Content Lab',
       news: 'Nouvelles',
       newsletter: 'Infolettre',
