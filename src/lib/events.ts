@@ -278,6 +278,16 @@ export const EVENTS: NtxEvent[] = [
       desc: 'Un hackathon de neurotech gratuit de 48 heures, en personne, en association avec NeuroTechX. Deux volets : libre (Blue-Sky) et commanditaires.',
     },
   },
+  {
+    name: 'European Master in Neurotechnology: Your Questions Answered Live', tag: 'Webinar', dateLabel: 'Dec 15, 2026 · 12:00–13:15 CET · register by Dec 11', end: '2026-12-15T13:15:00+01:00',
+    location: 'Online', url: 'https://theneurotech.eu/webinar-european-master-neurotechnology-your-questions-answered-live',
+    desc: 'NeurotechEU presents its two-year joint master’s programme, planned for 2027/2028, followed by live questions. In English. Registration is required and places are limited: register by December 11, 5 PM CET.',
+    fr: {
+      dateLabel: '15 déc. 2026 · 12 h à 13 h 15 (HEC) · inscription avant le 11 déc.',
+      location: 'En ligne',
+      desc: "NeurotechEU présente son programme de maîtrise conjointe de deux ans, prévu pour 2027-2028, suivi d'une période de questions. En anglais. Inscription obligatoire, places limitées : jusqu'au 11 décembre à 17 h (HEC).",
+    },
+  },
 ];
 
 export function sortedEvents(now: Date = new Date()): (NtxEvent & { past: boolean })[] {
