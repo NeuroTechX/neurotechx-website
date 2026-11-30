@@ -2,7 +2,8 @@ import { bilingual } from '../text';
 
 // The two flagship event pages: /events/neurohack and /events/california-neurotechnology-conference.
 // French first, then English with the same entries in the same order. Editions are newest first.
-// Add an edition only with a public source in `links`; 2027 stays "being planned" until a date is announced.
+// Add an edition only with a public source in `links`. `badge` and `nextBody` describe 2027: give a
+// date only once the organizers have published it. `earlier` marks NeuroTechX hackathons that came before.
 
 export const NEUROHACK_PATH = '/events/neurohack';
 export const CNTC_PATH = '/events/california-neurotechnology-conference';
@@ -10,8 +11,8 @@ export const CNTC_PATH = '/events/california-neurotechnology-conference';
 export default bilingual(
   {
     back: 'Tous les événements',
-    planningBadge: 'En préparation',
     pastTitle: 'Éditions passées',
+    earlierTitle: 'Les hackathons mondiaux antérieurs de NeuroTechX',
     sources: 'Sources (en anglais)',
     followTitle: 'Suivre et participer',
     featuredTitle: 'Nos grands rendez-vous',
@@ -19,11 +20,18 @@ export default bilingual(
     neurohack: {
       name: 'Global NeuroHack',
       title: 'Global NeuroHack',
-      description: 'Le Global NeuroHack 2027 est en préparation. Découvrez les hackathons mondiaux de neurotech de 2022, 2023 et 2026.',
+      description: 'Global NeuroHack 2027 : du 9 au 11 avril 2027 à la Frontier Tower de San Francisco. Voyez aussi l’édition 2026 et les hackathons antérieurs de NeuroTechX.',
+      badge: 'Du 9 au 11 avril 2027, San Francisco',
       intro: 'Un hackathon de neurotechnologie où des équipes conçoivent des interfaces cerveau-ordinateur et d’autres outils en une fin de semaine.',
       nextTitle: 'Global NeuroHack 2027',
-      nextBody: 'La préparation de 2027 est en cours. Les sections locales et les clubs étudiants de NeuroTechX sont invités à participer. La date et le lieu seront annoncés ici.',
+      nextBody: 'Du 9 au 11 avril 2027, en personne à la Frontier Tower de San Francisco, en association avec NeuroTechX. 48 heures de hacking en équipes de 4 ou 5. La participation est gratuite, et aucune expérience en neurotechnologie n’est requise.',
+      nextDetails: [
+        'Volet libre (Blue-Sky) : imaginer une idée nouvelle et en construire un prototype qui fonctionne.',
+        'Volet des commanditaires : relever des défis avec l’expertise, le matériel et les données des commanditaires.',
+        'Les sections locales et les clubs étudiants de NeuroTechX sont invités à participer. Les modalités d’inscription restent à venir.',
+      ],
       follow: [
+        { label: 'Site de l’édition 2027 (en anglais)', href: 'https://global-neurohack.github.io/2027.github.io/' },
         { label: 'Instagram du Global NeuroHack', href: 'https://www.instagram.com/globalneurohack/' },
         { label: 'Discord du Global NeuroHack', href: 'https://discord.gg/nTXvzjJGBy' },
         { label: 'La communauté NeuroTechX', href: '/community' },
@@ -42,6 +50,7 @@ export default bilingual(
           ],
         },
         {
+          earlier: true,
           title: '2023 · Hackathon mondial de NeuroTechX',
           when: '2 et 3 décembre 2023, en mode hybride',
           body: [
@@ -50,6 +59,7 @@ export default bilingual(
           links: [{ label: 'Site de 2023 (archive)', href: 'https://web.archive.org/web/20240129173541/https://neurotechx.com/hackathon2023/' }],
         },
         {
+          earlier: true,
           title: '2022 · Hackathon mondial de NeuroTechX',
           when: '29 et 30 octobre 2022, en ligne avec des pôles locaux',
           body: [
@@ -68,7 +78,9 @@ export default bilingual(
       description: 'La conférence californienne de neurotechnologie 2027 est en préparation. Découvrez les éditions de 2023 à 2026, organisées par des clubs étudiants.',
       intro: 'Une conférence annuelle organisée par des clubs étudiants d’universités californiennes, qui réunit étudiants, chercheurs, cliniciens, entrepreneurs et industrie.',
       nextTitle: 'Conférence 2027',
+      badge: 'En préparation',
       nextBody: 'La préparation de 2027 est en cours. La date, l’université hôte et le lieu seront annoncés ici.',
+      nextDetails: [],
       follow: [
         { label: 'LinkedIn de la conférence', href: 'https://www.linkedin.com/company/california-neurotechnology-conference/' },
         { label: 'Instagram de la conférence', href: 'https://www.instagram.com/neurotechconference' },
@@ -113,8 +125,8 @@ export default bilingual(
   },
   {
     back: 'All events',
-    planningBadge: 'Being planned',
     pastTitle: 'Past editions',
+    earlierTitle: 'Earlier NeuroTechX global hackathons',
     sources: 'Sources',
     followTitle: 'Follow and take part',
     featuredTitle: 'Our flagship events',
@@ -122,11 +134,18 @@ export default bilingual(
     neurohack: {
       name: 'Global NeuroHack',
       title: 'Global NeuroHack',
-      description: 'Global NeuroHack 2027 is being planned. See the global neurotech hackathons of 2022, 2023 and 2026.',
+      description: 'Global NeuroHack 2027: April 9–11, 2027 at Frontier Tower, San Francisco. See the 2026 edition and earlier NeuroTechX hackathons.',
+      badge: 'April 9–11, 2027, San Francisco',
       intro: 'A neurotechnology hackathon where teams build brain-computer interfaces and other tools over a weekend.',
       nextTitle: 'Global NeuroHack 2027',
-      nextBody: 'Planning for 2027 is under way. NeuroTechX chapters and student clubs are invited to take part. The date and venue will be announced here.',
+      nextBody: 'April 9–11, 2027, in person at Frontier Tower in San Francisco, in association with NeuroTechX. 48 hours of hacking in teams of 4 to 5. It is free to attend, and no neurotechnology experience is needed.',
+      nextDetails: [
+        'Open Blue-Sky track: come up with a new idea and build a working prototype of it.',
+        'Sponsor track: take on challenges with expertise, equipment and data from sponsors.',
+        'NeuroTechX chapters and student clubs are invited to take part. Registration details are still to come.',
+      ],
       follow: [
+        { label: '2027 event website', href: 'https://global-neurohack.github.io/2027.github.io/' },
         { label: 'Global NeuroHack on Instagram', href: 'https://www.instagram.com/globalneurohack/' },
         { label: 'Global NeuroHack Discord', href: 'https://discord.gg/nTXvzjJGBy' },
         { label: 'The NeuroTechX community', href: '/community' },
@@ -145,6 +164,7 @@ export default bilingual(
           ],
         },
         {
+          earlier: true,
           title: '2023 · NeuroTechX global hackathon',
           when: 'December 2–3, 2023, hybrid',
           body: [
@@ -153,6 +173,7 @@ export default bilingual(
           links: [{ label: '2023 site (archive)', href: 'https://web.archive.org/web/20240129173541/https://neurotechx.com/hackathon2023/' }],
         },
         {
+          earlier: true,
           title: '2022 · NeuroTechX global hackathon',
           when: 'October 29–30, 2022, online with local hubs',
           body: [
@@ -171,7 +192,9 @@ export default bilingual(
       description: 'The 2027 California Neurotechnology Conference is being planned. See the 2023 to 2026 editions, organized by student clubs.',
       intro: 'An annual conference organized by student clubs at California universities, bringing together students, researchers, clinicians, entrepreneurs and industry.',
       nextTitle: '2027 conference',
+      badge: 'Being planned',
       nextBody: 'Planning for 2027 is under way. The date, host university and venue will be announced here.',
+      nextDetails: [],
       follow: [
         { label: 'The conference on LinkedIn', href: 'https://www.linkedin.com/company/california-neurotechnology-conference/' },
         { label: 'The conference on Instagram', href: 'https://www.instagram.com/neurotechconference' },

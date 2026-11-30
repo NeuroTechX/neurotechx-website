@@ -257,7 +257,7 @@ export const EVENTS: NtxEvent[] = [
       desc: 'Le congrès annuel de la Society for Brain Mapping and Therapeutics : cartographie du cerveau, neurosciences, IA, médecine et neurotechnologie.',
     },
   },
-  // Dates to be announced: `end` only keeps these listed as upcoming, after the dated events.
+  // Date to be announced: `end` only keeps this listed as upcoming, after the dated events.
   {
     name: 'California Neurotechnology Conference 2027', tag: 'Conference', dateLabel: '2027 · date to be announced', end: '2027-12-30',
     location: 'California', url: '/events/california-neurotechnology-conference',
@@ -269,13 +269,13 @@ export const EVENTS: NtxEvent[] = [
     },
   },
   {
-    name: 'Global NeuroHack 2027', tag: 'Hackathon', dateLabel: '2027 · date to be announced', end: '2027-12-31',
-    location: 'To be announced', url: '/events/neurohack',
-    desc: 'Being planned. NeuroTechX chapters and student clubs are invited to take part; see past editions.',
+    name: 'Global NeuroHack 2027', tag: 'Hackathon', dateLabel: 'Apr 9–11, 2027', end: '2027-04-11',
+    location: 'Frontier Tower, San Francisco', url: '/events/neurohack',
+    desc: 'A free, in-person 48-hour neurotech hackathon, in association with NeuroTechX. Two tracks: Open Blue-Sky and Sponsor.',
     fr: {
-      dateLabel: '2027 · date à venir',
-      location: 'À venir',
-      desc: 'En préparation. Les sections locales et les clubs étudiants de NeuroTechX sont invités à participer; voyez les éditions passées.',
+      dateLabel: '9 au 11 avr. 2027',
+      location: 'Frontier Tower, San Francisco',
+      desc: 'Un hackathon de neurotech gratuit de 48 heures, en personne, en association avec NeuroTechX. Deux volets : libre (Blue-Sky) et commanditaires.',
     },
   },
 ];
