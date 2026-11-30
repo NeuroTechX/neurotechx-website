@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import PageHeader from '@/components/PageHeader';
 import EventsList from '@/components/EventsList';
+import FlagshipEvents from '@/components/FlagshipEvents';
 import Link from '@/components/LocaleLink';
 import { ArrowRight, Calendar } from 'lucide-react';
 import { alternatesFor, pageLocale } from '@/i18n';
@@ -20,6 +21,10 @@ export default async function EventsPage({ params }: PageProps<'/[lang]/events'>
     return (
         <div className="container py-12">
             <PageHeader eyebrow={t.title} title={t.title} subtitle={t.subtitle} />
+
+            <section className="mb-14">
+                <FlagshipEvents lang={lang} />
+            </section>
 
             {/* Prominent Luma calendar CTA */}
             <a

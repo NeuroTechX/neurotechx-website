@@ -32,6 +32,8 @@ function buildMenus(t: Dictionary['nav']): Menu[] {
                 { label: t.community.overview, href: '/community' },
                 { label: t.community.chapters, href: '/community/start-a-chapter' },
                 { label: t.community.students, href: '/students' },
+                { label: t.community.neurohack, href: '/events/neurohack' },
+                { label: t.community.californiaConference, href: '/events/california-neurotechnology-conference' },
                 { label: t.community.contentLab, href: '/content-lab' },
                 { label: t.community.news, href: '/news' },
                 { label: t.community.newsletter, href: '/newsletter' },

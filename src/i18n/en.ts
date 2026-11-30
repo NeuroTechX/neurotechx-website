@@ -32,6 +32,8 @@ const en: Dictionary = {
       overview: 'The community',
       chapters: 'Start a chapter',
       students: 'Student clubs',
+      neurohack: 'Global NeuroHack',
+      californiaConference: 'California Neurotech Conference',
       contentLab: 'Content Lab',
       news: 'News',
       newsletter: 'Newsletter',
