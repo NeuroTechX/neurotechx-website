@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
 import { getPlaylistVideos, getLatestVideosFromChannels } from '@/lib/youtube';
-import { Play, Calendar, ExternalLink, Building2 } from 'lucide-react';
+import { Play, Calendar, ExternalLink, Building2, Star } from 'lucide-react';
 import styles from './page.module.css';
 import { alternatesFor, pageLocale, type Locale } from '@/i18n';
 import text from '@/i18n/pages/webinars';
+import { featuredTalks } from '@/data/featured-talks';
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/education/webinars'>): Promise<Metadata> {
     const lang = await pageLocale(params);
@@ -62,6 +63,23 @@ export default async function WebinarsPage({ params }: PageProps<'/[lang]/educat
 
             <section className="mb-16">
                 <h2 className="text-2xl font-bold mb-8 flex items-center gap-2 border-b pb-2">
+                    <Star className="text-neuro-accent" size={24} /> {t.featuredTitle}
+                </h2>
+                <p className="text-muted-foreground max-w-3xl -mt-4 mb-8">{t.featuredNote}</p>
+                <div className={styles.grid}>
+                    {featuredTalks.map((talk) => (
+                        <VideoCard
+                            key={talk.id}
+                            video={{ ...talk, description: talk[lang], thumbnail: `https://i.ytimg.com/vi/${talk.id}/hqdefault.jpg`, publishedAt: `${talk.publishedAt}T12:00:00Z` }}
+                            lang={lang}
+                            watch={t.watch}
+                        />
+                    ))}
+                </div>
+            </section>
+
+            <section className="mb-16">
+                <h2 className="text-2xl font-bold mb-8 flex items-center gap-2 border-b pb-2">
                     <Building2 className="text-neuro-accent" size={24} /> {t.partnersTitle}
                 </h2>
                 <div className={styles.grid}>
@@ -83,7 +101,7 @@ export default async function WebinarsPage({ params }: PageProps<'/[lang]/educat
                 </div>
             </section>
 
-            {webinarVideos.length === 0 && companyVideos.length === 0 && (
+            {featuredTalks.length === 0 && webinarVideos.length === 0 && companyVideos.length === 0 && (
                 <div className="text-center py-20">
                     <p className="text-muted-foreground">{t.empty}</p>
                 </div>
