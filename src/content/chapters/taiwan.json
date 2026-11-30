@@ -1,0 +1,52 @@
+{
+  "kind": "chapter",
+  "slug": "taiwan",
+  "name": "NeuroTechX Taiwan",
+  "location": "Taipei & Taiwan",
+  "description": "NeuroTechX Taiwan brings together neural engineers, biomedical hardware builders, clinicians, researchers, and students across Taipei, Hsinchu, Tainan, and Taiwan.",
+  "sections": [
+    {
+      "title": "Biosensors, Hardware & Neural Engineering",
+      "body": "Drawing on Taiwan's deep biomedical electronics and clinical neuroscience communities, NeuroTechX Taiwan hosts talks, demos, and technical exchanges."
+    },
+    {
+      "title": "Workshops & Open-Source Collaboration",
+      "body": "We run hands-on BCI sessions, student study groups, and open-source software and hardware collaborations connected to the global NeuroTechX network."
+    }
+  ],
+  "links": [
+    {
+      "label": "Join NeuroTechX Slack",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Get involved with NeuroTechX Taiwan",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    }
+  ],
+  "posts": [],
+  "fr": {
+    "location": "Taipei et Taïwan",
+    "description": "NeuroTechX Taiwan rassemble ingénieurs neuronaux, concepteurs de matériel biomédical, cliniciens, chercheurs et étudiants à Taipei, Hsinchu, Tainan et dans tout Taïwan.",
+    "sections": [
+      {
+        "title": "Biocapteurs, matériel et neuro-ingénierie",
+        "body": "S'appuyant sur l'écosystème taïwanais en électronique biomédicale et en neurosciences cliniques, NeuroTechX Taiwan organise des présentations et des échanges techniques."
+      },
+      {
+        "title": "Ateliers et projets libres",
+        "body": "Nous animons des ateliers pratiques d'ICM, des groupes d'étude étudiants et des collaborations logicielles et matérielles ouvertes."
+      }
+    ],
+    "links": [
+      {
+        "label": "Rejoindre le Slack NeuroTechX",
+        "href": "https://bit.ly/ntx-slack"
+      },
+      {
+        "label": "Participer à NeuroTechX Taiwan",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+      }
+    ]
+  }
+}

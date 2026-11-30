@@ -1,0 +1,60 @@
+{
+  "kind": "chapter",
+  "slug": "boston",
+  "name": "NeuroTechBOS",
+  "location": "Boston & Greater New England",
+  "description": "The Boston chapter of NeuroTechX bridges academic neuroscience labs, clinical centers, student groups, and neurotech founders across Greater Boston.",
+  "sections": [
+    {
+      "title": "Talks, Panels & Community Nights",
+      "body": "NeuroTechBOS hosts researcher talks, neuroethics discussions, and community socials connecting university labs, hospitals, and startups across Boston and Cambridge."
+    },
+    {
+      "title": "Workshops & Student Collaboration",
+      "body": "We run hands-on BCI workshops, hack nights, and cross-campus project sessions open to newcomers and experienced practitioners alike."
+    }
+  ],
+  "links": [
+    {
+      "label": "Follow @neurotechbos on X",
+      "href": "https://x.com/neurotechbos"
+    },
+    {
+      "label": "Join NeuroTechX Slack (#_boston)",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Get involved with NeuroTechBOS",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    }
+  ],
+  "posts": [],
+  "fr": {
+    "location": "Boston et Nouvelle-Angleterre",
+    "description": "La section de Boston de NeuroTechX relie laboratoires universitaires, centres cliniques, clubs étudiants et jeunes pousses en neurotechnologie dans le Grand Boston.",
+    "sections": [
+      {
+        "title": "Conférences, tables rondes et rencontres",
+        "body": "NeuroTechBOS organise des présentations scientifiques, des panels de neuroéthique et des rencontres communautaires entre Boston et Cambridge."
+      },
+      {
+        "title": "Ateliers et projets interuniversitaires",
+        "body": "Nous animons des ateliers pratiques d'ICM et des soirées de prototypage ouvertes aux débutants comme aux spécialistes."
+      }
+    ],
+    "links": [
+      {
+        "label": "Suivre @neurotechbos sur X",
+        "href": "https://x.com/neurotechbos"
+      },
+      {
+        "label": "Rejoindre le Slack NeuroTechX (#_boston)",
+        "href": "https://bit.ly/ntx-slack"
+      },
+      {
+        "label": "Participer à NeuroTechBOS",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+      }
+    ]
+  }
+}

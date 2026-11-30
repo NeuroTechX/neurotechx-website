@@ -1,0 +1,28 @@
+{
+  "monorepo": "https://raw.githubusercontent.com/NeuroTechX/chapters/main",
+  "chapters": [
+    { "slug": "bolivia", "source": "chapters-monorepo" },
+    { "slug": "boston", "source": "chapters-monorepo" },
+    { "slug": "brazil", "source": "chapters-monorepo" },
+    { "slug": "buenos-aires", "source": "chapters-monorepo" },
+    { "slug": "dallas", "source": "chapters-monorepo" },
+    { "slug": "hong-kong", "source": "chapters-monorepo" },
+    { "slug": "india", "source": "chapters-monorepo" },
+    { "slug": "japan", "source": "chapters-monorepo" },
+    { "slug": "london", "source": "chapters-monorepo" },
+    { "slug": "montreal", "source": "chapters-monorepo" },
+    { "slug": "paris", "source": "chapters-monorepo" },
+    {
+      "slug": "salt-lake-city",
+      "source": "jekyll-slc",
+      "repository": "NeuroTechX/neurotechslc"
+    },
+    {
+      "slug": "san-francisco",
+      "source": "community-json",
+      "url": "https://raw.githubusercontent.com/NeuroTechX/neurotechsf-site/main/community.json"
+    },
+    { "slug": "taiwan", "source": "chapters-monorepo" },
+    { "slug": "toronto", "source": "chapters-monorepo" }
+  ]
+}

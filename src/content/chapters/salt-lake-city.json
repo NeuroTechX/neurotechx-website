@@ -1,4 +1,9 @@
 {
+  "kind": "chapter",
+  "slug": "salt-lake-city",
+  "name": "NeurotechSLC",
+  "location": "Salt Lake City, Utah",
+  "description": "Meet the NeuroTechX community for neurotechnology and neuroengineering in Utah.",
   "sections": [
     {
       "title": "Our Mission",
@@ -17,9 +22,24 @@
       "body": "Whether you are looking for collaborators, mentors, or your next role, NeurotechSLC is a place to meet people building careers in neurotechnology. Members get access to the NeurotechX community's job board, expert connections, and a network of chapters and student clubs across the world."
     }
   ],
-  "slack": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform",
-  "newsletter": "https://forms.gle/cTxeVqZQhFMcEWaf6",
-  "contact": "leonardo.ferrisi@neurotechx.com",
+  "links": [
+    {
+      "label": "Events & calendar on Luma",
+      "href": "https://lu.ma/neurotechslc"
+    },
+    {
+      "label": "Sign up for the local newsletter",
+      "href": "https://forms.gle/cTxeVqZQhFMcEWaf6"
+    },
+    {
+      "label": "Join the NeuroTechX Slack",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    },
+    {
+      "label": "Email leonardo.ferrisi@neurotechx.com",
+      "href": "mailto:leonardo.ferrisi@neurotechx.com"
+    }
+  ],
   "posts": [
     {
       "date": "2026-09-03",

@@ -1,0 +1,60 @@
+{
+  "kind": "chapter",
+  "slug": "brazil",
+  "name": "NeuroTechX Brazil",
+  "location": "São Paulo & Brazil",
+  "description": "NeuroTechX Brazil unites researchers, students, clinicians, and neurotech builders in São Paulo and across Brazil for Portuguese-language talks, workshops, and open projects.",
+  "sections": [
+    {
+      "title": "National Network & Meetups",
+      "body": "Anchored in São Paulo with contributors across Brazilian universities and tech hubs, NeuroTechX Brazil hosts seminars, journal clubs, and community meetups."
+    },
+    {
+      "title": "Workshops, Hackathons & Open Science",
+      "body": "We support Portuguese-language learning resources, hands-on BCI and Python decoding sessions, and local teams in global neurotech competitions."
+    }
+  ],
+  "links": [
+    {
+      "label": "Follow @ntxbrazil on Instagram",
+      "href": "https://www.instagram.com/ntxbrazil/"
+    },
+    {
+      "label": "Join NeuroTechX Slack",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Get involved with NeuroTechX Brazil",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    }
+  ],
+  "posts": [],
+  "fr": {
+    "location": "São Paulo et Brésil",
+    "description": "NeuroTechX Brazil rassemble chercheurs, étudiants, cliniciens et créateurs à São Paulo et dans tout le Brésil autour de conférences, d'ateliers et de projets ouverts.",
+    "sections": [
+      {
+        "title": "Réseau national et rencontres",
+        "body": "Ancrée à São Paulo avec des membres dans les universités brésiliennes, NeuroTechX Brazil anime des séminaires, des clubs de lecture et des rencontres communautaires."
+      },
+      {
+        "title": "Ateliers, hackathons et science ouverte",
+        "body": "Nous soutenons des ressources pédagogiques en portugais, des séances pratiques d'ICM en Python et la participation aux défis internationaux."
+      }
+    ],
+    "links": [
+      {
+        "label": "Suivre @ntxbrazil sur Instagram",
+        "href": "https://www.instagram.com/ntxbrazil/"
+      },
+      {
+        "label": "Rejoindre le Slack NeuroTechX",
+        "href": "https://bit.ly/ntx-slack"
+      },
+      {
+        "label": "Participer à NeuroTechX Brazil",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+      }
+    ]
+  }
+}

@@ -56,14 +56,13 @@ For lessons and interactive labs, start with the [Learn contributor guide](docs/
 
 The site is deployed on Vercel. Use a preview deployment to check both language variants of changed pages and confirm that any external sources load with the preview environment’s credentials. For a missing feed, check the deployment logs for the relevant loader and verify its API credentials, quota, and upstream response. For an empty partner grid, start with the YouTube loader’s per-channel HTTP status and confirm that the configured channels still have public uploads.
 
-### Salt Lake City chapter
+### Chapter pages and `NeuroTechX/chapters`
 
-Chapter leads update the mission, community, education, networking, join, and contact sections in `NeuroTechX/neurotechslc`'s `index.md`. Add local news in `_posts/` using Jekyll's dated Markdown filename format. The .org page shows the three latest published posts as plain text.
+All 15 official chapter pages (`/chapters/<slug>` in English and `/fr/sections/<slug>` in French) render through the single dynamic route [`src/app/[lang]/chapters/[slug]/page.tsx`](src/app/%5Blang%5D/chapters/%5Bslug%5D/page.tsx) from verified JSON snapshots in [`src/content/chapters/`](src/content/chapters/).
 
-The **Sync Salt Lake City chapter** workflow opens a content pull request when the imported fields or posts change. Set the website repository's `CHAPTER_SOURCE_TOKEN` Actions secret to a credential with read-only Contents access to the private chapter repository, then run the workflow from the Actions tab to verify access. Merging the content pull request publishes the update with the next site deployment.
+To avoid spawning dozens of separate repositories in the `NeuroTechX` GitHub organization, chapters default to a single shared meta-repository, [`NeuroTechX/chapters`](https://github.com/NeuroTechX/chapters), where each chapter owns `chapters/<slug>/community.json` via `.github/CODEOWNERS`:
 
-### Chapter and student club websites
+- **Monorepo chapters (`chapters-monorepo` in `_sources.json`):** `bolivia`, `boston`, `brazil`, `buenos-aires`, `dallas` (*NeuroTechDFW*), `hong-kong`, `india`, `japan`, `london`, `montreal`, `paris`, `taiwan`, and `toronto`.
+- **Standalone repository overrides (`_sources.json`):** Groups that maintain their own standalone site (from the [chapter template](https://github.com/NeuroTechX/ntx-chapter-site-template) or [student club template](https://github.com/NeuroTechX/ntx-student-club-site-template), optionally tagged with GitHub topic `neurotechx-chapter` for discovery via `python3 scripts/sync-chapters.py --discover-tagged`) can register their `community.json` URL in [`src/content/chapters/_sources.json`](src/content/chapters/_sources.json). Currently [`NeuroTechSF`](https://github.com/NeuroTechX/neurotechsf-site) syncs via `community-json` and `NeurotechSLC` (`salt-lake-city`) syncs from `NeuroTechX/neurotechslc` when the optional `CHAPTER_SOURCE_TOKEN` Actions secret is configured.
 
-Start with the [chapter template](https://github.com/NeuroTechX/ntx-chapter-site-template) or the [student club template](https://github.com/NeuroTechX/ntx-student-club-site-template). Each starter serves a standalone website from its own public `community.json`. Register a group with the .org maintainers to have its site linked or its content imported.
-
-[NeuroTechSF](https://github.com/NeuroTechX/neurotechsf-site) is the first chapter using that format. The **Sync San Francisco chapter** workflow fetches its public data and opens a content pull request when the page changes.
+The daily [**Sync chapter pages**](.github/workflows/sync-chapters.yml) workflow runs [`scripts/sync-chapters.py`](scripts/sync-chapters.py) and opens a single review pull request whenever any registered chapter snapshot changes.

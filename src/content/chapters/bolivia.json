@@ -1,0 +1,60 @@
+{
+  "kind": "chapter",
+  "slug": "bolivia",
+  "name": "NeuroTechX Bolivia",
+  "location": "La Paz & Bolivia",
+  "description": "NeuroTechX Bolivia connects students, engineers, researchers, and educators in La Paz and across Bolivia building accessible neurotechnology and open education.",
+  "sections": [
+    {
+      "title": "Community & Student Ecosystem",
+      "body": "Working closely with local universities and student clubs such as Neurotech UCB, NeuroTechX Bolivia hosts Spanish-language talks, study groups, and public outreach."
+    },
+    {
+      "title": "Hands-On BCI & Open Hardware",
+      "body": "Members run accessible EEG and biosignal workshops, participate in international hackathons, and build practical neuroengineering skills together."
+    }
+  ],
+  "links": [
+    {
+      "label": "Follow @neurotechxbolivia on Instagram",
+      "href": "https://www.instagram.com/neurotechxbolivia/"
+    },
+    {
+      "label": "Join NeuroTechX Slack",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Get involved with NeuroTechX Bolivia",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    }
+  ],
+  "posts": [],
+  "fr": {
+    "location": "La Paz et Bolivie",
+    "description": "NeuroTechX Bolivia réunit étudiants, ingénieurs, chercheurs et formateurs à La Paz et dans toute la Bolivie autour de la neurotechnologie accessible et de l'éducation ouverte.",
+    "sections": [
+      {
+        "title": "Communauté et dynamique étudiante",
+        "body": "En lien étroit avec les universités et des clubs comme Neurotech UCB, NeuroTechX Bolivia organise des conférences en espagnol, des groupes d'étude et des activités de vulgarisation."
+      },
+      {
+        "title": "Ateliers d'ICM et matériel ouvert",
+        "body": "Les membres animent des ateliers pratiques sur l'EEG et les biosignaux et participent aux hackathons internationaux."
+      }
+    ],
+    "links": [
+      {
+        "label": "Suivre @neurotechxbolivia sur Instagram",
+        "href": "https://www.instagram.com/neurotechxbolivia/"
+      },
+      {
+        "label": "Rejoindre le Slack NeuroTechX",
+        "href": "https://bit.ly/ntx-slack"
+      },
+      {
+        "label": "Participer à NeuroTechX Bolivia",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+      }
+    ]
+  }
+}

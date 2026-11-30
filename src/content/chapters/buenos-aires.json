@@ -1,0 +1,60 @@
+{
+  "kind": "chapter",
+  "slug": "buenos-aires",
+  "name": "NeuroTechBA",
+  "location": "Buenos Aires, Argentina",
+  "description": "The Buenos Aires chapter of NeuroTechX brings together researchers, developers, students, artists, and makers exploring neurotechnology across Argentina.",
+  "sections": [
+    {
+      "title": "Meetups, Talks & Hackathons",
+      "body": "NeuroTechBA organizes Spanish-language talks, open discussions, and local hubs for global NeuroTechX hackathons in Buenos Aires."
+    },
+    {
+      "title": "Open-Source EEG & Education",
+      "body": "Members collaborate on accessible hardware, open Python signal-processing tutorials, and interdisciplinary projects bridging neuroscience, engineering, and art."
+    }
+  ],
+  "links": [
+    {
+      "label": "Follow @neurotechba on X",
+      "href": "https://x.com/neurotechba"
+    },
+    {
+      "label": "Join NeuroTechX Slack",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Get involved with NeuroTechBA",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    }
+  ],
+  "posts": [],
+  "fr": {
+    "location": "Buenos Aires, Argentine",
+    "description": "La section de Buenos Aires de NeuroTechX réunit chercheurs, développeurs, étudiants, artistes et créateurs passionnés de neurotechnologie en Argentine.",
+    "sections": [
+      {
+        "title": "Rencontres, conférences et hackathons",
+        "body": "NeuroTechBA anime des conférences, des échanges ouverts et des pôles locaux lors des hackathons mondiaux de NeuroTechX à Buenos Aires."
+      },
+      {
+        "title": "EEG libre et formation",
+        "body": "Les membres collaborent sur du matériel accessible, des tutoriels Python de traitement du signal et des projets interdisciplinaires."
+      }
+    ],
+    "links": [
+      {
+        "label": "Suivre @neurotechba sur X",
+        "href": "https://x.com/neurotechba"
+      },
+      {
+        "label": "Rejoindre le Slack NeuroTechX",
+        "href": "https://bit.ly/ntx-slack"
+      },
+      {
+        "label": "Participer à NeuroTechBA",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "kind": "chapter",
+  "slug": "paris",
+  "name": "Coglab · NeuroTechX Paris",
+  "location": "Paris, France",
+  "description": "NeuroTechX Paris operates in partnership with Coglab, bringing together cognitive science, open hardware, artistic BCI projects, and open-source neurotechnology in Île-de-France.",
+  "sections": [
+    {
+      "title": "Open Hardware & Hack Nights",
+      "body": "From open biosignal amplifiers and ultrasound kits to Timeflux and MNE/MOABB sprints, Paris hack nights welcome makers, scientists, designers, and curious newcomers."
+    },
+    {
+      "title": "Talks, Global Hackathons & Citizen Science",
+      "body": "Coglab and NeuroTechX Paris organize public talks, hands-on workshops, and in-person hubs for international neurotech hackathons."
+    }
+  ],
+  "links": [
+    {
+      "label": "Visit Coglab (coglab.fr)",
+      "href": "https://coglab.fr/"
+    },
+    {
+      "label": "Join NeuroTechX Slack (#_paris)",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Get involved with NeuroTechX Paris",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    }
+  ],
+  "posts": [],
+  "fr": {
+    "location": "Paris, France",
+    "description": "NeuroTechX Paris s'appuie sur la communauté Coglab pour réunir sciences cognitives, matériel libre, projets artistiques d'ICM et logiciels ouverts en Île-de-France.",
+    "sections": [
+      {
+        "title": "Matériel libre et soirées de prototypage",
+        "body": "Des capteurs ouverts aux sprints Timeflux, MNE et MOABB, les rencontres parisiennes accueillent bidouilleurs, chercheurs, designers et curieux."
+      },
+      {
+        "title": "Conférences, hackathons et science ouverte",
+        "body": "Coglab et NeuroTechX Paris animent des conférences publiques, des ateliers pratiques et des pôles locaux lors des hackathons mondiaux."
+      }
+    ],
+    "links": [
+      {
+        "label": "Visiter le site du Coglab (coglab.fr)",
+        "href": "https://coglab.fr/"
+      },
+      {
+        "label": "Rejoindre le Slack NeuroTechX (#_paris)",
+        "href": "https://bit.ly/ntx-slack"
+      },
+      {
+        "label": "Participer à NeuroTechX Paris",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+      }
+    ]
+  }
+}

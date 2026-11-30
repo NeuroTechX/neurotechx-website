@@ -1,0 +1,52 @@
+{
+  "kind": "chapter",
+  "slug": "dallas",
+  "name": "NeuroTechDFW",
+  "location": "Dallas-Fort Worth, Texas",
+  "description": "The Dallas-Fort Worth chapter of NeuroTechX connects neuroengineers, clinicians, researchers, students, and builders across North Texas.",
+  "sections": [
+    {
+      "title": "Meetups & Community",
+      "body": "NeuroTechDFW brings together people across Dallas, Fort Worth, Arlington, Richardson, and Denton for talks, demos, and informal socials around brain-computer interfaces and neural engineering."
+    },
+    {
+      "title": "Hands-On Projects & Workshops",
+      "body": "Members collaborate on open-source biosignal tools, hardware nights, and NeuroTechX workshop kits alongside local university labs and engineering groups."
+    }
+  ],
+  "links": [
+    {
+      "label": "Join NeuroTechX Slack (#_dallas)",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Get involved with NeuroTechDFW",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    }
+  ],
+  "posts": [],
+  "fr": {
+    "location": "Dallas-Fort Worth, Texas",
+    "description": "La section de Dallas-Fort Worth de NeuroTechX rassemble ingénieurs, cliniciens, chercheurs, étudiants et créateurs en neurotechnologie dans le nord du Texas.",
+    "sections": [
+      {
+        "title": "Rencontres et communauté",
+        "body": "NeuroTechDFW réunit la communauté de Dallas, Fort Worth, Arlington, Richardson et Denton autour de présentations, de démonstrations et d'échanges sur les interfaces cerveau-machine."
+      },
+      {
+        "title": "Ateliers et projets pratiques",
+        "body": "Les membres collaborent sur des outils libres de biosignaux, des soirées matériel et les trousses d'atelier NeuroTechX en lien avec les laboratoires de la région."
+      }
+    ],
+    "links": [
+      {
+        "label": "Rejoindre le Slack NeuroTechX (#_dallas)",
+        "href": "https://bit.ly/ntx-slack"
+      },
+      {
+        "label": "Participer à NeuroTechDFW",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+      }
+    ]
+  }
+}

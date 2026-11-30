@@ -1,0 +1,52 @@
+{
+  "kind": "chapter",
+  "slug": "india",
+  "name": "NeuroTechX India",
+  "location": "Bangalore, Kolkata, Mumbai & Across India",
+  "description": "NeuroTechX India connects chapters, university labs, clinicians, students, and builders across Bangalore, Kolkata, Mumbai, Delhi, Kharagpur, and the wider Indian neurotech community.",
+  "sections": [
+    {
+      "title": "Multi-City Forums & Seminars",
+      "body": "From the two-day Neuro 2.0 forum to local meetups in Bangalore, Kolkata, and Mumbai, NeuroTechX India brings together researchers, engineers, clinicians, and founders nationwide."
+    },
+    {
+      "title": "Global Hackathons & Hands-On Training",
+      "body": "Indian hubs and campus communities collaborate on global NeuroTechX hackathons, open-source EEG/BCI workshops, and student mentorship."
+    }
+  ],
+  "links": [
+    {
+      "label": "Join NeuroTechX Slack",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Get involved with NeuroTechX India",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    }
+  ],
+  "posts": [],
+  "fr": {
+    "location": "Bangalore, Kolkata, Mumbai et Inde",
+    "description": "NeuroTechX India relie les sections locales, laboratoires universitaires, cliniciens, étudiants et créateurs à Bangalore, Kolkata, Mumbai, Delhi, Kharagpur et dans toute l'Inde.",
+    "sections": [
+      {
+        "title": "Forums multicentriques et séminaires",
+        "body": "Du forum Neuro 2.0 aux rencontres locales à Bangalore, Kolkata et Mumbai, NeuroTechX India fédère chercheurs, ingénieurs, cliniciens et entrepreneurs."
+      },
+      {
+        "title": "Hackathons mondiaux et formation pratique",
+        "body": "Les pôles indiens et les campus universitaires collaborent lors des hackathons mondiaux NeuroTechX, d'ateliers libres d'EEG/ICM et de programmes de mentorat."
+      }
+    ],
+    "links": [
+      {
+        "label": "Rejoindre le Slack NeuroTechX",
+        "href": "https://bit.ly/ntx-slack"
+      },
+      {
+        "label": "Participer à NeuroTechX India",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+      }
+    ]
+  }
+}
