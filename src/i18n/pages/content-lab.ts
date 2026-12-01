@@ -9,10 +9,13 @@ export default bilingual(
     heading: 'Content Lab de NTX',
     subtitle:
       'Des textes originaux sur la neurotechnologie, signés par les rédacteurs, réviseurs et designers du Content Lab de NeuroTechX.',
-    readOn: 'Lisez nos articles sur',
+    browseStories: 'Parcourir les articles',
+    blogTitle: 'Les articles du Content Lab',
+    blogSubtitle: 'Articles, entrevues et comptes rendus d’événements signés par les bénévoles du Content Lab de NeuroTechX.',
+    blogContribute: 'Participer au Content Lab',
+    blogEmpty: 'Retrouvez tous les articles du Content Lab sur Medium.',
     readOnMedium: 'Lire sur Medium',
     readAllOnMedium: 'Tout lire sur Medium',
-    writeForUs: 'Écrire pour nous',
     aboutTitle: "Qu'est-ce que le Content Lab?",
     aboutBody:
       "Le Content Lab est l'initiative de contenu internationale de NeuroTechX. Nous réunissons des rédacteurs, des réviseurs et des designers, unis par une même passion pour la neurotech, afin de créer du contenu original qui explore l'univers de la neurotechnologie.",
@@ -61,10 +64,13 @@ export default bilingual(
     heading: 'NTX Content Laboratory',
     subtitle:
       "Original writing on neurotechnology — by the NeuroTechX Content Lab's writers, editors, and designers.",
-    readOn: 'Read our articles on',
+    browseStories: 'Browse stories',
+    blogTitle: 'Content Lab stories',
+    blogSubtitle: 'Articles, interviews, and event coverage from the NeuroTechX Content Lab.',
+    blogContribute: 'Get involved with the Content Lab',
+    blogEmpty: 'Find all Content Lab stories on Medium.',
     readOnMedium: 'Read on Medium',
     readAllOnMedium: 'Read all on Medium',
-    writeForUs: 'Write for us',
     aboutTitle: 'What is the Content Lab?',
     aboutBody:
       "The Content Lab is NeuroTechX's global content initiative. We bring together writers, editors and designers, united by a common passion for neurotech, to create original content exploring the world of neurotechnology.",
