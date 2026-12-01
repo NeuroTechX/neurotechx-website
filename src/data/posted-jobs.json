@@ -139,5 +139,36 @@
     ],
     "apply": "Email your resume and a short note about a challenging electronic, embedded or multidisciplinary system you built to job@maxconnectivity.com, with the role title in the subject line.",
     "source": "https://www.maxconnectivity.com/careers/implant-electronics-systems-engineer.html"
+  },
+  {
+    "id": "xtropi-research-coordinator-neuroimaging-bci",
+    "approved": true,
+    "company": "Xtropi",
+    "site": "https://xtropi.com",
+    "title": "Research Coordinator, Human Neuroimaging & BCI",
+    "employment": "Full-time",
+    "location": "Waterloo, ON",
+    "remote": false,
+    "regions": [
+      "north-america"
+    ],
+    "topics": [
+      "bci",
+      "eeg",
+      "neuroimaging"
+    ],
+    "role": "research",
+    "postedAt": "2026-11-30",
+    "expires": "2027-01-29",
+    "summary": "Xtropi, a NeuroAI company working on brain-computer interfaces, is hiring someone to help set up and run its lab: EEG and fNIRS sessions with participants, recruitment and scheduling, equipment and operations, informed consent and research ethics, and onboarding part-time research assistants. On site in Waterloo.",
+    "requirements": [
+      "Bachelor's degree or higher in neuroscience, experimental psychology, cognitive science or a related field",
+      "1 to 2 or more years of human research, including direct EEG and/or fNIRS data collection",
+      "Strong communication and organization skills",
+      "Familiarity with human research ethics and confidential data",
+      "Legally eligible to work in Canada without employer sponsorship"
+    ],
+    "apply": "Apply through Xtropi's LinkedIn job listing (Easy Apply).",
+    "source": "https://www.linkedin.com/jobs/view/4496217151/"
   }
 ]
