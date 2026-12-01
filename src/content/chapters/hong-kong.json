@@ -1,0 +1,52 @@
+{
+  "kind": "chapter",
+  "slug": "hong-kong",
+  "name": "NeuroTechX Hong Kong",
+  "location": "Hong Kong SAR",
+  "description": "The Hong Kong chapter of NeuroTechX connects neural engineers, neuroscientists, clinicians, students, and founders across Hong Kong and the Greater Bay Area.",
+  "sections": [
+    {
+      "title": "Research & Industry Seminars",
+      "body": "NeuroTechX Hong Kong hosts talks and roundtables spanning non-invasive BCIs, neural rehabilitation, neuroimaging, and translational medical devices."
+    },
+    {
+      "title": "Workshops & Student Outreach",
+      "body": "We bring together students and researchers across Hong Kong universities for hands-on biosignal workshops and international NeuroTechX initiatives."
+    }
+  ],
+  "links": [
+    {
+      "label": "Join NeuroTechX Slack",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Get involved with NeuroTechX Hong Kong",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    }
+  ],
+  "posts": [],
+  "fr": {
+    "location": "Hong Kong",
+    "description": "La section de Hong Kong de NeuroTechX relie ingénieurs neuronaux, chercheurs, cliniciens, étudiants et entrepreneurs à Hong Kong et dans la région environnante.",
+    "sections": [
+      {
+        "title": "Séminaires recherche et industrie",
+        "body": "NeuroTechX Hong Kong organise des présentations et des tables rondes sur les ICM non invasives, la réadaptation neurologique et les dispositifs médicaux."
+      },
+      {
+        "title": "Ateliers et rayonnement étudiant",
+        "body": "Nous rassemblons étudiants et chercheurs des universités de Hong Kong autour d'ateliers pratiques sur les biosignaux."
+      }
+    ],
+    "links": [
+      {
+        "label": "Rejoindre le Slack NeuroTechX",
+        "href": "https://bit.ly/ntx-slack"
+      },
+      {
+        "label": "Participer à NeuroTechX Hong Kong",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+      }
+    ]
+  }
+}

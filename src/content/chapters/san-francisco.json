@@ -1,0 +1,36 @@
+{
+  "kind": "chapter",
+  "slug": "san-francisco",
+  "name": "NeuroTechSF",
+  "location": "San Francisco Bay Area",
+  "description": "The San Francisco chapter of NeuroTechX brings together people exploring, researching, and building neurotechnology in the Bay Area.",
+  "sections": [
+    {
+      "title": "Meetups and networking",
+      "body": "Meet researchers, engineers, founders, and other people interested in neurotechnology at local talks and social events."
+    },
+    {
+      "title": "Workshops and hack nights",
+      "body": "Learn from practitioners and build hands-on skills alongside other members of the Bay Area neurotech community."
+    }
+  ],
+  "links": [
+    {
+      "label": "Email sf@neurotechx.com",
+      "href": "mailto:sf@neurotechx.com"
+    },
+    {
+      "label": "Join NeuroTechX Slack and find #_san-francisco",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Follow @neurotechsf on X",
+      "href": "https://x.com/neurotechsf"
+    },
+    {
+      "label": "See a past NeuroTechSF meetup",
+      "href": "https://luma.com/neurotechsf-connexin"
+    }
+  ],
+  "posts": []
+}

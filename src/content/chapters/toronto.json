@@ -1,0 +1,60 @@
+{
+  "kind": "chapter",
+  "slug": "toronto",
+  "name": "NeuroTechTO",
+  "location": "Toronto, Ontario, Canada",
+  "description": "The Toronto chapter of NeuroTechX connects researchers, clinicians, students, and builders across the Greater Toronto Area's neurotechnology ecosystem.",
+  "sections": [
+    {
+      "title": "Community Relaunch & Meetups",
+      "body": "NeuroTechTO brings together members from universities, research hospitals, and neurotech startups across the GTA for talks, demos, and networking."
+    },
+    {
+      "title": "Open Tools & Hack Nights",
+      "body": "Join hands-on sessions exploring EEG hardware, open-source Python decoding pipelines, and translational neuroengineering projects."
+    }
+  ],
+  "links": [
+    {
+      "label": "Follow @neurotechto on X",
+      "href": "https://x.com/neurotechto"
+    },
+    {
+      "label": "Join NeuroTechX Slack (#_toronto)",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Help build NeuroTechTO",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    }
+  ],
+  "posts": [],
+  "fr": {
+    "location": "Toronto, Ontario, Canada",
+    "description": "La section de Toronto de NeuroTechX réunit chercheurs, cliniciens, étudiants et créateurs de l'écosystème neurotechnologique de la région du Grand Toronto.",
+    "sections": [
+      {
+        "title": "Relance de la communauté et rencontres",
+        "body": "NeuroTechTO rassemble les membres des universités, des hôpitaux de recherche et des entreprises neurotech autour de conférences et de démonstrations."
+      },
+      {
+        "title": "Outils libres et soirées pratiques",
+        "body": "Participez à des séances pratiques sur le matériel EEG, les pipelines Python libres et les projets de neuro-ingénierie."
+      }
+    ],
+    "links": [
+      {
+        "label": "Suivre @neurotechto sur X",
+        "href": "https://x.com/neurotechto"
+      },
+      {
+        "label": "Rejoindre le Slack NeuroTechX (#_toronto)",
+        "href": "https://bit.ly/ntx-slack"
+      },
+      {
+        "label": "Contribuer à NeuroTechTO",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+      }
+    ]
+  }
+}

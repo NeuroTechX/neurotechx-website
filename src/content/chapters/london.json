@@ -1,0 +1,60 @@
+{
+  "kind": "chapter",
+  "slug": "london",
+  "name": "NeuroTechX London",
+  "location": "London, United Kingdom",
+  "description": "The London chapter of NeuroTechX anchors a vibrant UK-wide community of neuroengineers, researchers, clinicians, students, and founders.",
+  "sections": [
+    {
+      "title": "Talks, Socials & UK Network",
+      "body": "NeuroTechX London hosts regular speaker evenings, Buzz in Review showcases, and informal pub socials linking academic labs, NHS clinicians, and neurotech builders across London and the UK."
+    },
+    {
+      "title": "Hackathons & University Partnerships",
+      "body": "We collaborate closely with UK university societies and open-science groups on annual hackathons, hands-on BCI tutorials, and career mentorship."
+    }
+  ],
+  "links": [
+    {
+      "label": "Follow @NeuroTechLDN on X",
+      "href": "https://x.com/NeuroTechLDN"
+    },
+    {
+      "label": "Join NeuroTechX Slack (#_london)",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Get involved with NeuroTechX London",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    }
+  ],
+  "posts": [],
+  "fr": {
+    "location": "Londres, Royaume-Uni",
+    "description": "La section londonienne de NeuroTechX fédère une communauté active de chercheurs, cliniciens, ingénieurs, étudiants et entrepreneurs à travers le Royaume-Uni.",
+    "sections": [
+      {
+        "title": "Conférences, rencontres et réseau britannique",
+        "body": "NeuroTechX London organise des soirées de conférences, des revues annuelles et des rencontres informelles reliant laboratoires, cliniciens et créateurs."
+      },
+      {
+        "title": "Hackathons et partenariats universitaires",
+        "body": "Nous collaborons avec les associations étudiantes britanniques sur des hackathons, des ateliers pratiques d'ICM et du mentorat professionnel."
+      }
+    ],
+    "links": [
+      {
+        "label": "Suivre @NeuroTechLDN sur X",
+        "href": "https://x.com/NeuroTechLDN"
+      },
+      {
+        "label": "Rejoindre le Slack NeuroTechX (#_london)",
+        "href": "https://bit.ly/ntx-slack"
+      },
+      {
+        "label": "Participer à NeuroTechX London",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+      }
+    ]
+  }
+}

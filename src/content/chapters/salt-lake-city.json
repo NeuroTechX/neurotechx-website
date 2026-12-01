@@ -1,0 +1,53 @@
+{
+  "kind": "chapter",
+  "slug": "salt-lake-city",
+  "name": "NeurotechSLC",
+  "location": "Salt Lake City, Utah",
+  "description": "Meet the NeuroTechX community for neurotechnology and neuroengineering in Utah.",
+  "sections": [
+    {
+      "title": "Our Mission",
+      "body": "NeurotechSLC exists to connect people across Salt Lake City who are working on, studying, or simply curious about neurotechnology. We bring together neuroscience, engineering, and design so members can build knowledge, build projects, and build relationships with each other. As the local chapter of NeurotechX, we carry forward its global mission: advancing neurotechnology through community, education, and professional development."
+    },
+    {
+      "title": "Community",
+      "body": "We host meetups, talks, and social events for anyone in the Salt Lake City area interested in neurotech, from students and researchers to engineers and hobbyists. Our community lives both in person and online, through the global NeurotechX Slack, where you can find our local channel and connect with members around the world."
+    },
+    {
+      "title": "Education",
+      "body": "Neurotechnology spans a lot of ground: neuroscience, hardware, software, ethics, and more. We organize workshops and discussions to help members learn the fundamentals and go deeper into the areas that interest them, and we point members toward NeurotechX's broader library of courses, webinars, and learning resources."
+    },
+    {
+      "title": "Networking & Professional Development",
+      "body": "Whether you are looking for collaborators, mentors, or your next role, NeurotechSLC is a place to meet people building careers in neurotechnology. Members get access to the NeurotechX community's job board, expert connections, and a network of chapters and student clubs across the world."
+    }
+  ],
+  "links": [
+    {
+      "label": "Events & calendar on Luma",
+      "href": "https://lu.ma/neurotechslc"
+    },
+    {
+      "label": "Sign up for the local newsletter",
+      "href": "https://forms.gle/cTxeVqZQhFMcEWaf6"
+    },
+    {
+      "label": "Join the NeuroTechX Slack",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    },
+    {
+      "label": "Email leonardo.ferrisi@neurotechx.com",
+      "href": "mailto:leonardo.ferrisi@neurotechx.com"
+    }
+  ],
+  "posts": [
+    {
+      "date": "2026-09-03",
+      "title": "Welcome to NeurotechSLC",
+      "paragraphs": [
+        "NeurotechSLC is officially online. We are the Salt Lake City chapter of NeurotechX, a global community connecting neuroscience, engineering, and technology.",
+        "Over the coming months we will be organizing meetups, workshops, and networking events for anyone in the Salt Lake City area interested in neurotechnology. Join the Slack or sign up for the newsletter below to hear about what's next."
+      ]
+    }
+  ]
+}

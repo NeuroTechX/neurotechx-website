@@ -1,0 +1,60 @@
+{
+  "kind": "chapter",
+  "slug": "montreal",
+  "name": "NeuroTechMTL",
+  "location": "Montréal, Québec, Canada",
+  "description": "Where NeuroTechX began in 2015: the Montréal chapter connects neuroscience institutes, AI researchers, students, and hardware hackers in both French and English.",
+  "sections": [
+    {
+      "title": "Hack Nights & Open Science",
+      "body": "Founded as Société BCI Montréal, NeuroTechMTL has a long tradition of bilingual hack nights, open BCI workshops, and collaborative open-source projects across Montréal's universities and labs."
+    },
+    {
+      "title": "Talks, Demos & Student Bridges",
+      "body": "We bring together students, researchers, clinicians, and builders from across Québec to share work in electrophysiology, neuroimaging, neuroAI, and open hardware."
+    }
+  ],
+  "links": [
+    {
+      "label": "Follow @NeuroTechMTL on X",
+      "href": "https://x.com/NeuroTechMTL"
+    },
+    {
+      "label": "Join NeuroTechX Slack (#_montreal)",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Get involved with NeuroTechMTL",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    }
+  ],
+  "posts": [],
+  "fr": {
+    "location": "Montréal, Québec, Canada",
+    "description": "Là où NeuroTechX est née en 2015 : la section montréalaise rassemble instituts de neurosciences, chercheurs en IA, étudiants et bidouilleurs matériel en français et en anglais.",
+    "sections": [
+      {
+        "title": "Soirées de hacking et science ouverte",
+        "body": "Fondée sous le nom de Société BCI Montréal, NeuroTechMTL perpétue une tradition d'ateliers ICM ouverts, de soirées pratiques bilingues et de logiciels libres avec les universités et laboratoires montréalais."
+      },
+      {
+        "title": "Conférences, démonstrations et ponts étudiants",
+        "body": "Nous réunissons étudiants, chercheurs, cliniciens et créateurs du Québec autour de l'électrophysiologie, de la neuroimagerie, de la neuro-IA et du matériel libre."
+      }
+    ],
+    "links": [
+      {
+        "label": "Suivre @NeuroTechMTL sur X",
+        "href": "https://x.com/NeuroTechMTL"
+      },
+      {
+        "label": "Rejoindre le Slack NeuroTechX (#_montreal)",
+        "href": "https://bit.ly/ntx-slack"
+      },
+      {
+        "label": "Participer à NeuroTechMTL",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+      }
+    ]
+  }
+}

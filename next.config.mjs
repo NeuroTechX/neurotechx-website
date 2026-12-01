@@ -128,10 +128,21 @@ const TRANSLATED_LESSONS = fs
   .sort()
   .join(',');
 
+const TRANSLATED_CHAPTERS = fs
+  .readdirSync('src/content/chapters')
+  .filter((file) => file.endsWith('.json') && !file.startsWith('_'))
+  .filter((file) => {
+    const data = JSON.parse(fs.readFileSync(`src/content/chapters/${file}`, 'utf8'));
+    return Boolean(data.fr && Array.isArray(data.fr.sections) && data.fr.sections.length > 0);
+  })
+  .map((file) => file.slice(0, -'.json'.length))
+  .sort()
+  .join(',');
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   poweredByHeader: false,
-  env: { TRANSLATED_LESSONS },
+  env: { TRANSLATED_LESSONS, TRANSLATED_CHAPTERS },
   async headers() {
     return [
       {

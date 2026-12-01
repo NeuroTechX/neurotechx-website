@@ -1,5 +1,5 @@
 import Link from '@/components/LocaleLink';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { FEATURED_CHAPTERS, OTHER_CHAPTERS, STUDENT_CLUBS, STATUS_COLOR, cityIn, type ChapterStatus } from '@/lib/chapters';
 import type { Locale } from '@/i18n';
 import type community from '@/i18n/pages/community';
@@ -49,55 +49,69 @@ export default function Chapters({ lang, t }: { lang: Locale; t: Text }) {
 
       {/* Featured / largest chapters */}
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {FEATURED_CHAPTERS.map((c) => (
-          <a
-            key={c.name}
-            href={c.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group flex flex-col rounded-xl border border-[var(--border)] bg-[var(--surface-1)] p-6 transition hover:border-neuro-accent hover:-translate-y-0.5"
-          >
-            <div className="mb-3 flex items-center justify-between gap-2">
-              <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">{cityIn(c.city, lang)}</span>
-              <span className="rounded-full px-2.5 py-0.5 text-xs font-semibold" style={statusStyle(c.status)}>
-                {t.status[c.status]}
-              </span>
-            </div>
-            <h3 className="mb-2 text-lg font-bold leading-snug group-hover:text-neuro-accent transition-colors">{c.name}</h3>
-            {c.note && (
-              <p className="mb-4 flex-1 text-sm text-muted-foreground">{(lang === 'fr' && c.fr?.note) || c.note}</p>
-            )}
-            <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
-              <span className="inline-flex items-center gap-1 font-semibold text-neuro-accent">
-                {(lang === 'fr' && c.fr?.linkLabel) || c.linkLabel || t.visit} <ArrowUpRight width={15} height={15} />
-              </span>
-              {c.slack && (
-                <span className="rounded bg-[var(--surface-2)] px-2 py-0.5 font-mono text-xs text-muted-foreground">
-                  Slack: {c.slack}
+        {FEATURED_CHAPTERS.map((c) => {
+          const internal = c.url.startsWith('/');
+          const ChapterLink = internal ? Link : 'a';
+          return (
+            <ChapterLink
+              key={c.name}
+              href={c.url}
+              target={internal ? undefined : '_blank'}
+              rel={internal ? undefined : 'noopener noreferrer'}
+              className="group flex flex-col rounded-xl border border-[var(--border)] bg-[var(--surface-1)] p-6 transition hover:border-neuro-accent hover:-translate-y-0.5"
+            >
+              <div className="mb-3 flex items-center justify-between gap-2">
+                <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">{cityIn(c.city, lang)}</span>
+                <span className="rounded-full px-2.5 py-0.5 text-xs font-semibold" style={statusStyle(c.status)}>
+                  {t.status[c.status]}
                 </span>
+              </div>
+              <h3 className="mb-2 text-lg font-bold leading-snug group-hover:text-neuro-accent transition-colors">{c.name}</h3>
+              {c.note && (
+                <p className="mb-4 flex-1 text-sm text-muted-foreground">{(lang === 'fr' && c.fr?.note) || c.note}</p>
               )}
-            </div>
-          </a>
-        ))}
+              <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+                <span className="inline-flex items-center gap-1 font-semibold text-neuro-accent">
+                  {(lang === 'fr' && c.fr?.linkLabel) || c.linkLabel || t.visit}{' '}
+                  {internal ? <ArrowRight width={15} height={15} /> : <ArrowUpRight width={15} height={15} />}
+                </span>
+                {c.slack && (
+                  <span className="rounded bg-[var(--surface-2)] px-2 py-0.5 font-mono text-xs text-muted-foreground">
+                    Slack: {c.slack}
+                  </span>
+                )}
+              </div>
+            </ChapterLink>
+          );
+        })}
       </div>
 
       {/* All other chapters */}
       <div className="mt-10">
         <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-muted-foreground">{t.more}</h3>
         <div className="flex flex-wrap gap-2.5">
-          {OTHER_CHAPTERS.map((c) => (
-            <a
-              key={c.name}
-              href={c.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--surface-1)] px-3.5 py-1.5 text-sm font-medium transition hover:border-neuro-accent hover:text-neuro-accent"
-              title={t.status[c.status]}
-            >
-              <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: STATUS_COLOR[c.status] }} />
-              {cityIn(c.city, lang)} <ArrowUpRight width={13} height={13} className="opacity-60" />
-            </a>
-          ))}
+          {OTHER_CHAPTERS.map((c) => {
+            const internal = c.url.startsWith('/');
+            const ChipLink = internal ? Link : 'a';
+            return (
+              <ChipLink
+                key={c.name}
+                href={c.url}
+                target={internal ? undefined : '_blank'}
+                rel={internal ? undefined : 'noopener noreferrer'}
+                className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--surface-1)] px-3.5 py-1.5 text-sm font-medium transition hover:border-neuro-accent hover:text-neuro-accent"
+                title={t.status[c.status]}
+              >
+                <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: STATUS_COLOR[c.status] }} />
+                {cityIn(c.city, lang)}{' '}
+                {internal ? (
+                  <ArrowRight width={13} height={13} className="opacity-60" />
+                ) : (
+                  <ArrowUpRight width={13} height={13} className="opacity-60" />
+                )}
+              </ChipLink>
+            );
+          })}
         </div>
       </div>
 
