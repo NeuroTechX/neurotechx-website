@@ -57,5 +57,15 @@ export const studentClubs: StudentClub[] = [
         logo: "/images/clubs/manchester.png",
         website: "https://linktr.ee/neurotechnologysociety",
         description: "Student society running talks on EEG, neuroimaging and neuromorphic computing, plus a Python for Everyone series. Recorded sessions are on its YouTube channel."
+    },
+    {
+        name: "UChicago Neurotech",
+        university: "University of Chicago",
+        location: "Chicago, IL",
+        logo: "https://uchicago-neurotech.github.io/images/branding/logo.svg",
+        website: "https://uchicago-neurotech.github.io/",
+        github: "https://github.com/uchicago-neurotech",
+        email: "iroblesrazzaq@uchicago.edu",
+        description: "Students build brain-computer interfaces, record and decode EEG signals, and take part in neuroscience research on campus."
     }
 ];
