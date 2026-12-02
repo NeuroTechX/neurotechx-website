@@ -2,7 +2,7 @@ export interface StudentClub {
     name: string;
     university: string;
     location: string;
-    logo: string; // Path to image in /public/clubs/ or external URL
+    logo?: string; // Path to a logo in public/images/clubs
     website?: string;
     github?: string;
     email?: string;
@@ -14,7 +14,6 @@ export const studentClubs: StudentClub[] = [
         name: "NeuroTech Berkeley",
         university: "University of California, Berkeley",
         location: "Berkeley, CA",
-        logo: "/images/clubs/berkeley.png", // Placeholder
         website: "https://neurotech.berkeley.edu",
         github: "https://github.com/NeuroTech-Berkeley",
         description: "Focusing on BCI projects, education, and the annual California Neurotechnology Conference."
@@ -23,7 +22,6 @@ export const studentClubs: StudentClub[] = [
         name: "NeuroTechSC",
         university: "University of California, Santa Cruz",
         location: "Santa Cruz, CA",
-        logo: "/images/clubs/ucsc.png",
         website: "https://neurotech.ucsc.edu/",
         description: "Exploring the intersection of neuroscience and technology through hardware and software projects."
     },
@@ -32,7 +30,6 @@ export const studentClubs: StudentClub[] = [
         name: "MINT (Michigan NeuroTech)",
         university: "University of Michigan",
         location: "Ann Arbor, MI",
-        logo: "/images/clubs/michigan.png",
         website: "https://mint.engin.umich.edu/",
         description: "Michigan's premier neurotechnology student design team."
     },
@@ -40,21 +37,18 @@ export const studentClubs: StudentClub[] = [
         name: "Polycortex",
         university: "Polytechnique Montréal",
         location: "Montréal, QC",
-        logo: "/images/clubs/polycortex.png",
         description: "Student committee dedicated to neurotechnology and biomedical engineering."
     },
     {
         name: "Synapse",
         university: "McGill University",
         location: "Montréal, QC",
-        logo: "/images/clubs/synapse.png",
         description: "McGill's undergraduate neurotechnology group."
     },
     {
         name: "UoM NeuroTech Society",
         university: "University of Manchester",
         location: "Manchester, UK",
-        logo: "/images/clubs/manchester.png",
         website: "https://linktr.ee/neurotechnologysociety",
         description: "Student society running talks on EEG, neuroimaging and neuromorphic computing, plus a Python for Everyone series. Recorded sessions are on its YouTube channel."
     },
@@ -62,10 +56,96 @@ export const studentClubs: StudentClub[] = [
         name: "UChicago Neurotech",
         university: "University of Chicago",
         location: "Chicago, IL",
-        logo: "https://uchicago-neurotech.github.io/images/branding/logo.svg",
+        logo: "/images/clubs/uchicago.png",
         website: "https://uchicago-neurotech.github.io/",
         github: "https://github.com/uchicago-neurotech",
         email: "iroblesrazzaq@uchicago.edu",
         description: "Students build brain-computer interfaces, record and decode EEG signals, and take part in neuroscience research on campus."
+    },
+    {
+        name: "Longhorn Neurotech",
+        university: "The University of Texas at Austin",
+        location: "Austin, TX",
+        website: "https://lhneurotech.net/",
+        description: "Members explore neural engineering through brain-computer interface projects, guest talks, and the NeuroTechX student competition."
+    },
+    {
+        name: "Imperial College Neurotech Society",
+        university: "Imperial College London",
+        location: "London, UK",
+        website: "https://iclneurotech.co.uk/",
+        email: "Neurotechnologysoc@imperial.ac.uk",
+        description: "Students build neurotechnology projects and organize the London Neurotechnology Hackathon and symposia."
+    },
+    {
+        name: "UCL Neuroscience Society – Neurotech Division",
+        university: "University College London",
+        location: "London, UK",
+        website: "https://www.uclneurosoc.com/committee-202526",
+        description: "The society’s Neurotech Division brings together student officers working on neurotechnology, outreach, and communications."
+    },
+    {
+        name: "Oxford Neurotech",
+        university: "University of Oxford",
+        location: "Oxford, UK",
+        website: "https://oxneurotech.com/",
+        description: "Students use EEG signals in projects on music and cognitive load, and host talks on neurotechnology."
+    },
+    {
+        name: "Neurotech X Columbia",
+        university: "Columbia University",
+        location: "New York, NY",
+        website: "https://neurotech-x-columbia.github.io/",
+        description: "Members research brain-computer interfaces and NeuroAI and host talks with researchers from academia and industry."
+    },
+    {
+        name: "Neurotech@Penn",
+        university: "University of Pennsylvania",
+        location: "Philadelphia, PA",
+        website: "https://pennclubs.com/club/neurotechpenn-nap/",
+        description: "Undergraduate and graduate students use brain-computer interface hardware in team projects and hackathons."
+    },
+    {
+        name: "Johns Hopkins Undergraduate Brain Computer Interface Society",
+        university: "Johns Hopkins University",
+        location: "Baltimore, MD",
+        website: "https://jhu.campusgroups.com/jhubcis/home/",
+        description: "Undergraduates collaborate on neuroengineering projects and meet to discuss brain-computer interface research."
+    },
+    {
+        name: "CruX UCLA",
+        university: "University of California, Los Angeles",
+        location: "Los Angeles, CA",
+        website: "https://www.cruxucla.com/",
+        description: "Members learn through technical workshops, mentorship, and intercollegiate brain-computer interface competitions."
+    },
+    {
+        name: "Neurotech at USC",
+        university: "University of Southern California",
+        location: "Los Angeles, CA",
+        website: "https://engage.usc.edu/Neurotechusc/club_signup",
+        description: "Students work on year-long research projects and run workshops on fMRI and EEG data analysis."
+    },
+    {
+        name: "Merlin Neurotech",
+        university: "Queen’s University",
+        location: "Kingston, ON",
+        website: "https://linktr.ee/merlin_neurotech",
+        description: "Students explore neurotechnology through team projects and brain-computer interface hackathons."
+    },
+    {
+        name: "NeuroTech@UIUC",
+        university: "University of Illinois Urbana-Champaign",
+        location: "Urbana-Champaign, IL",
+        website: "https://uiucneurotech.web.illinois.edu/team/",
+        email: "uiucneurotech@gmail.com",
+        description: "Student teams work on virtual reality neurofeedback, publish a neurotechnology magazine, and run educational outreach."
+    },
+    {
+        name: "NeurotechUofT",
+        university: "University of Toronto",
+        location: "Toronto, ON",
+        website: "https://neurotechuoft.ca/",
+        description: "This student design team develops neurotechnology for post-stroke rehabilitation and Parkinson’s tremor research."
     }
 ];

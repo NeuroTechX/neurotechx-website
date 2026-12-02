@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from '@/components/LocaleLink';
 import { ArrowRight, Github, Globe, Mail, PlusCircle } from 'lucide-react';
 import { studentClubs } from '@/data/clubs';
@@ -49,8 +50,11 @@ export default async function StudentClubsPage({ params }: PageProps<'/[lang]/st
                                 <div className={styles.cardPadding}>
                                     <div className={styles.cardHeader}>
                                         <div className={styles.logoPlaceholder}>
-                                            {/* In a real app, use next/image. Using placeholder for now if logo fails or is missing */}
-                                            <span>{club.name.substring(0, 2)}</span>
+                                            {club.logo ? (
+                                                <Image src={club.logo} alt="" width={64} height={64} className={styles.clubLogo} />
+                                            ) : (
+                                                <span>{club.name.substring(0, 2)}</span>
+                                            )}
                                         </div>
                                         <div className={styles.socialLinks}>
                                             {club.website && (
