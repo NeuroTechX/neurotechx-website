@@ -118,7 +118,7 @@ export default async function ReportsPage({ params }: PageProps<'/[lang]/reports
                 </div>
             </section>
 
-            <section className="mb-14">
+            <section id="podcasts" className="mb-14 scroll-mt-24">
                 <h2 className="mb-2 text-2xl font-bold">{t.listenTitle}</h2>
                 <p className="mb-6 max-w-3xl text-muted-foreground">{t.listenBody}</p>
                 <div className="grid gap-6 md:grid-cols-2">
