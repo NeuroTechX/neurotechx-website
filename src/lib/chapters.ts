@@ -1,3 +1,5 @@
+import { studentClubs } from '@/data/clubs';
+
 // NeuroTechX local chapters.
 // Status drives the badge; `featured` promotes a chapter to a large card.
 
@@ -121,19 +123,11 @@ export const CHAPTERS: Chapter[] = [
   { name: 'NeuroTechX Melbourne', city: 'Melbourne, Australia', status: 'inactive', url: JOIN },
 ];
 
-// Student clubs that organized / competed in Global NeuroHack 2026.
-// (Sourced from GNH 2026 coverage, not the deprecated student-clubs directory —
-//  add/prune as the roster is confirmed; some links pending.)
 export const STUDENT_CLUBS: StudentClub[] = [
-  { name: 'NeuroTechSC', school: 'UC Santa Cruz', country: 'USA', url: 'https://neurotech.ucsc.edu/' },
-  { name: 'Neurotech@Berkeley', school: 'UC Berkeley', country: 'USA', url: 'https://neurotech.berkeley.edu/' },
+  ...studentClubs.map(({ name, university, website }) => ({ name, school: university, url: website })),
+  // Additional groups from the Global NeuroHack roster without directory profiles.
   { name: 'Neurotech@Davis', school: 'UC Davis', country: 'USA' },
   { name: 'McGill NeuroTech', school: 'McGill University', country: 'Canada', url: 'https://www.facebook.com/McGillNeurotech' },
-  { name: 'JHU BCI Society', school: 'Johns Hopkins University', country: 'USA', url: 'https://jhu.campusgroups.com/jhubcis/home/' },
-  { name: 'Penn Neurotech', school: 'University of Pennsylvania', country: 'USA' },
-  { name: 'Neurotech X Columbia', school: 'Columbia University', country: 'USA', url: 'https://neurotech-x-columbia.github.io/' },
-  { name: 'Longhorn Neurotech', school: 'UT Austin', country: 'USA' },
-  { name: 'Imperial College Neurotech', school: 'Imperial College London', country: 'UK' },
   { name: 'Neurotech UCB', school: 'Universidad Católica Boliviana', country: 'Bolivia', url: 'https://ntxucb.github.io/' },
 ];
 
