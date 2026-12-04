@@ -4,7 +4,10 @@ import EventsList from '@/components/EventsList';
 import FlagshipEvents from '@/components/FlagshipEvents';
 import Link from '@/components/LocaleLink';
 import { ArrowRight, Calendar } from 'lucide-react';
+import JsonLd from '@/components/JsonLd';
 import { alternatesFor, pageLocale } from '@/i18n';
+import { sortedEvents } from '@/lib/events';
+import { eventJsonLd } from '@/lib/structured-data';
 import text from '@/i18n/pages/events';
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/events'>): Promise<Metadata> {
@@ -18,8 +21,13 @@ const LUMA = 'https://luma.com/neurotechx';
 export default async function EventsPage({ params }: PageProps<'/[lang]/events'>) {
     const lang = await pageLocale(params);
     const t = text[lang];
+    // schema.org Event data for upcoming events that have a start date
+    const upcoming = sortedEvents()
+        .filter((e) => !e.past)
+        .flatMap((e) => eventJsonLd(e, lang) ?? []);
     return (
         <div className="container py-12">
+            {upcoming.map((data) => <JsonLd key={data.name} data={data} />)}
             <PageHeader eyebrow={t.title} title={t.title} subtitle={t.subtitle} />
 
             <section className="mb-14">
