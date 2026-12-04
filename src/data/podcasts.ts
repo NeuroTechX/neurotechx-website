@@ -1,5 +1,5 @@
 // Neurotech podcasts shown on /reports under "Who to listen to".
-// Hosts, links and activity checked against each show's own feed on 2026-11-28.
+// Hosts, links and activity checked against each show's site or feed.
 // Only shows that published an episode in the last few months are listed.
 
 export interface Podcast {
@@ -38,5 +38,26 @@ export const podcasts: Podcast[] = [
         about: 'Long-running interviews with the people behind brain-machine interfaces and neural implants, with more than 250 episodes.',
         fr: "Une longue série d'entrevues avec les personnes derrière les interfaces cerveau-machine et les implants neuronaux, qui compte plus de 250 épisodes.",
         href: 'https://podcasts.apple.com/us/podcast/neural-implant-podcast-the-people-behind-brain/id1225709429',
+    },
+    {
+        name: 'Neural Threads',
+        by: 'Amirreza Bahramani and Rudy Gelb-Bicknell',
+        about: 'Discussions of recent neuroscience papers and how ideas in the field have developed, hosted by two doctoral students at UCL’s Sainsbury Wellcome Centre.',
+        fr: 'Deux doctorants du Sainsbury Wellcome Centre de l’UCL discutent de publications récentes et de l’évolution des idées en neurosciences.',
+        href: 'https://neuralthreadspodcast.com/',
+    },
+    {
+        name: 'Brain Inspired',
+        by: 'Paul Middlebrooks',
+        about: 'In-depth interviews on the connections between neuroscience and artificial intelligence, with conversations on cognition, consciousness, and philosophy.',
+        fr: 'Des entrevues approfondies sur les liens entre les neurosciences et l’intelligence artificielle, ainsi que sur la cognition, la conscience et la philosophie.',
+        href: 'https://www.thetransmitter.org/brain-inspired/',
+    },
+    {
+        name: 'Theoretical Neuroscience Podcast',
+        by: 'Gaute Einevoll',
+        about: 'Conversations on theoretical and computational neuroscience for students and researchers, including models of neurons, circuits, and brain activity.',
+        fr: 'Des conversations sur les neurosciences théoriques et computationnelles destinées aux étudiants et aux chercheurs, notamment sur les modèles de neurones, de circuits et d’activité cérébrale.',
+        href: 'https://www.thetransmitter.org/theoretical-neuroscience-podcast/',
     },
 ];
