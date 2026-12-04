@@ -5,9 +5,11 @@ import remarkGfm from 'remark-gfm';
 import rehypeSlug from 'rehype-slug';
 import Link from '@/components/LocaleLink';
 import { MdxLink } from '@/components/DockitRenderer';
+import JsonLd from '@/components/JsonLd';
 import { alternatesFor, pageLocale } from '@/i18n';
 import text from '@/i18n/pages/learn';
 import { getContributors, getLesson, getLessonSlugs, getModules } from '@/lib/lessons';
+import { lessonJsonLd } from '@/lib/structured-data';
 import { erpText } from '@/content/learn/erp-averaging';
 import { filteringText } from '@/content/learn/eeg-filtering';
 import { firstEegText } from '@/content/learn/first-eeg';
@@ -70,6 +72,7 @@ export default async function LessonPage({ params }: Props) {
 
     return (
         <div className="container mx-auto px-4 py-8">
+            <JsonLd data={lessonJsonLd(lesson, text[lesson.lang].lessons.modules[lesson.module])} />
             <p className="mb-6 text-sm">
                 <Link href="/learn#lessons" className="text-neuro-accent hover:underline">{t.lesson.back}</Link>
             </p>

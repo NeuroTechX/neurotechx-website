@@ -2,7 +2,7 @@ import { ImageResponse } from 'next/og';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
-export const alt = 'NeuroTechX — The global neurotechnology community';
+export const alt = 'NeuroTechX: The international neurotechnology community';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -29,8 +29,8 @@ export default async function Image() {
         <div style={{ display: 'flex', fontSize: 104, fontWeight: 800, color: '#f3f4f7', letterSpacing: '-0.04em' }}>
           NeuroTech<span style={{ color: '#22d3ee' }}>X</span>
         </div>
-        <div style={{ display: 'flex', marginTop: 28, fontSize: 42, color: '#9aa1ad', maxWidth: 920 }}>
-          The global neurotechnology community
+        <div style={{ display: 'flex', marginTop: 28, fontSize: 42, color: '#9aa1ad', maxWidth: 1020 }}>
+          The international neurotechnology community
         </div>
         <div
           style={{

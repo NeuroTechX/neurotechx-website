@@ -9,12 +9,16 @@
 - [Chapter and club guide](https://neurotechx.org/guide): full guide to starting, running and growing a NeuroTechX chapter or student club
 - [Student clubs](https://neurotechx.org/students): university neurotechnology clubs connected with NeuroTechX and starter project ideas
 - [Newsletter](https://neurotechx.org/newsletter): the NeuroTechX newsletter and archive
+- [News](https://neurotechx.org/news): NeuroTechX announcements, Content Lab posts and Bluesky posts, newest first
+- [News RSS feed](https://neurotechx.org/feed.xml): RSS feed of the News page
 - [Volunteer](https://neurotechx.org/join-the-team): open volunteer roles
 - [Volunteer handbook](https://neurotechx.org/handbook): how volunteers join, tools and access, contributor agreement, privacy and governance
 
 ## Opportunities
 
 - [Events](https://neurotechx.org/events): neurotech, BCI and neuroscience conferences, meetups and hackathons
+- [Global NeuroHack](https://neurotechx.org/events/neurohack): the 2027 neurotech hackathon, the 2026 edition and earlier NeuroTechX hackathons
+- [California Neurotechnology Conference](https://neurotechx.org/events/california-neurotechnology-conference): annual conference organized by student clubs at California universities, with past editions
 - [Jobs](https://neurotechx.org/jobs): neurotechnology job listings, updated from company job boards and employer submissions
 - [Funding](https://neurotechx.org/funding): grants, fellowships, awards and start-up programmes for neurotech
 
@@ -22,6 +26,7 @@
 
 - [Start learning neurotech](https://neurotechx.org/learn): 4-step learning pathway and 15 free NeuroTechX lessons (BCI 101 and Neuroscience 101)
 - [Education](https://neurotechx.org/education): degree programmes, microcredentials, courses, webinars and learning resources
+- [Industry webinars](https://neurotechx.org/education/webinars): recent videos from partner channels and the NeuroTechX webinar archive
 - [The NeuroTech Primer](https://neurotechx.org/primer): beginner's guide to neurotechnology written by the community
 - [Glossary](https://neurotechx.org/glossary): plain-language definitions of BCI, EEG, neuromodulation, standards and regulatory terms
 - [Safety, Ethics & Regulation](https://neurotechx.org/safety-and-ethics): DIY and lab safety, neural data privacy, neuroethics and regulatory pathways
@@ -32,6 +37,7 @@
 ## Build
 
 - [Open-source projects](https://neurotechx.org/projects): BCI benchmarks (MOABB), open challenges and leaderboards, EEG/neuroimaging toolkits and community repositories
+- [Free compute](https://neurotechx.org/compute): the Neuroscience Gateway (NSG) of the San Diego Supercomputer Center, the software it offers, how to get an account and how to use it with nsg-agent-kit
 - [GitHub](https://github.com/NeuroTechX): NeuroTechX open-source repositories
 
 ## About
@@ -42,4 +48,5 @@
 - [Privacy Policy](https://neurotechx.org/privacy)
 - [Donate](https://neurotechx.org/donate)
 - [Version française](https://neurotechx.org/fr): French edition of neurotechx.org
+- [Full text](https://neurotechx.org/llms-full.txt): this overview followed by the full English text of the lessons, the glossary, the chapter and club guide and the volunteer handbook, in one plain-text file
 - Contact: info@neurotechx.org
