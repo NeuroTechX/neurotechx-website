@@ -79,6 +79,11 @@ export function parsePublicPath(pathname: string): [Locale, string] {
   if (pathname === '/fr' || pathname.startsWith('/fr/')) {
     return ['fr', toEnglishSegments(pathname.slice(3)) || '/'];
   }
+  // While a page is rendered on the server, the pathname is the internal one (/en/learn). Without
+  // this, the English pages' link to French came out as /fr/en/apprendre, which does not exist.
+  if (pathname === '/en' || pathname.startsWith('/en/')) {
+    return ['en', pathname.slice(3) || '/'];
+  }
   return ['en', pathname];
 }
 
