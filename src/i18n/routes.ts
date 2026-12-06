@@ -21,6 +21,7 @@ const FR_SEGMENTS: Record<string, string> = {
   'chapter-guidelines': 'lignes-directrices',
   'start-a-chapter': 'fonder-une-section',
   'content-lab': 'content-lab',
+  rooms: 'salons',
   learn: 'apprendre',
   education: 'formation',
   webinars: 'webinaires',
@@ -93,7 +94,7 @@ export const TRANSLATED_ROUTES = new Set<string>([
   '/', '/events', '/about', '/community',
   '/join-the-team', '/donate', '/transparency', '/code-of-conduct', '/privacy',
   '/learn', '/education', '/education/webinars', '/primer', '/glossary', '/safety-and-ethics', '/students', '/newsletter',
-  '/content-lab', '/reports', '/ecosystem', '/funding', '/projects', '/learn/syllabus', '/compute', '/news',
+  '/content-lab', '/rooms', '/reports', '/ecosystem', '/funding', '/projects', '/learn/syllabus', '/compute', '/news',
   '/events/neurohack', '/events/california-neurotechnology-conference',
   ...LEARN_LAB_PATHS, ...PRIMER_CHECKS.map(({ slug }) => primerCheckPath(slug)),
 ]);

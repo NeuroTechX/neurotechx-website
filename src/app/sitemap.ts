@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/learn', '/education', '/education/webinars', '/education/getting-started', '/education/resources', '/primer',
     '/glossary', '/safety-and-ethics', '/learn/syllabus', '/compute',
     ...LEARN_LAB_PATHS, ...PRIMER_CHECKS.map(({ slug }) => primerCheckPath(slug)),
-    '/news', '/events', '/events/neurohack', '/events/california-neurotechnology-conference', '/projects', '/ecosystem', '/reports', '/content-lab', '/newsletter', '/jobs', '/funding', '/join-the-team',
+    '/news', '/events', '/events/neurohack', '/events/california-neurotechnology-conference', '/projects', '/ecosystem', '/reports', '/content-lab', '/rooms', '/newsletter', '/jobs', '/funding', '/join-the-team',
     '/transparency', '/donate', '/students', '/students/start-a-club', '/code-of-conduct', '/privacy',
     '/ntx-services-partnership-termination',
     ...getLessonSlugs().map((slug) => `/learn/${slug}`),
