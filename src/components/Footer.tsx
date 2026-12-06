@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/IntentLink';
 import { Linkedin, Instagram, Youtube, Github, Facebook } from 'lucide-react';
 import type { Dictionary } from '@/i18n/fr';
 import { localizePath, type Locale } from '@/i18n/routes';
