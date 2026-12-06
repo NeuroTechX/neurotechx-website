@@ -91,6 +91,11 @@ export default bilingual(
           body: 'Traitement numérique du signal pour les séries temporelles neuronales : filtrage, analyse spectrale et simulation.',
           href: 'https://neurodsp-tools.github.io/neurodsp/',
         },
+        {
+          name: 'Banc d’essai M/EEG sur l’âge cérébral et Coffeine',
+          body: "Régression par matrices de covariance par bancs de filtres et banc d'essai reproductible sur l'âge cérébral à partir de la M/EEG au repos (Gramfort, Engemann et coll.).",
+          href: 'https://meeg-ml-benchmarks.github.io/brain-age-benchmark-paper/',
+        },
       ],
     },
     standards: {
@@ -494,6 +499,11 @@ export default bilingual(
           name: 'NeuroDSP',
           body: 'Digital signal processing for neural time series. Filtering, spectral analysis, and simulation.',
           href: 'https://neurodsp-tools.github.io/neurodsp/',
+        },
+        {
+          name: 'M/EEG Brain-Age Benchmark & Coffeine',
+          body: 'Filter-bank spatial covariance regression and reusable resting-state M/EEG brain-age benchmarks (Gramfort, Engemann et al.).',
+          href: 'https://meeg-ml-benchmarks.github.io/brain-age-benchmark-paper/',
         },
       ],
     },

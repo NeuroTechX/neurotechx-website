@@ -127,7 +127,7 @@ Cette série d'articles explique comment utiliser la neurorétroaction pour opti
 
 #### Vieillissement du cerveau
 
-L'un des services les plus courants offerts par les cliniques de neurorétroaction vise à contrer le vieillissement du cerveau. Des chercheurs étudient si des marqueurs de l'EEG quantitatif (QEEG) peuvent aider à prédire le déclin cognitif et l'apparition de la maladie d'Alzheimer. Ces marqueurs restent un sujet de recherche, et non un test clinique établi.
+L'un des services les plus courants offerts par les cliniques de neurorétroaction vise à contrer le vieillissement du cerveau. Des chercheurs étudient si des marqueurs de l'EEG quantitatif (QEEG) peuvent aider à prédire le déclin cognitif et l'apparition de la maladie d'Alzheimer. Ces marqueurs restent un sujet de recherche, et non un test clinique établi. Pour comprendre comment la M/EEG au repos sert aujourd'hui à estimer l'« âge cérébral » à l'échelle populationnelle, à harmoniser des cohortes multicentriques et à éviter les pièges statistiques découverts en IRM, consultez la leçon [Âge cérébral électrophysiologique et biomarqueurs populationnels](/learn/brain-age-and-biomarkers) et le [banc d'essai ouvert M/EEG sur l'âge cérébral](https://meeg-ml-benchmarks.github.io/brain-age-benchmark-paper/).
 
 **Références**
 
