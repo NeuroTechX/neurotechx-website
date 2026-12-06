@@ -1,0 +1,44 @@
+name: Sync chapter pages
+
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+concurrency: sync-chapters
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      CHAPTER_SOURCE_TOKEN: ${{ secrets.CHAPTER_SOURCE_TOKEN }}
+    steps:
+      - name: Check out the website
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Check out Salt Lake City source (if token configured)
+        if: env.CHAPTER_SOURCE_TOKEN != ''
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        continue-on-error: true
+        with:
+          repository: NeuroTechX/neurotechslc
+          ref: main
+          token: ${{ secrets.CHAPTER_SOURCE_TOKEN }}
+          path: chapter-slc-source
+          persist-credentials: false
+
+      - name: Sync all registered chapters
+        run: python3 scripts/sync-chapters.py --slc-dir chapter-slc-source
+
+      - name: Open a content update pull request
+        uses: peter-evans/create-pull-request@22a9089034f40e5a961c8808d113e2c98fb63676 # v7
+        with:
+          branch: chore/sync-chapters
+          delete-branch: true
+          commit-message: "chore: sync chapter page snapshots"
+          title: "Update chapter page snapshots"
+          body: "Review updated chapter content synced from NeuroTechX/chapters and registered standalone chapter repositories."
+          add-paths: src/content/chapters/*.json

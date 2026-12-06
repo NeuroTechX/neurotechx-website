@@ -1,0 +1,52 @@
+{
+  "kind": "chapter",
+  "slug": "japan",
+  "name": "NeuroTechX Japan",
+  "location": "Tokyo & Japan",
+  "description": "NeuroTechX Japan connects researchers, engineers, designers, students, and neurotech innovators in Tokyo and across Japan with the global NeuroTechX network.",
+  "sections": [
+    {
+      "title": "Tokyo Meetups & Research Exchange",
+      "body": "We host bilingual and Japanese-language meetups, demo nights, and discussions linking academic BCI labs, robotics and HCI groups, and industry teams."
+    },
+    {
+      "title": "Workshops & Global Bridges",
+      "body": "Members share hands-on tutorials, open-source decoding tools, and collaborative projects connecting Japan's neurotech community internationally."
+    }
+  ],
+  "links": [
+    {
+      "label": "Join NeuroTechX Slack",
+      "href": "https://bit.ly/ntx-slack"
+    },
+    {
+      "label": "Get involved with NeuroTechX Japan",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+    }
+  ],
+  "posts": [],
+  "fr": {
+    "location": "Tokyo et Japon",
+    "description": "NeuroTechX Japan relie chercheurs, ingénieurs, designers, étudiants et innovateurs en neurotechnologie à Tokyo et dans tout le Japon au réseau mondial NeuroTechX.",
+    "sections": [
+      {
+        "title": "Rencontres à Tokyo et échanges scientifiques",
+        "body": "Nous organisons des rencontres, des soirées de démonstration et des échanges reliant laboratoires d'ICM, groupes d'interaction humain-machine et équipes industrielles."
+      },
+      {
+        "title": "Ateliers et passerelles internationales",
+        "body": "Les membres partagent des tutoriels pratiques, des outils libres de décodage et des projets collaboratifs ouverts à l'international."
+      }
+    ],
+    "links": [
+      {
+        "label": "Rejoindre le Slack NeuroTechX",
+        "href": "https://bit.ly/ntx-slack"
+      },
+      {
+        "label": "Participer à NeuroTechX Japan",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfZyzhVdOLU8_oQ4NylHL8EFoKLIVmryGXA4u7HDsZpkTryvg/viewform"
+      }
+    ]
+  }
+}

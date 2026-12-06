@@ -17,6 +17,7 @@ export const isLocale = (value: string): value is Locale => (LOCALES as readonly
 const FR_SEGMENTS: Record<string, string> = {
   about: 'a-propos',
   community: 'communaute',
+  chapters: 'sections',
   growth: 'croissance',
   'chapter-guidelines': 'lignes-directrices',
   'start-a-chapter': 'fonder-une-section',
@@ -108,6 +109,11 @@ const TRANSLATED_LESSONS = new Set<string>(
   (process.env.TRANSLATED_LESSONS ?? '').split(',').filter(Boolean).map((slug) => `/learn/${slug}`)
 );
 
+// Chapter pages whose JSON snapshot includes a French `fr.sections` block.
+const TRANSLATED_CHAPTERS = new Set<string>(
+  (process.env.TRANSLATED_CHAPTERS ?? '').split(',').filter(Boolean).map((slug) => `/chapters/${slug}`)
+);
+
 // Sections translated as a whole, including the pages made from data under them (/jobs/eeg).
 const TRANSLATED_SECTIONS = ['/jobs'];
 
@@ -115,6 +121,7 @@ export const isTranslated = (routePath: string) =>
   TRANSLATED_ROUTES.has(routePath) ||
   SYNCED_TRANSLATIONS.has(routePath) ||
   TRANSLATED_LESSONS.has(routePath) ||
+  TRANSLATED_CHAPTERS.has(routePath) ||
   TRANSLATED_SECTIONS.some((section) => routePath === section || routePath.startsWith(`${section}/`));
 
 /** True for an existing page whose body is still English only (unknown addresses are 404s, which are translated). */
