@@ -6,6 +6,8 @@ sourceUrl: "https://learn.neurotechedu.com/machinelearning/"
 ---
 *Updated November 2026: code examples updated for MNE-Python 1.13, scikit-learn 1.9 and PyTorch 2.15.*
 
+**Run the code:** [open the notebook in Google Colab](https://colab.research.google.com/github/NeuroTechX/neurotechx-website/blob/main/public/learn/notebooks/machine-learning-for-bci.ipynb) or [download it](/learn/notebooks/machine-learning-for-bci.ipynb) to run in Jupyter.
+
 ## Machine Learning for Brain Computer Interfaces
 
 ## Introduction
