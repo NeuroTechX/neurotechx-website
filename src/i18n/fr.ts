@@ -36,6 +36,7 @@ const fr = {
       students: 'Clubs étudiants',
       neurohack: 'Global NeuroHack',
       californiaConference: 'Conférence neurotech de Californie',
+      rooms: 'Salons vidéo',
       contentLab: 'Content Lab',
       news: 'Nouvelles',
       newsletter: 'Infolettre',
