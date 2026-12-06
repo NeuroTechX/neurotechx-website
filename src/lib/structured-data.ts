@@ -27,6 +27,20 @@ export function eventJsonLd(event: NtxEvent, lang: Locale, extra: Record<string,
     eventAttendanceMode: `https://schema.org/${online ? 'Online' : 'Offline'}EventAttendanceMode`,
     location: online ? { '@type': 'VirtualLocation', url } : { '@type': 'Place', name: place, address: place },
     url,
+    // The list only carries events that are going ahead; a cancelled one is removed, not flagged.
+    eventStatus: 'https://schema.org/EventScheduled',
+    // Our own preview image, and only for events with a page on this site: it should not stand
+    // in for another organization's event.
+    ...(event.url.startsWith('/') ? { image: `${SITE}/opengraph-image` } : {}),
+    ...(event.organizer
+      ? { organizer: { '@type': 'Organization', name: event.organizer.name, ...(event.organizer.url ? { url: event.organizer.url } : {}) } }
+      : {}),
+    ...(event.free
+      ? {
+          isAccessibleForFree: true,
+          offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', url },
+        }
+      : {}),
     ...extra,
   };
 }
