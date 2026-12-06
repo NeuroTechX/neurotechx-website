@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/IntentLink';
 import { usePathname } from 'next/navigation';
 import type { ComponentProps } from 'react';
 import { localizePath, parsePublicPath } from '@/i18n/routes';
