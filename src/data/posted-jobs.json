@@ -170,5 +170,123 @@
     ],
     "apply": "Apply through Xtropi's LinkedIn job listing (Easy Apply).",
     "source": "https://www.linkedin.com/jobs/view/4496217151/"
+  },
+  {
+    "id": "kernel-neurotech-operator",
+    "approved": true,
+    "company": "Kernel",
+    "site": "https://www.kernel.com",
+    "title": "Neurotech Operator",
+    "employment": "Part-time, $20 to $25 per hour",
+    "location": "Culver City, CA",
+    "remote": false,
+    "regions": [
+      "north-america"
+    ],
+    "topics": [
+      "neuroimaging"
+    ],
+    "role": "research",
+    "postedAt": "2026-12-10",
+    "expires": "2027-02-08",
+    "summary": "Run data collection sessions with research participants on the Kernel Flow platform at Kernel's Culver City site: headset fitting, signal quality checks, recording and session close-out, often several visits at once. Kernel describes the role as suited to students and early-career researchers.",
+    "requirements": [
+      "At least 2 years completed toward a bachelor's degree in psychology, neuroscience, biomedical engineering or a related field",
+      "Experience working with the public one-on-one",
+      "Able to multitask and work without immediate supervision",
+      "Able to obtain human subjects research certification (such as CITI) on hire",
+      "Authorized to work in the United States without employer sponsorship",
+      "On site in Culver City; shifts may include early mornings, evenings and weekends"
+    ],
+    "apply": "Apply on Kernel's careers page.",
+    "source": "https://www.kernel.com/careers/neurotech-operator"
+  },
+  {
+    "id": "science-clinical-research-associate",
+    "approved": true,
+    "company": "Science Corporation",
+    "site": "https://science.xyz",
+    "title": "Clinical Research Associate",
+    "employment": "Full-time",
+    "location": "Alameda, CA",
+    "remote": false,
+    "regions": [
+      "north-america"
+    ],
+    "topics": [
+      "bci"
+    ],
+    "role": "clinical",
+    "postedAt": "2026-12-10",
+    "expires": "2027-02-08",
+    "summary": "Handle start-up, monitoring and close-out of Science's US clinical trials: site visits, source document review, device inventory at each site, adverse event reporting and the trial master file. The role is the main point of contact between the company and its study sites.",
+    "requirements": [
+      "Bachelor's degree in life sciences, nursing (RN) or a related healthcare field",
+      "2 or more years of direct field monitoring in the medical device industry",
+      "Familiarity with US FDA 21 CFR Part 812 and Good Clinical Practice",
+      "Proficiency with CTMS, EDC and eTMF platforms",
+      "Able to travel 40% of the time across the United States and occasionally abroad"
+    ],
+    "apply": "Apply on Science's careers page.",
+    "source": "https://science.xyz/careers/clinical-research-associate-170/"
+  },
+  {
+    "id": "precision-senior-product-manager-ml",
+    "approved": true,
+    "company": "Precision Neuroscience",
+    "site": "https://www.precisionneuro.io",
+    "title": "Senior Product Manager, Machine Learning",
+    "employment": "Full-time, USD 170,000 to 195,000 a year",
+    "location": "Santa Clara, CA or New York, NY",
+    "remote": false,
+    "regions": [
+      "north-america"
+    ],
+    "topics": [
+      "bci"
+    ],
+    "role": "business",
+    "postedAt": "2026-12-10",
+    "expires": "2027-02-08",
+    "summary": "Own product management for the machine learning work behind Precision's neural decoding: gather user needs, define requirements and success metrics, and plan and prioritize the ML team's backlog with the clinical, UX, hardware and software teams. On site in Manhattan or Santa Clara.",
+    "requirements": [
+      "3 to 5 years of product management, ideally in brain-computer interfaces, machine learning or AI-driven products",
+      "Has driven the full product development life cycle for complex projects with several internal stakeholders",
+      "Experience with Agile development: sprint planning, backlog management, epics and stories",
+      "Technical fluency in machine learning concepts",
+      "Based in the United States with working rights; no remote candidates"
+    ],
+    "apply": "Apply on Precision Neuroscience's careers page.",
+    "source": "https://careers.kula.ai/precision-neuroscience/66523-senior-product-manager-machine-learning"
+  },
+  {
+    "id": "precision-ml-intern",
+    "approved": true,
+    "company": "Precision Neuroscience",
+    "site": "https://www.precisionneuro.io",
+    "title": "ML Intern",
+    "employment": "Internship, USD 28 to 30 per hour",
+    "location": "New York, NY (hybrid)",
+    "remote": false,
+    "regions": [
+      "north-america"
+    ],
+    "topics": [
+      "bci",
+      "computational-neuroscience"
+    ],
+    "role": "software",
+    "postedAt": "2026-12-10",
+    "expires": "2027-02-08",
+    "summary": "Develop machine learning models that keep Precision's neural decoders reliable over time and across subjects, decoding motor intent and behavioral state from high-density recordings of the Layer 7 brain-computer interface. Work with ML researchers, neuroscientists and clinicians in the New York office.",
+    "requirements": [
+      "Currently pursuing a PhD in machine learning, computational neuroscience, biomedical engineering, electrical engineering, computer science or a related field",
+      "Has implemented and trained machine learning models, shown through publications or projects",
+      "Experience analyzing large datasets and signal processing of time-series data",
+      "Fluent in Python and a deep learning framework such as PyTorch",
+      "Based in the US and legally authorized to work there; no remote candidates"
+    ],
+    "apply": "Apply on Precision Neuroscience's careers page.",
+    "source": "https://careers.kula.ai/precision-neuroscience/69470-ml-intern"
   }
 ]
