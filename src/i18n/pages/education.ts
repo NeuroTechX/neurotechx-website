@@ -221,6 +221,12 @@ export default bilingual(
           href: 'https://www.s-ccs.de/',
           tags: ['Modélisation computationnelle', 'RV et oculométrie'],
         },
+        {
+          name: 'The Open Neurotechnology Library',
+          body: "Un parcours de lecture de 52 semaines pour 2027 : 260 publications en neurosciences expérimentales, en génie neuronal, en neurosciences computationnelles et en neurotechnologie clinique. Une initiative de GABA (Global Applied Brain Analytics) et du Clinical Neurotech Index, publiée par parties sur LinkedIn. La partie I porte sur les fondements des interfaces neuronales.",
+          href: 'https://www.linkedin.com/posts/openneurotechlibrary-neurotechnology-neuroscience-share-7537561580608208896-2Lye/',
+          tags: ['Liste de lecture', 'Interfaces neuronales'],
+        },
       ],
     },
     interactive: {
@@ -624,6 +630,12 @@ export default bilingual(
           body: 'Understanding human behavior and brain activity under realistic conditions. Advancing MEEG, Eye-Tracking, and VR methods with open tools like Unfold.',
           href: 'https://www.s-ccs.de/',
           tags: ['Computational Modeling', 'VR & Eye-Tracking'],
+        },
+        {
+          name: 'The Open Neurotechnology Library',
+          body: 'A 52-week reading curriculum for 2027: 260 publications across experimental neuroscience, neural engineering, computational neuroscience and clinical neurotechnology. A joint initiative of GABA (Global Applied Brain Analytics) and the Clinical Neurotech Index, published in parts on LinkedIn. Part I covers the foundations of neural interfaces.',
+          href: 'https://www.linkedin.com/posts/openneurotechlibrary-neurotechnology-neuroscience-share-7537561580608208896-2Lye/',
+          tags: ['Reading List', 'Neural Interfaces'],
         },
       ],
     },
