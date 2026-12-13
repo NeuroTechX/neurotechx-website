@@ -147,5 +147,13 @@ export const studentClubs: StudentClub[] = [
         location: "Toronto, ON",
         website: "https://neurotechuoft.ca/",
         description: "This student design team develops neurotechnology for post-stroke rehabilitation and Parkinson’s tremor research."
-    }
+    },
+    {
+        name: "Synapse @ Georgia Tech",
+        university: "Georgia Institute of Technology",
+        location: "Atlanta, GA",
+        website: "https://synapseatgt.org/",
+        email: "gatechsynapse@gmail.com",
+        description: "Georgia Tech's neurotechnology club: student teams building EEG and brain-computer interface projects, a journal club and hands-on workshops. No experience needed."
+    },
 ];
