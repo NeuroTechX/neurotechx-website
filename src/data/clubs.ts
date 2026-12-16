@@ -134,6 +134,14 @@ export const studentClubs: StudentClub[] = [
         description: "Students explore neurotechnology through team projects and brain-computer interface hackathons."
     },
     {
+        name: "NeuroTech UW",
+        university: "University of Wisconsin-Madison",
+        location: "Madison, WI",
+        website: "https://neurotechuw.com",
+        email: "neurotechuw@outlook.com",
+        description: "Students from every major build brain-computer interfaces and decode neural data through hands-on projects, workshops, and talks with researchers. No experience needed."
+    },
+    {
         name: "NeuroTech@UIUC",
         university: "University of Illinois Urbana-Champaign",
         location: "Urbana-Champaign, IL",
