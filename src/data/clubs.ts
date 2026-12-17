@@ -170,4 +170,12 @@ export const studentClubs: StudentClub[] = [
         email: "gatechsynapse@gmail.com",
         description: "Georgia Tech's neurotechnology club: student teams building EEG and brain-computer interface projects, a journal club and hands-on workshops. No experience needed."
     },
+    {
+        name: "Neurotech@Rice",
+        university: "Rice University",
+        location: "Houston, TX",
+        website: "https://linktr.ee/neurotechrice",
+        email: "neurotech.rice@gmail.com",
+        description: "Student club helping Rice students learn about careers in neurotechnology and research in neuroengineering. It has run an industry panel and entered the NeuroTechX Student Club Competition."
+    },
 ];
