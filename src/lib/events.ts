@@ -268,6 +268,18 @@ export const EVENTS: NtxEvent[] = [
     },
   },
   {
+    name: 'InterfaceNeuro 2027', tag: 'Conference', dateLabel: 'May 27–28, 2027 · posters due Mar 15', end: '2027-05-28',
+    start: '2027-05-27',
+    location: 'Georgia Tech, Atlanta, GA', url: 'https://interfaceneuro.org/',
+    organizer: { name: 'Georgia Tech Institute for Neuroscience, Neurotechnology, and Society', url: 'https://neuro.gatech.edu/' },
+    desc: 'Two days of talks, panels and research presentations on neuroscience and neurotechnology, on the theme "From Circuit Mechanisms to Clinical Impact". Early registration ends and poster submissions are due March 15, 2027; registration closes May 15.',
+    fr: {
+      dateLabel: '27 et 28 mai 2027 · affiches avant le 15 mars',
+      location: 'Georgia Tech, Atlanta (Géorgie)',
+      desc: "Deux jours de conférences, de tables rondes et de présentations de recherche en neurosciences et en neurotechnologie, sur le thème « From Circuit Mechanisms to Clinical Impact ». L'inscription hâtive se termine et les propositions d'affiches sont attendues le 15 mars 2027; les inscriptions ferment le 15 mai.",
+    },
+  },
+  {
     name: '12th International BCI Meeting', tag: 'Conference', dateLabel: 'Jun 7–10, 2027 · abstracts due Jan 15', end: '2027-06-10',
     start: '2027-06-07',
     location: 'Šibenik, Croatia', url: 'https://bcisociety.org/bci-meeting/',
