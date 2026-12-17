@@ -60,6 +60,7 @@ function footerSections(t: Dictionary['footer']) {
                 { name: l.jobs, href: '/jobs' },
                 { name: l.ecosystem, href: '/ecosystem' },
                 { name: l.compute, href: '/compute' },
+                { name: l.neuroai, href: '/neuroai' },
                 { name: l.guide, href: '/guide' },
                 { name: l.handbook, href: '/handbook' },
             ],

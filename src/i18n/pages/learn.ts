@@ -166,6 +166,12 @@ export default bilingual(
             english: false,
           },
           {
+            name: 'NeuroIA : rencontres, feuilles de route et outils ouverts',
+            body: "La conférence MAIN à Montréal, deux feuilles de route récentes, et les outils et jeux de données ouverts qui relient neurosciences et IA.",
+            href: '/neuroai',
+            english: false,
+          },
+          {
             name: 'Brainhack Global',
             body: 'Des hackathons de science ouverte du cerveau partout dans le monde, ouverts aux débutants.',
             href: 'https://brainhack.org/',
@@ -463,6 +469,12 @@ export default bilingual(
             name: 'Free compute: the Neuroscience Gateway',
             body: 'Free time on GPU supercomputers for academic and non-profit projects, with NEMAR data already there. With nsg-agent-kit, a NeuroTechX project.',
             href: '/compute',
+            english: false,
+          },
+          {
+            name: 'NeuroAI: meetings, roadmaps and open tools',
+            body: 'The MAIN conference in Montréal, two recent roadmaps, and the open-source tools and datasets that connect neuroscience and AI.',
+            href: '/neuroai',
             english: false,
           },
           {
