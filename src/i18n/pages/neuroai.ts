@@ -59,6 +59,39 @@ export default bilingual(
       ]
     }
   ],
+  "talksTitle": "Deux chercheurs à suivre",
+  "talks": [
+    {
+      "name": "Talmo Pereira, Salk Institute",
+      "by": "Séminaire du groupe Neurotech du Foresight Institute, 7 août 2026",
+      "text": "« Embodied Neuromechanics or: How I Learned to Stop Worrying and Love NeuroAI ». L'apprentissage profond permet maintenant d'extraire de la vidéo une cinématique fine du comportement. Son exposé propose d'aller plus loin : utiliser des réseaux de neurones artificiels comme modèles des systèmes neuronaux biologiques, qui saisissent ensemble les circuits, le corps, la physique et le comportement. Son laboratoire développe aussi SLEAP, un logiciel ouvert de suivi de la pose animale.",
+      "links": [
+        {
+          "label": "Annonce du séminaire",
+          "href": "https://luma.com/mqhua1sd"
+        },
+        {
+          "label": "Talmo Lab",
+          "href": "https://talmolab.org/"
+        }
+      ]
+    },
+    {
+      "name": "Ann Kennedy, Scripps Research",
+      "by": "Séminaire du groupe Neurotech du Foresight Institute, 4 septembre 2026",
+      "text": "« The anatomy of the soul: neural circuits for flexible and adaptive survival behaviors ». Son laboratoire se sert de la théorie et de la modélisation pour comprendre comment le cerveau fixe ses objectifs de survie et arbitre entre des besoins concurrents, et utilise la prévision du comportement pour bâtir des modèles génératifs du comportement animal.",
+      "links": [
+        {
+          "label": "Annonce du séminaire",
+          "href": "https://luma.com/pfj56a5v"
+        },
+        {
+          "label": "Kennedy Lab",
+          "href": "https://kennedylab.org/"
+        }
+      ]
+    }
+  ],
   "toolsTitle": "Outils, bancs d'essai et cours ouverts",
   "tools": [
     {
@@ -100,6 +133,11 @@ export default bilingual(
       "name": "TorchLens",
       "href": "https://github.com/johnmarktaylor91/torchlens",
       "text": "Pour inspecter et visualiser chaque opération et chaque activation d'un réseau de neurones."
+    },
+    {
+      "name": "SLEAP",
+      "href": "https://sleap.ai/",
+      "text": "Un logiciel ouvert de suivi de la pose animale par apprentissage profond, du Talmo Lab au Salk Institute."
     }
   ],
   "dataTitle": "Jeux de données ouverts",
@@ -223,6 +261,39 @@ export default bilingual(
       ]
     }
   ],
+  "talksTitle": "Two researchers to follow",
+  "talks": [
+    {
+      "name": "Talmo Pereira, Salk Institute",
+      "by": "Foresight Institute Neurotech Group seminar, August 7, 2026",
+      "text": "\"Embodied Neuromechanics or: How I Learned to Stop Worrying and Love NeuroAI\". Deep learning can now extract fine-grained behavioral kinematics from video. His talk argues for the next step: using artificial neural networks as models of biological neural systems that jointly capture circuits, bodies, physics and behavior. His lab also develops SLEAP, open-source software for animal pose tracking.",
+      "links": [
+        {
+          "label": "Seminar listing",
+          "href": "https://luma.com/mqhua1sd"
+        },
+        {
+          "label": "Talmo Lab",
+          "href": "https://talmolab.org/"
+        }
+      ]
+    },
+    {
+      "name": "Ann Kennedy, Scripps Research",
+      "by": "Foresight Institute Neurotech Group seminar, September 4, 2026",
+      "text": "\"The anatomy of the soul: neural circuits for flexible and adaptive survival behaviors\". Her lab uses theory and modeling to uncover how the brain sets survival goals and weighs competing survival needs, and uses behavioral forecasting to build generative models of animal behavior.",
+      "links": [
+        {
+          "label": "Seminar listing",
+          "href": "https://luma.com/pfj56a5v"
+        },
+        {
+          "label": "Kennedy Lab",
+          "href": "https://kennedylab.org/"
+        }
+      ]
+    }
+  ],
   "toolsTitle": "Open-source tools, benchmarks and courses",
   "tools": [
     {
@@ -264,6 +335,11 @@ export default bilingual(
       "name": "TorchLens",
       "href": "https://github.com/johnmarktaylor91/torchlens",
       "text": "Inspect and visualize every operation and activation inside a neural network."
+    },
+    {
+      "name": "SLEAP",
+      "href": "https://sleap.ai/",
+      "text": "Open-source deep learning software for animal pose tracking, from the Talmo Lab at the Salk Institute."
     }
   ],
   "dataTitle": "Open datasets",
