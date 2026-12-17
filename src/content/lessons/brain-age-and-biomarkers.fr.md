@@ -32,7 +32,7 @@ Scores de référence en validation croisée à 10 plis publiés par **Engemann 
 | **TUAB** (EEG clinique) | `R² = 0,564` (`EAM = 8,25 ans`) | `R² = 0,604` (`EAM = 7,75 ans`) |
 | **LEMON** (`n = 227`, EEG de recherche) | `R² = 0,536` (`EAM = 10,78 ans`) | `R² = 0,685` (`EAM = 7,75 ans`) |
 
-La régression riemannienne par bancs de filtres égale ou surpasse les réseaux profonds supervisés pour une fraction du coût de calcul, tout en offrant une base reproductible au format BIDS.
+Aucune famille ne l'emporte partout : la régression riemannienne par bancs de filtres est la meilleure sur la MEG de Cam-CAN, alors que `Deep4Net` devance sur TUAB et nettement sur LEMON. Le modèle riemannien coûte une fraction du temps de calcul et offre une base transparente et reproductible au format BIDS.
 
 ## Étendre le banc d'essai aux modèles de fondation et aux grandes cohortes EEG (travaux en cours)
 
@@ -119,7 +119,7 @@ Tout prédicteur imparfait (`R² < 1`) ramène ses prédictions vers l'âge moye
 Comme `r < 1`, le résidu brut `Δ` est **toujours corrélé négativement avec l'âge chronologique `y`** : les jeunes adultes paraissent systématiquement « plus vieux que leur âge » (`Δ > 0`) et les personnes âgées paraissent systématiquement « plus jeunes » (`Δ < 0`). [(10, 11)](#références)
 
 -   **Pourquoi cela fausse les études cliniques :** si un groupe de patients est légèrement plus jeune ou plus âgé que le groupe témoin, ou si l'on corrèle `Δ` brut avec un score cognitif qui dépend lui-même de l'âge, on observe un faux « vieillissement cérébral accéléré » entièrement dû à l'âge chronologique.
--   **La solution (Smith et coll., 2019; Butler et coll., 2021) :** ne jamais analyser `Δ` brut sans inclure l'âge chronologique (`y`, `y²` et les interactions âge-sexe) comme covariables dans le modèle statistique aval, et ne jamais appliquer hors validation croisée des formules de « correction de biais » qui soustraient `y` aux prédictions; Butler et coll. (2021) ont démontré que certaines corrections courantes font grimper artificiellement le `R²` de `0` à plus de `0,50` sur du pur bruit aléatoire. [(10, 11)](#références)
+-   **La solution (Smith et coll., 2019; Butler et coll., 2021) :** ne jamais analyser `Δ` brut sans inclure l'âge chronologique (`y`, `y²` et les interactions âge-sexe) comme covariables dans le modèle statistique aval, et ne jamais appliquer hors validation croisée des formules de « correction de biais » qui soustraient `y` aux prédictions; Butler et coll. (2021) ont montré qu'une correction courante peut faire paraître un modèle bien plus précis qu'il ne l'est. [(10, 11)](#références)
 
 ### Piège 2 : un écart transversal n'est pas une vitesse de vieillissement longitudinal
 
@@ -199,11 +199,10 @@ Même avec une erreur absolue moyenne hors pli honnête de 5,10 ans, `Corr(delta
     -   [Banc d'essai M/EEG sur l'âge cérébral (`meeg-ml-benchmarks.github.io`)](https://meeg-ml-benchmarks.github.io/brain-age-benchmark-paper/) : configurations BIDS, résultats inter-cohortes et scripts reproductibles d'Engemann, Gramfort et coll. (2022).
     -   [Documentation `coffeine` (`coffeine-labs.github.io/coffeine`)](https://coffeine-labs.github.io/coffeine/) : pipelines riemanniens par bancs de filtres compatibles avec `MNE-Python` et `scikit-learn`.
     -   [`GREEN` (`github.com/Roche/neuro-green`)](https://github.com/Roche/neuro-green) : ondelettes de Gabor apprenables et géométrie SPD par Roche (Paillard, Hipp et Engemann, 2025).
--   **Portails normatifs et calculateurs Web interactifs (IRM et EEG du sommeil) :**
+-   **Portails normatifs et calculateurs Web interactifs (IRM) :**
     -   [BrainChart (`brainchart.io`)](https://www.brainchart.io/) : courbes de croissance cérébrale interactives sur 123 984 IRM et calcul hors échantillon de centiles FreeSurfer (Bethlehem, Seidlitz et coll., 2022).
     -   [CentileBrain (`centilebrain.org`)](https://centilebrain.org/) : portail du groupe ENIGMA Lifespan proposant des modèles Brain-AGE globaux/réseaux et des centiles morphométriques régionaux (`N > 37 000`).
-    -   [PCNportal (`pcnportal.dccn.nl`)](https://pcnportal.dccn.nl/) et [ENIGMA Brain Age (`photon-ai.com/enigma_brainage`)](https://www.photon-ai.com/enigma_brainage) : interfaces Web pour les `z`-scores normatifs `PCNtoolkit` et l'estimation tabulaire du `Brain-PAD` en IRM.
-    -   [Moonlight / BDSP (`remnrem.net/app/moonlight`)](https://remnrem.net/app/moonlight) : visualiseur EDF dans le navigateur (Mass General Brigham / Harvard, `bdsp.io`) calculant l'indice d'âge cérébral EEG du sommeil (`BAI`).
+    -   [ENIGMA Brain Age (`photon-ai.com/enigma_brainage`)](https://www.photon-ai.com/enigma_brainage) : interface Web pour l'estimation tabulaire du `Brain-PAD` en IRM.
 
 ## Liste de contrôle pour les études de biomarqueurs M/EEG
 
@@ -225,9 +224,9 @@ Même avec une erreur absolue moyenne hors pli honnête de 5,10 ans, `Corr(delta
 8.  Sabbagh D, Ablin P, Varoquaux G, Gramfort A, Engemann DA. Predictive regression modeling with MEG/EEG: from source power to signals and cognitive states. *NeuroImage* 222, 116893 (2020). [doi:10.1016/j.neuroimage.2020.116893](https://doi.org/10.1016/j.neuroimage.2020.116893). Documentation : [coffeine-labs.github.io/coffeine](https://coffeine-labs.github.io/coffeine/)
 9.  Mellot A, Collas A, Rodrigues PLC, Engemann DA, Gramfort A. Harmonizing and aligning M/EEG datasets with covariance-based techniques to enhance predictive regression modeling. *Imaging Neuroscience* 1, 1-23 (2023). [doi:10.1162/imag_a_00040](https://doi.org/10.1162/imag_a_00040)
 10. Smith SM, Vidaurre D, Alfaro-Almagro F, Nichols TE, Miller KL. Estimation of brain age delta from brain imaging. *NeuroImage* 200, 528-539 (2019). [doi:10.1016/j.neuroimage.2019.06.017](https://doi.org/10.1016/j.neuroimage.2019.06.017)
-11. Butler ER et al. Pitfalls in brain age analyses. *Biological Psychiatry: Cognitive Neuroscience and Neuroimaging* 6, 1181-1189 (2021). [doi:10.1016/j.bpsc.2021.03.005](https://doi.org/10.1016/j.bpsc.2021.03.005)
+11. Butler ER et al. Pitfalls in brain age analyses. *Human Brain Mapping* 42, 4092-4101 (2021). [doi:10.1002/hbm.25533](https://doi.org/10.1002/hbm.25533)
 12. Vidal-Piñeiro D et al. Individual variations in 'brain age' relate to early-life factors more than to longitudinal brain change. *eLife* 10, e69995 (2021). [doi:10.7554/eLife.69995](https://doi.org/10.7554/eLife.69995)
-13. Grødem E, Smith SM, Vidal-Piñeiro D et al. Why age-prediction models fail to measure aging. Synthèse méthodologique (2026).
+13. Grødem E, Smith SM, Vidal-Piñeiro D et al. Reconsidering brain age: why age-prediction models fail as measures of brain aging. Prépublication, *medRxiv* (2026). [doi:10.64898/2026.05.07.26352620](https://doi.org/10.64898/2026.05.07.26352620)
 14. Pomponio R et al. Harmonization of large MRI datasets for the analysis of brain imaging patterns throughout the lifespan. *NeuroImage* 208, 116450 (2020). [doi:10.1016/j.neuroimage.2019.116450](https://doi.org/10.1016/j.neuroimage.2019.116450)
 15. Hu S, Xiang X, Huang X, Lu Y, Zhang X, Yao D, Valdés-Sosa PA. Lifespan brain age prediction based on multiple EEG oscillatory features and sparse group lasso (NEOBA). *Frontiers in Aging Neuroscience* 17, 1559067 (2025). [doi:10.3389/fnagi.2025.1559067](https://doi.org/10.3389/fnagi.2025.1559067)
 16. NeuroAtlas Collaboration. NeuroAtlas: Benchmarking Foundation Models for Clinical EEG and Brain-Computer Interfaces. *arXiv* (2026). [arXiv:2605.14698](https://arxiv.org/abs/2605.14698)

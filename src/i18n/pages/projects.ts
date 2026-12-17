@@ -101,6 +101,14 @@ export default bilingual(
       topics: ['Modèles de fondation', 'Audit', 'EEG', 'pyRiemann'],
       kind: 'Python · Laboratoire ouvert',
     },
+    dlReview: {
+      name: "Apprentissage profond pour l'EEG, 2019-2026 : une revue critique",
+      description:
+        "Revue critique de la littérature, assistée par IA, qui fait suite à la revue systématique de Roy et coll. (2019) : jeux de données et évaluation, architectures, modèles de fondation EEG, applications cliniques et interfaces cerveau-machine. Texte et code ouverts.",
+      topics: ['Apprentissage profond', 'EEG', 'Revue de littérature', 'Modèles de fondation'],
+      kind: 'Revue ouverte',
+      read: 'Lire la revue',
+    },
     timeflux: {
       name: 'Timeflux',
       description:
@@ -114,13 +122,6 @@ export default bilingual(
         "Bibliothèque PyTorch d'apprentissage profond géométrique sur les matrices symétriques définies positives (SPDNet, TSMNet, EEGSPDNet) pour le décodage neuronal.",
       topics: ['PyTorch', 'Riemannien', 'EEG'],
       kind: 'Bibliothèque',
-    },
-    dlPlayground: {
-      name: 'dl-eeg-playground (v2026)',
-      description:
-        "Bac à sable pour entraîner, comparer et auditer les modèles de fondation EEG (LaBraM, REVE, LUNA, CBraMod, BENDR) face à EEGNet, pyRiemann et SPD Learn, avec contrôle des fuites d'identité (FMScope) et analyse spectrale (WeightWatcher).",
-      topics: ['Modèles de fondation', 'Audit', 'Braindecode', 'pyRiemann'],
-      kind: 'Python · Bac à sable',
     },
     brainAge: {
       name: 'Banc d’essai M/EEG sur l’âge cérébral et Coffeine',
@@ -228,6 +229,14 @@ export default bilingual(
       topics: ['Foundation Models', 'Audit', 'EEG', 'pyRiemann'],
       kind: 'Python · Open Lab',
     },
+    dlReview: {
+      name: 'Deep Learning for EEG, 2019-2026: A Critical Review',
+      description:
+        'An AI-assisted critical literature review following up the Roy et al. (2019) systematic review: datasets and evaluation practice, architectures, EEG foundation models, clinical applications and brain-computer interfaces. Open text and code.',
+      topics: ['Deep Learning', 'EEG', 'Literature Review', 'Foundation Models'],
+      kind: 'Open Review',
+      read: 'Read the review',
+    },
     timeflux: {
       name: 'Timeflux',
       description:
@@ -241,13 +250,6 @@ export default bilingual(
         'Pure PyTorch library for geometric deep learning on Symmetric Positive Definite covariance matrices (SPDNet, TSMNet, EEGSPDNet) for neural decoding.',
       topics: ['PyTorch', 'Riemannian', 'EEG'],
       kind: 'Library',
-    },
-    dlPlayground: {
-      name: 'dl-eeg-playground (v2026)',
-      description:
-        'Hands-on sandbox to train, benchmark, and audit EEG foundation models (LaBraM, REVE, LUNA, CBraMod, BENDR) against EEGNet, pyRiemann, and SPD Learn, with FMScope identity-leakage and WeightWatcher spectral gates.',
-      topics: ['Foundation Models', 'Audit', 'Braindecode', 'pyRiemann'],
-      kind: 'Python · Sandbox',
     },
     brainAge: {
       name: 'M/EEG Brain-Age Benchmark & Coffeine',
