@@ -13,6 +13,12 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(url, 308);
   }
 
+  // /fr/en/... was served for a while as the English pages' link to French. Send it to the French page.
+  if (pathname === '/fr/en' || pathname.startsWith('/fr/en/')) {
+    url.pathname = `/fr${pathname.slice(6)}`;
+    return NextResponse.redirect(url, 308);
+  }
+
   const [locale, routePath] = parsePublicPath(pathname);
 
   // /fr/events (English page name under /fr) → /fr/evenements, so each page has one French address.

@@ -12,7 +12,8 @@ export default bilingual(
     readOn: 'Lisez nos articles sur',
     readOnMedium: 'Lire sur Medium',
     readAllOnMedium: 'Tout lire sur Medium',
-    writeForUs: 'Écrire pour nous',
+    exampleTitle: 'Un article récent',
+    exampleBody: "Un exemple de ce que publie le Content Lab. Tous les articles sont sur Medium, en anglais.",
     aboutTitle: "Qu'est-ce que le Content Lab?",
     aboutBody:
       "Le Content Lab est l'initiative de contenu internationale de NeuroTechX. Nous réunissons des rédacteurs, des réviseurs et des designers, unis par une même passion pour la neurotech, afin de créer du contenu original qui explore l'univers de la neurotechnologie.",
@@ -64,7 +65,8 @@ export default bilingual(
     readOn: 'Read our articles on',
     readOnMedium: 'Read on Medium',
     readAllOnMedium: 'Read all on Medium',
-    writeForUs: 'Write for us',
+    exampleTitle: 'A recent article',
+    exampleBody: 'An example of what the Content Lab publishes. All articles are on Medium.',
     aboutTitle: 'What is the Content Lab?',
     aboutBody:
       "The Content Lab is NeuroTechX's global content initiative. We bring together writers, editors and designers, united by a common passion for neurotech, to create original content exploring the world of neurotechnology.",

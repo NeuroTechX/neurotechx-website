@@ -50,10 +50,14 @@ function ProjectCard({ repo, featured = false, viewCode }: { repo: GitHubRepo, f
             </div>
 
             <div className={styles.cardFooter}>
-                <span className={styles.language}>
-                    <span className={styles.langColor} style={{ backgroundColor: getLanguageColor(repo.language) }}></span>
-                    {repo.language}
-                </span>
+                {repo.language ? (
+                    <span className={styles.language}>
+                        <span className={styles.langColor} style={{ backgroundColor: getLanguageColor(repo.language) }}></span>
+                        {repo.language}
+                    </span>
+                ) : (
+                    <span className={styles.language}>Markdown</span>
+                )}
                 <a href={repo.html_url} target="_blank" rel="noopener noreferrer" className={styles.link}>
                     {viewCode} <ExternalLink size={14} />
                 </a>

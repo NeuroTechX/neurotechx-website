@@ -31,6 +31,7 @@ export default async function NeuromodulationPage({ params }: Props) {
         { href: 'https://research.sunnybrook.ca/facilities-and-research-groups/focused-ultrasound/', label: links.sunnybrookLab },
         { href: 'https://research.sunnybrook.ca/research/centres/harquail-centre-for-neuromodulation/', label: links.harquail },
         { href: 'https://arxiv.org/abs/2311.05359', label: links.safety },
+        { href: 'https://neuroharmonics.com/tus-archive', label: links.tusArchive },
     ];
 
     return (

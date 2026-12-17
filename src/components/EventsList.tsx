@@ -1,6 +1,6 @@
 import { Calendar, MapPin } from 'lucide-react';
 import { sortedEvents } from '@/lib/events';
-import { getDictionary, type Locale } from '@/i18n';
+import { getDictionary, localizePath, type Locale } from '@/i18n';
 
 // Shared events grid (Upcoming/Past badges, sorted upcoming-first). Used on the
 // homepage and the community page so there's a single source of truth.
@@ -25,9 +25,9 @@ export default function EventsList({
       {events.map((e) => (
         <a
           key={e.name}
-          href={e.url}
-          target="_blank"
-          rel="noopener noreferrer"
+          {...(e.url.startsWith('/')
+            ? { href: localizePath(e.url, lang) }
+            : { href: e.url, target: '_blank', rel: 'noopener noreferrer' })}
           className="group rounded-xl border border-[var(--border)] bg-[var(--surface-1)] p-6 transition hover:border-neuro-accent hover:-translate-y-0.5"
         >
           <div className="mb-3 flex items-center gap-2">

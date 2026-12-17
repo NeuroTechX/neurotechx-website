@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/IntentLink';
 import { notFound } from 'next/navigation';
 import { ArrowRight, BookOpen, Briefcase, Users } from 'lucide-react';
 import NeuralBackground from '@/components/NeuralBackground';
 import HeroCarousel from '@/components/HeroCarousel';
 import EventsList from '@/components/EventsList';
+import FlagshipEvents from '@/components/FlagshipEvents';
 import NewsletterSignup from '@/components/NewsletterSignup';
 import { fetchFeeds } from '@/lib/rss';
 import { alternatesFor, getDictionary, isLocale, localizePath } from '@/i18n';
@@ -76,6 +77,11 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
             </Link>
           ))}
         </div>
+      </section>
+
+      {/* ── Flagship events ── */}
+      <section className="container pb-16 md:pb-20">
+        <FlagshipEvents lang={lang} />
       </section>
 
       {/* ── Events (next 2 upcoming) ── */}

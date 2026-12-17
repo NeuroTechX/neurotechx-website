@@ -33,7 +33,7 @@ export default async function ContentLabPage({ params }: PageProps<'/[lang]/cont
     const fr = lang === 'fr';
     const articles = (await fetchFeeds(CONTENT_LAB_FEED).catch(() => []))
         .filter((a) => a?.title && a.pubDate)
-        .slice(0, 12);
+        .slice(0, 1); // one recent article as an example; the rest are on Medium
 
     return (
         <div className="container py-12">
@@ -43,13 +43,57 @@ export default async function ContentLabPage({ params }: PageProps<'/[lang]/cont
                 subtitle={t.subtitle}
             />
 
+            <section id="get-involved" className="scroll-mt-24">
+                <h2 className="mb-6 text-2xl md:text-3xl font-bold">{t.getInvolved}</h2>
+                <div className="grid gap-6 md:grid-cols-3">
+                    {t.roles.map((r, i) => (
+                        <div key={r.title} className="flex flex-col rounded-xl border border-[var(--border)] bg-[var(--surface-1)] p-6">
+                            <h3 className="mb-2 text-lg font-bold">{r.title}</h3>
+                            <p className="flex-1 text-sm text-muted-foreground">{r.text}</p>
+                            <a href={ROLE_HREFS[i]} target="_blank" rel="noopener noreferrer"
+                                className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-neuro-accent hover:underline">
+                                {r.cta} <ArrowRight width={15} height={15} />
+                            </a>
+                        </div>
+                    ))}
+                </div>
+
+                <div className="mt-8 grid gap-6 md:grid-cols-3">
+                    {t.goodToKnow.map((g) => (
+                        <div key={g.title}>
+                            <h3 className="mb-1 font-bold">{g.title}</h3>
+                            <p className="text-sm text-muted-foreground">{g.text}</p>
+                        </div>
+                    ))}
+                </div>
+
+                <p className="mt-8 text-muted-foreground">
+                    {t.question}{' '}
+                    <a className="text-neuro-accent underline" href="mailto:blog@neurotechx.org">blog@neurotechx.org</a>.
+                </p>
+            </section>
+
+            <section className="mt-16 max-w-3xl">
+                <h2 className="mb-4 text-2xl md:text-3xl font-bold">{t.aboutTitle}</h2>
+                <p className="text-lg text-muted-foreground">
+                    {t.aboutBody}
+                </p>
+                <p className="mt-4 text-muted-foreground">
+                    {t.historyBody}{' '}
+                    <Link href="/about#content" className="font-semibold text-neuro-accent hover:underline">{t.historyLink}</Link>
+                </p>
+            </section>
+
+            <section className="mt-16">
+                <h2 className="mb-2 text-2xl md:text-3xl font-bold">{t.exampleTitle}</h2>
+                <p className="mb-6 max-w-3xl text-muted-foreground">{t.exampleBody}</p>
             {articles.length === 0 ? (
                 <p className="text-muted-foreground">
                     {t.readOn}{' '}
                     <a className="text-neuro-accent underline" href="https://medium.com/neurotechx" target="_blank" rel="noopener noreferrer">Medium</a>.
                 </p>
             ) : (
-                <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                <div className="max-w-xl">
                     {articles.map((a) => (
                         <a
                             key={a.id}
@@ -91,57 +135,13 @@ export default async function ContentLabPage({ params }: PageProps<'/[lang]/cont
                 </div>
             )}
 
-            <div className="mt-10 flex flex-wrap gap-4">
-                <a href="https://medium.com/neurotechx" target="_blank" rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 rounded-lg bg-neuro-accent px-6 py-3 font-bold text-[var(--background)] shadow-glow transition hover:brightness-110">
-                    {t.readAllOnMedium} <ArrowRight width={17} height={17} />
-                </a>
-                <a href="#get-involved"
-                    className="inline-flex items-center justify-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--surface-2)] px-6 py-3 font-bold text-foreground transition hover:border-neuro-accent">
-                    {t.writeForUs}
-                </a>
-            </div>
+            <a href="https://medium.com/neurotechx" target="_blank" rel="noopener noreferrer"
+                className="mt-8 inline-flex items-center justify-center gap-2 rounded-lg bg-neuro-accent px-6 py-3 font-bold text-[var(--background)] shadow-glow transition hover:brightness-110">
+                {t.readAllOnMedium} <ArrowRight width={17} height={17} />
+            </a>
 
-            <section className="mt-16 max-w-3xl">
-                <h2 className="mb-4 text-2xl md:text-3xl font-bold">{t.aboutTitle}</h2>
-                <p className="text-lg text-muted-foreground">
-                    {t.aboutBody}
-                </p>
-                <p className="mt-4 text-muted-foreground">
-                    {t.historyBody}{' '}
-                    <Link href="/about#content" className="font-semibold text-neuro-accent hover:underline">{t.historyLink}</Link>
-                </p>
             </section>
 
-            <section id="get-involved" className="mt-16 scroll-mt-24">
-                <h2 className="mb-6 text-2xl md:text-3xl font-bold">{t.getInvolved}</h2>
-                <div className="grid gap-6 md:grid-cols-3">
-                    {t.roles.map((r, i) => (
-                        <div key={r.title} className="flex flex-col rounded-xl border border-[var(--border)] bg-[var(--surface-1)] p-6">
-                            <h3 className="mb-2 text-lg font-bold">{r.title}</h3>
-                            <p className="flex-1 text-sm text-muted-foreground">{r.text}</p>
-                            <a href={ROLE_HREFS[i]} target="_blank" rel="noopener noreferrer"
-                                className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-neuro-accent hover:underline">
-                                {r.cta} <ArrowRight width={15} height={15} />
-                            </a>
-                        </div>
-                    ))}
-                </div>
-
-                <div className="mt-8 grid gap-6 md:grid-cols-3">
-                    {t.goodToKnow.map((g) => (
-                        <div key={g.title}>
-                            <h3 className="mb-1 font-bold">{g.title}</h3>
-                            <p className="text-sm text-muted-foreground">{g.text}</p>
-                        </div>
-                    ))}
-                </div>
-
-                <p className="mt-8 text-muted-foreground">
-                    {t.question}{' '}
-                    <a className="text-neuro-accent underline" href="mailto:blog@neurotechx.org">blog@neurotechx.org</a>.
-                </p>
-            </section>
         </div>
     );
 }

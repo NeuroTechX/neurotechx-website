@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState, useCallback } from 'react';
-import Link from 'next/link';
+import Link from '@/components/IntentLink';
 import type { Dictionary } from '@/i18n/fr';
 import { format, localizePath, type Locale } from '@/i18n';
 import { ArrowRight, ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
