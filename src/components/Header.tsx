@@ -1,5 +1,5 @@
 "use client";
-import Link from 'next/link';
+import Link from '@/components/IntentLink';
 import { usePathname } from 'next/navigation';
 import { ArrowRight, ChevronDown, X } from 'lucide-react';
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
@@ -32,6 +32,9 @@ function buildMenus(t: Dictionary['nav']): Menu[] {
                 { label: t.community.overview, href: '/community' },
                 { label: t.community.chapters, href: '/community/start-a-chapter' },
                 { label: t.community.students, href: '/students' },
+                { label: t.community.neurohack, href: '/events/neurohack' },
+                { label: t.community.californiaConference, href: '/events/california-neurotechnology-conference' },
+                { label: t.community.rooms, href: '/rooms' },
                 { label: t.community.contentLab, href: '/content-lab' },
                 { label: t.community.news, href: '/news' },
                 { label: t.community.newsletter, href: '/newsletter' },
@@ -72,7 +75,7 @@ function buildMenus(t: Dictionary['nav']): Menu[] {
 }
 
 // Change the id when the banner changes, so visitors who closed the old one see the new one.
-const BANNER_ID = 'bci-meeting-2027';
+const BANNER_ID = 'bci-meeting-fun27-neural-interfaces';
 const BANNER_EVENT = 'ntx-banner-dismissed';
 
 function bannerDismissed() {
@@ -234,17 +237,19 @@ export default function Header({ lang, t }: { lang: Locale; t: Dictionary }) {
                     <div className={styles.bannerContainer}>
                         <div className={styles.bannerContent}>
                             <span className={styles.badge}>{t.banner.badge}</span>
-                            <span className={styles.bannerTitle}>{t.banner.title}</span>
-                            <span className={styles.bannerDetails}>{t.banner.details}</span>
-                        </div>
-                        <div className={styles.bannerActions}>
                             <a href="https://bcisociety.org/bci-meeting/abstract-submission/" target="_blank" rel="noopener noreferrer" className={styles.ticketLink}>
-                                {t.banner.cta} <ArrowRight width={14} height={14} />
+                                {t.banner.title} <ArrowRight width={14} height={14} aria-hidden="true" />
                             </a>
-                            <button type="button" className={styles.bannerClose} onClick={dismissBanner} aria-label={t.banner.close}>
-                                <X width={16} height={16} />
-                            </button>
+                            <a href="https://itrusst.org/fun27/submission/" target="_blank" rel="noopener noreferrer" className={styles.ticketLink}>
+                                {t.banner.fun27} <ArrowRight width={14} height={14} aria-hidden="true" />
+                            </a>
+                            <a href="https://www.nans.org/neural-interfaces/#abstracts" target="_blank" rel="noopener noreferrer" className={styles.ticketLink}>
+                                {t.banner.neuralInterfaces} <ArrowRight width={14} height={14} aria-hidden="true" />
+                            </a>
                         </div>
+                        <button type="button" className={styles.bannerClose} onClick={dismissBanner} aria-label={t.banner.close}>
+                            <X width={16} height={16} />
+                        </button>
                     </div>
                 </div>
             )}

@@ -118,6 +118,7 @@ export const neuromodulationText = bilingual(
             sunnybrookLab: 'Laboratoire d’ultrasons focalisés de Sunnybrook, avec photos (en anglais)',
             harquail: 'Harquail Centre for Neuromodulation de Sunnybrook (en anglais)',
             safety: 'Consensus ITRUSST sur la sécurité biophysique (en anglais)',
+            tusArchive: 'Archive d’articles sur les ultrasons transcrâniens, hébergée par NeuroHarmonics, qui développe un appareil de neuromodulation par ultrasons (en anglais)',
         },
     },
     {
@@ -237,6 +238,7 @@ export const neuromodulationText = bilingual(
             sunnybrookLab: 'Sunnybrook focused ultrasound lab, with photos',
             harquail: 'Sunnybrook Harquail Centre for Neuromodulation',
             safety: 'ITRUSST consensus on biophysical safety',
+            tusArchive: 'TUS Paper Archive: transcranial ultrasound research, hosted by NeuroHarmonics, a developer of an ultrasound neuromodulation device',
         },
     },
 );

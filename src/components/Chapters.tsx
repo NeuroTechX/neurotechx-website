@@ -99,6 +99,9 @@ export default function Chapters({ lang, t }: { lang: Locale; t: Text }) {
             </a>
           ))}
         </div>
+        <Link href="/chapters" className="mt-5 inline-block text-sm font-semibold text-neuro-accent hover:underline">
+          {t.allChapters}
+        </Link>
       </div>
 
       {/* Student clubs */}

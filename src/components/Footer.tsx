@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/IntentLink';
 import { Linkedin, Instagram, Youtube, Github, Facebook } from 'lucide-react';
 import type { Dictionary } from '@/i18n/fr';
 import { localizePath, type Locale } from '@/i18n/routes';
@@ -60,6 +60,7 @@ function footerSections(t: Dictionary['footer']) {
                 { name: l.jobs, href: '/jobs' },
                 { name: l.ecosystem, href: '/ecosystem' },
                 { name: l.compute, href: '/compute' },
+                { name: l.neuroai, href: '/neuroai' },
                 { name: l.guide, href: '/guide' },
                 { name: l.handbook, href: '/handbook' },
             ],

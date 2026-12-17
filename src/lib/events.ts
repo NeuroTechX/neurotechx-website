@@ -3,11 +3,19 @@ export type NtxEvent = {
   tag: string;
   dateLabel: string;
   end: string; // ISO end date — drives Upcoming/Past + sorting
+  // ISO start date, only where dateLabel gives it without doubt. Events without it get no
+  // schema.org Event data (src/lib/structured-data.ts), so leave it out when the date is not set.
+  start?: string;
   location: string;
   url: string;
   desc: string;
   // French text for the event card; English is shown on French pages when it is missing.
   fr?: { dateLabel?: string; location?: string; desc: string };
+  // Who runs the event, for schema.org data only. Fill it only where the event's own page says so.
+  organizer?: { name: string; url?: string };
+  // True only where the event's own page says attendance is free. Adds a zero-price offer to
+  // the schema.org data; paid or unknown prices are left out.
+  free?: boolean;
 };
 
 // NeuroTechX-relevant neurotech/neuroscience conference calendar.
@@ -178,7 +186,9 @@ export const EVENTS: NtxEvent[] = [
   },
   {
     name: 'Neurotech@Berkeley Symposium & Happy Hour', tag: 'Meetup', dateLabel: 'Dec 7, 2026 · 5–9 PM', end: '2026-12-07T21:00:00-08:00',
+    start: '2026-12-07T17:00:00-08:00',
     location: 'Frontier Tower, San Francisco', url: 'https://luma.com/neurotechberkeley-showcase',
+    organizer: { name: 'Neurotech@Berkeley' }, free: true,
     desc: 'UC Berkeley undergraduate teams present their neurotech projects, live demos and published articles, followed by a mixer. Co-hosted by NeuroTechX — free with RSVP.',
     fr: {
       dateLabel: '7 déc. 2026 · 17 h à 21 h',
@@ -188,7 +198,9 @@ export const EVENTS: NtxEvent[] = [
   },
   {
     name: 'BrainsConnected — SF Launch Event', tag: 'Meetup', dateLabel: 'Dec 9, 2026 · 6–9 PM', end: '2026-12-09T21:00:00-08:00',
+    start: '2026-12-09T18:00:00-08:00',
     location: 'Frontier Tower, San Francisco', url: 'https://luma.com/brains-connected-launch-event',
+    organizer: { name: 'BrainsConnected' },
     desc: 'Launch of BrainsConnected, a new web hub for consumer neurotech, with talks from its leadership team including Neurotech Reports founder James Cavuoto. Co-hosted by NeuroTechX.',
     fr: {
       dateLabel: '9 déc. 2026 · 18 h à 21 h',
@@ -198,7 +210,9 @@ export const EVENTS: NtxEvent[] = [
   },
   {
     name: 'Synthetic Data for Rare Disease Research: OBI Centre for Analytics Webinar with EpiSign', tag: 'Webinar', dateLabel: 'Dec 10, 2026 · 12–1 PM ET', end: '2026-12-10T13:00:00-05:00',
+    start: '2026-12-10T12:00:00-05:00',
     location: 'Online', url: 'https://braininstitute.ca/news-events/2026/cfa-webinar-episign-2026',
+    organizer: { name: 'Ontario Brain Institute', url: 'https://braininstitute.ca/' },
     desc: "EpiSign's Rob Denroche and Kathryn Lande on an open-source tool that generates synthetic biological data, so AI models can be trained for rare disease diagnosis without exposing patient records. Live Q&A moderated by Francis Jeanson, Head of Analytics at the Ontario Brain Institute.",
     fr: {
       dateLabel: '10 déc. 2026 · 12 h à 13 h (HE)',
@@ -208,6 +222,7 @@ export const EVENTS: NtxEvent[] = [
   },
   {
     name: 'NeurIPS 2026', tag: 'Conference', dateLabel: 'Dec 6–12, 2026', end: '2026-12-12',
+    start: '2026-12-06',
     location: 'Sydney, Australia', url: 'https://neurips.cc/Conferences/2026/',
     desc: 'Flagship machine learning & computational neuroscience conference (satellites in Paris & Atlanta).',
     fr: {
@@ -218,6 +233,7 @@ export const EVENTS: NtxEvent[] = [
   },
   {
     name: 'Foundation Models for the Brain and Body — NeurIPS 2026 Workshop', tag: 'Workshop', dateLabel: 'Dec 11–12, 2026', end: '2026-12-12',
+    start: '2026-12-11',
     location: 'Sydney, Australia', url: 'https://brainbodyfm-workshop.github.io/',
     desc: 'Second edition of the NeurIPS workshop on foundation models for neural & biosignal data; hosts the EEG/EMG Foundation Challenge winners.',
     fr: {
@@ -228,8 +244,22 @@ export const EVENTS: NtxEvent[] = [
   },
   // ── 2027 ──
   {
+    name: 'Neural Interfaces 2027', tag: 'Conference', dateLabel: 'May 20–22, 2027 · abstracts due Feb 17', end: '2027-05-22',
+    start: '2027-05-20',
+    location: 'Arlington, VA', url: 'https://www.nans.org/neural-interfaces/',
+    organizer: { name: 'North American Neuromodulation Society', url: 'https://www.nans.org/' },
+    desc: 'The North American Neuromodulation Society meeting on neural prosthetics, brain-computer interfaces and bioelectronic medicine. Abstracts for oral presentations and posters are due February 17, 2027.',
+    fr: {
+      dateLabel: '20 au 22 mai 2027 · résumés avant le 17 févr.',
+      location: 'Arlington (Virginie)',
+      desc: 'La rencontre de la North American Neuromodulation Society sur les prothèses neuronales, les interfaces cerveau-machine et la médecine bioélectronique. Les résumés pour les présentations orales et par affiches sont attendus le 17 février 2027.',
+    },
+  },
+  {
     name: 'FUN27 — Focused Ultrasound Neuromodulation Conference', tag: 'Conference', dateLabel: 'May 25–28, 2027 · abstracts due Jan 15', end: '2027-05-28',
+    start: '2027-05-25',
     location: 'Washington University in St. Louis', url: 'https://itrusst.org/fun27',
+    organizer: { name: 'ITRUSST', url: 'https://itrusst.org/' },
     desc: 'ITRUSST\'s annual meeting on transcranial ultrasound stimulation. Regular abstracts are due January 15, 2027 (decisions February 19); late-breaking abstracts March 15.',
     fr: {
       dateLabel: '25 au 28 mai 2027',
@@ -238,13 +268,74 @@ export const EVENTS: NtxEvent[] = [
     },
   },
   {
+    name: 'InterfaceNeuro 2027', tag: 'Conference', dateLabel: 'May 27–28, 2027 · posters due Mar 15', end: '2027-05-28',
+    start: '2027-05-27',
+    location: 'Georgia Tech, Atlanta, GA', url: 'https://interfaceneuro.org/',
+    organizer: { name: 'Georgia Tech Institute for Neuroscience, Neurotechnology, and Society', url: 'https://neuro.gatech.edu/' },
+    desc: 'Two days of talks, panels and research presentations on neuroscience and neurotechnology, on the theme "From Circuit Mechanisms to Clinical Impact". Early registration ends and poster submissions are due March 15, 2027; registration closes May 15.',
+    fr: {
+      dateLabel: '27 et 28 mai 2027 · affiches avant le 15 mars',
+      location: 'Georgia Tech, Atlanta (Géorgie)',
+      desc: "Deux jours de conférences, de tables rondes et de présentations de recherche en neurosciences et en neurotechnologie, sur le thème « From Circuit Mechanisms to Clinical Impact ». L'inscription hâtive se termine et les propositions d'affiches sont attendues le 15 mars 2027; les inscriptions ferment le 15 mai.",
+    },
+  },
+  {
     name: '12th International BCI Meeting', tag: 'Conference', dateLabel: 'Jun 7–10, 2027 · abstracts due Jan 15', end: '2027-06-10',
+    start: '2027-06-07',
     location: 'Šibenik, Croatia', url: 'https://bcisociety.org/bci-meeting/',
+    organizer: { name: 'BCI Society', url: 'https://bcisociety.org/' },
     desc: "The BCI Society's meeting. Abstracts for oral and poster presentations are due January 15, 2027.",
     fr: {
       dateLabel: '7 au 10 juin 2027 · résumés avant le 15 janv.',
       location: 'Šibenik, Croatie',
       desc: 'La rencontre de la BCI Society. Les résumés pour les présentations orales et par affiches sont attendus le 15 janvier 2027.',
+    },
+  },
+  {
+    name: 'SBMT 2027: 24th Annual Neurotech Convention', tag: 'Conference', dateLabel: 'Mar 14–17, 2027', end: '2027-03-17',
+    start: '2027-03-14',
+    location: 'Los Angeles Convention Center', url: 'https://www.worldbrainmapping.org/sbmt_2027/',
+    organizer: { name: 'Society for Brain Mapping and Therapeutics', url: 'https://www.worldbrainmapping.org/' },
+    desc: 'The annual convention of the Society for Brain Mapping and Therapeutics, on brain mapping, neuroscience, AI, medicine and neurotechnology.',
+    fr: {
+      dateLabel: '14 au 17 mars 2027',
+      location: 'Los Angeles Convention Center',
+      desc: 'Le congrès annuel de la Society for Brain Mapping and Therapeutics : cartographie du cerveau, neurosciences, IA, médecine et neurotechnologie.',
+    },
+  },
+  // Date to be announced: `end` only keeps this listed as upcoming, after the dated events.
+  {
+    name: 'California Neurotechnology Conference 2027', tag: 'Conference', dateLabel: '2027 · date to be announced', end: '2027-12-30',
+    location: 'California', url: '/events/california-neurotechnology-conference',
+    desc: 'Being planned. The student-organized California neurotechnology conference; see past editions and follow for the date and host.',
+    fr: {
+      dateLabel: '2027 · date à venir',
+      location: 'Californie',
+      desc: 'En préparation. La conférence californienne de neurotechnologie organisée par des étudiants : voyez les éditions passées et suivez-la pour la date et le lieu.',
+    },
+  },
+  {
+    name: 'Global NeuroHack 2027', tag: 'Hackathon', dateLabel: 'Apr 9–11, 2027', end: '2027-04-11',
+    start: '2027-04-09',
+    location: 'Frontier Tower, San Francisco', url: '/events/neurohack',
+    organizer: { name: 'Global NeuroHack', url: 'https://global-neurohack.github.io/2027.github.io/' }, free: true,
+    desc: 'A free, in-person 48-hour neurotech hackathon, in association with NeuroTechX. Two tracks: Open Blue-Sky and Sponsor.',
+    fr: {
+      dateLabel: '9 au 11 avr. 2027',
+      location: 'Frontier Tower, San Francisco',
+      desc: 'Un hackathon de neurotech gratuit de 48 heures, en personne, en association avec NeuroTechX. Deux volets : libre (Blue-Sky) et commanditaires.',
+    },
+  },
+  {
+    name: 'European Master in Neurotechnology: Your Questions Answered Live', tag: 'Webinar', dateLabel: 'Dec 15, 2026 · 12:00–13:15 CET · register by Dec 11', end: '2026-12-15T13:15:00+01:00',
+    start: '2026-12-15T12:00:00+01:00',
+    location: 'Online', url: 'https://theneurotech.eu/webinar-european-master-neurotechnology-your-questions-answered-live',
+    organizer: { name: 'NeurotechEU', url: 'https://theneurotech.eu/' },
+    desc: 'NeurotechEU presents its two-year joint master’s programme, planned for 2027/2028, followed by live questions. In English. Registration is required and places are limited: register by December 11, 5 PM CET.',
+    fr: {
+      dateLabel: '15 déc. 2026 · 12 h à 13 h 15 (HEC) · inscription avant le 11 déc.',
+      location: 'En ligne',
+      desc: "NeurotechEU présente son programme de maîtrise conjointe de deux ans, prévu pour 2027-2028, suivi d'une période de questions. En anglais. Inscription obligatoire, places limitées : jusqu'au 11 décembre à 17 h (HEC).",
     },
   },
 ];

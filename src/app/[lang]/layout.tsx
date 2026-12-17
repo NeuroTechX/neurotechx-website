@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import TranslationGate from '@/components/TranslationGate'
+import JsonLd from '@/components/JsonLd'
 import { getDictionary, isLocale, LOCALES, RSS_ALTERNATE } from '@/i18n'
 import { Analytics } from '@vercel/analytics/react'
 
@@ -15,6 +16,9 @@ const aldrich = Aldrich({ weight: '400', subsets: ['latin'], variable: '--font-d
 export async function generateMetadata({ params }: LayoutProps<'/[lang]'>): Promise<Metadata> {
   const { lang } = await params
   const t = getDictionary(isLocale(lang) ? lang : 'en').meta
+  // The image from app/opengraph-image.tsx. It is named here because the openGraph and twitter
+  // objects below replace the ones Next.js builds from that file.
+  const images = [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'NeuroTechX' }]
   return {
     metadataBase: new URL('https://neurotechx.org'),
     title: { default: t.title, template: '%s · NeuroTechX' },
@@ -26,9 +30,10 @@ export async function generateMetadata({ params }: LayoutProps<'/[lang]'>): Prom
       siteName: 'NeuroTechX',
       type: 'website',
       locale: lang === 'fr' ? 'fr_CA' : 'en_CA',
+      images,
     },
     alternates: { types: RSS_ALTERNATE },
-    twitter: { card: 'summary_large_image', title: 'NeuroTechX', description: t.ogDescription },
+    twitter: { card: 'summary_large_image', title: 'NeuroTechX', description: t.ogDescription, images },
   }
 }
 
@@ -101,10 +106,7 @@ export default async function RootLayout({ children, params }: LayoutProps<'/[la
           <Footer lang={lang} t={t} />
         </div>
         <Analytics />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
-        />
+        <JsonLd data={structuredData} />
       </body>
     </html>
   )

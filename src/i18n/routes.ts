@@ -17,10 +17,12 @@ export const isLocale = (value: string): value is Locale => (LOCALES as readonly
 const FR_SEGMENTS: Record<string, string> = {
   about: 'a-propos',
   community: 'communaute',
+  chapters: 'sections',
   growth: 'croissance',
   'chapter-guidelines': 'lignes-directrices',
   'start-a-chapter': 'fonder-une-section',
   'content-lab': 'content-lab',
+  rooms: 'salons',
   learn: 'apprendre',
   education: 'formation',
   webinars: 'webinaires',
@@ -49,7 +51,10 @@ const FR_SEGMENTS: Record<string, string> = {
   'motor-imagery': 'imagerie-motrice',
   syllabus: 'plan-de-session',
   compute: 'calcul',
+  neuroai: 'neuroia',
   news: 'nouvelles',
+  neurohack: 'neurohack',
+  'california-neurotechnology-conference': 'conference-californienne-neurotechnologie',
 };
 const EN_SEGMENTS: Record<string, string> = Object.fromEntries(
   Object.entries(FR_SEGMENTS).map(([en, fr]) => [fr, en])
@@ -77,16 +82,22 @@ export function parsePublicPath(pathname: string): [Locale, string] {
   if (pathname === '/fr' || pathname.startsWith('/fr/')) {
     return ['fr', toEnglishSegments(pathname.slice(3)) || '/'];
   }
+  // While a page is rendered on the server, the pathname is the internal one (/en/learn). Without
+  // this, the English pages' link to French came out as /fr/en/apprendre, which does not exist.
+  if (pathname === '/en' || pathname.startsWith('/en/')) {
+    return ['en', pathname.slice(3) || '/'];
+  }
   return ['en', pathname];
 }
 
 // Pages whose body text exists in French. Every other page shows the French menu and footer
 // with its English text and a notice. Add a route here when its French version is merged.
 export const TRANSLATED_ROUTES = new Set<string>([
-  '/', '/events', '/about', '/community',
+  '/', '/events', '/about', '/community', '/chapters',
   '/join-the-team', '/donate', '/transparency', '/code-of-conduct', '/privacy',
   '/learn', '/education', '/education/webinars', '/primer', '/glossary', '/safety-and-ethics', '/students', '/newsletter',
-  '/content-lab', '/reports', '/ecosystem', '/funding', '/projects', '/learn/syllabus', '/compute', '/news',
+  '/content-lab', '/rooms', '/reports', '/ecosystem', '/funding', '/projects', '/learn/syllabus', '/compute', '/neuroai', '/news',
+  '/events/neurohack', '/events/california-neurotechnology-conference',
   ...LEARN_LAB_PATHS, ...PRIMER_CHECKS.map(({ slug }) => primerCheckPath(slug)),
 ]);
 

@@ -46,7 +46,7 @@
   {"company": "BrainsWay", "site": "https://www.brainsway.com", "careers": "https://www.brainsway.com/careers/", "about": "Deep transcranial magnetic stimulation", "fr": {"about": "Stimulation magnétique transcrânienne profonde"}},
   {"company": "EMOTIV", "site": "https://www.emotiv.com", "careers": "https://www.emotiv.com/careers", "about": "EEG headsets and software", "fr": {"about": "Casques EEG et logiciels"}},
   {"company": "OpenBCI", "site": "https://openbci.com", "careers": "https://openbci.com/careers/", "about": "Open-source biosensing hardware", "fr": {"about": "Matériel de biocaptage libre"}},
-  {"company": "Kernel", "site": "https://www.kernel.com", "careers": "https://www.kernel.com/", "about": "Optical brain imaging", "fr": {"about": "Imagerie cérébrale optique"}},
+  {"company": "Kernel", "site": "https://www.kernel.com", "careers": "https://www.kernel.com/careers", "about": "Optical brain imaging", "fr": {"about": "Imagerie cérébrale optique"}},
   {"company": "Phantom Neuro", "site": "https://phantomneuro.com", "careers": "https://phantomneuro.com/", "about": "Muscle–machine interface for prosthetics", "fr": {"about": "Interface muscle-machine pour les prothèses"}},
   {"company": "Axoft", "site": "https://axoft.us", "careers": "https://axoft.us/", "about": "Soft implanted brain–computer interfaces", "fr": {"about": "Interfaces cerveau-ordinateur implantées souples"}},
   {"company": "ONWARD Medical", "site": "https://www.onwd.com", "careers": "https://www.onwd.com/", "about": "Spinal cord stimulation after injury", "fr": {"about": "Stimulation médullaire après une lésion"}},

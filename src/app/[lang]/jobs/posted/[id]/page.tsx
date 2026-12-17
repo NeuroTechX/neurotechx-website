@@ -2,10 +2,12 @@ import type { Metadata } from 'next';
 import Link from '@/components/LocaleLink';
 import { notFound } from 'next/navigation';
 import { ArrowUpRight, MapPin } from 'lucide-react';
+import JsonLd from '@/components/JsonLd';
 import PageHeader from '@/components/PageHeader';
 import { livePosted } from '@/lib/jobs';
 import { alternatesFor, format, pageLocale, type Locale } from '@/i18n';
 import text from '@/i18n/pages/jobs';
+import { jobPostingJsonLd } from '@/lib/structured-data';
 
 // Expired postings drop off at the next rebuild.
 export const revalidate = 14400;
@@ -42,6 +44,7 @@ export default async function PostedJobPage({ params }: Props) {
 
   return (
     <div className="container max-w-3xl py-12">
+      <JsonLd data={jobPostingJsonLd(job, lang)} />
       <PageHeader
         eyebrow={t.eyebrow}
         title={<span lang="en">{job.title}</span>}

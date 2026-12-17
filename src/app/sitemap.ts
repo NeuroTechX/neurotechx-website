@@ -8,12 +8,12 @@ import { LEARN_LAB_PATHS, PRIMER_CHECKS, primerCheckPath } from '@/content/learn
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = 'https://neurotechx.org';
   const routes = [
-    '', '/about', '/community', '/community/growth', '/community/chapter-guidelines',
+    '', '/about', '/community', '/chapters', '/community/growth', '/community/chapter-guidelines',
     '/community/start-a-chapter',
     '/learn', '/education', '/education/webinars', '/education/getting-started', '/education/resources', '/primer',
-    '/glossary', '/safety-and-ethics', '/learn/syllabus', '/compute',
+    '/glossary', '/safety-and-ethics', '/learn/syllabus', '/compute', '/neuroai',
     ...LEARN_LAB_PATHS, ...PRIMER_CHECKS.map(({ slug }) => primerCheckPath(slug)),
-    '/news', '/events', '/projects', '/ecosystem', '/reports', '/content-lab', '/newsletter', '/jobs', '/funding', '/join-the-team',
+    '/news', '/events', '/events/neurohack', '/events/california-neurotechnology-conference', '/projects', '/ecosystem', '/reports', '/content-lab', '/rooms', '/newsletter', '/jobs', '/funding', '/join-the-team',
     '/transparency', '/donate', '/students', '/students/start-a-club', '/code-of-conduct', '/privacy',
     '/ntx-services-partnership-termination',
     ...getLessonSlugs().map((slug) => `/learn/${slug}`),

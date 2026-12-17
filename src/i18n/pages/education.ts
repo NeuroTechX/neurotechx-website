@@ -91,6 +91,11 @@ export default bilingual(
           body: 'Traitement numérique du signal pour les séries temporelles neuronales : filtrage, analyse spectrale et simulation.',
           href: 'https://neurodsp-tools.github.io/neurodsp/',
         },
+        {
+          name: 'Banc d’essai M/EEG sur l’âge cérébral et Coffeine',
+          body: "Régression par matrices de covariance par bancs de filtres et banc d'essai reproductible sur l'âge cérébral à partir de la M/EEG au repos (Gramfort, Engemann et coll.).",
+          href: 'https://meeg-ml-benchmarks.github.io/brain-age-benchmark-paper/',
+        },
       ],
     },
     standards: {
@@ -220,6 +225,12 @@ export default bilingual(
           body: "Comprendre le comportement humain et l'activité cérébrale en conditions réalistes. Faire progresser les méthodes en M/EEG, en oculométrie et en réalité virtuelle grâce à des outils libres comme Unfold.",
           href: 'https://www.s-ccs.de/',
           tags: ['Modélisation computationnelle', 'RV et oculométrie'],
+        },
+        {
+          name: 'The Open Neurotechnology Library',
+          body: "Un parcours de lecture de 52 semaines pour 2027 : 260 publications en neurosciences expérimentales, en génie neuronal, en neurosciences computationnelles et en neurotechnologie clinique. Une initiative de GABA (Global Applied Brain Analytics) et du Clinical Neurotech Index, publiée par parties sur LinkedIn. La partie I porte sur les fondements des interfaces neuronales.",
+          href: 'https://www.linkedin.com/posts/openneurotechlibrary-neurotechnology-neuroscience-share-7537561580608208896-2Lye/',
+          tags: ['Liste de lecture', 'Interfaces neuronales'],
         },
       ],
     },
@@ -495,6 +506,11 @@ export default bilingual(
           body: 'Digital signal processing for neural time series. Filtering, spectral analysis, and simulation.',
           href: 'https://neurodsp-tools.github.io/neurodsp/',
         },
+        {
+          name: 'M/EEG Brain-Age Benchmark & Coffeine',
+          body: 'Filter-bank spatial covariance regression and reusable resting-state M/EEG brain-age benchmarks (Gramfort, Engemann et al.).',
+          href: 'https://meeg-ml-benchmarks.github.io/brain-age-benchmark-paper/',
+        },
       ],
     },
     standards: {
@@ -624,6 +640,12 @@ export default bilingual(
           body: 'Understanding human behavior and brain activity under realistic conditions. Advancing MEEG, Eye-Tracking, and VR methods with open tools like Unfold.',
           href: 'https://www.s-ccs.de/',
           tags: ['Computational Modeling', 'VR & Eye-Tracking'],
+        },
+        {
+          name: 'The Open Neurotechnology Library',
+          body: 'A 52-week reading curriculum for 2027: 260 publications across experimental neuroscience, neural engineering, computational neuroscience and clinical neurotechnology. A joint initiative of GABA (Global Applied Brain Analytics) and the Clinical Neurotech Index, published in parts on LinkedIn. Part I covers the foundations of neural interfaces.',
+          href: 'https://www.linkedin.com/posts/openneurotechlibrary-neurotechnology-neuroscience-share-7537561580608208896-2Lye/',
+          tags: ['Reading List', 'Neural Interfaces'],
         },
       ],
     },
