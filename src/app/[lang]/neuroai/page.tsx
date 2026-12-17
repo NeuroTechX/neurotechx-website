@@ -35,10 +35,11 @@ function Card({ item }: { item: Item }) {
     );
 }
 
-function Grid({ title, items }: { title: string; items: Item[] }) {
+function Grid({ title, intro, items }: { title: string; intro?: string; items: Item[] }) {
     return (
         <section className="mt-16">
-            <h2 className="mb-6 text-2xl md:text-3xl font-bold">{title}</h2>
+            <h2 className={`${intro ? 'mb-3' : 'mb-6'} text-2xl md:text-3xl font-bold`}>{title}</h2>
+            {intro && <p className="mb-6 max-w-3xl text-muted-foreground">{intro}</p>}
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {items.map((item) => <Card key={item.name} item={item} />)}
             </div>
@@ -78,6 +79,23 @@ export default async function NeuroAIPage({ params }: PageProps<'/[lang]/neuroai
                 </div>
             </section>
 
+            <section className="mt-16">
+                <h2 className="mb-6 text-2xl md:text-3xl font-bold">{t.talksTitle}</h2>
+                <div className="grid gap-6 md:grid-cols-2">
+                    {t.talks.map((r) => (
+                        <article key={r.name} className="flex flex-col rounded-xl border border-[var(--border)] bg-[var(--surface-1)] p-6">
+                            <h3 className="text-xl font-bold">{r.name}</h3>
+                            <p className="mb-3 text-sm text-muted-foreground">{r.by}</p>
+                            <p className="mb-4 flex-1 text-muted-foreground">{r.text}</p>
+                            <div className="flex flex-wrap gap-x-5 gap-y-2">
+                                {r.links.map((l) => <External key={l.href} href={l.href}>{l.label}</External>)}
+                            </div>
+                        </article>
+                    ))}
+                </div>
+            </section>
+
+            <Grid title={t.labTitle} intro={t.labIntro} items={t.lab} />
             <Grid title={t.toolsTitle} items={t.tools} />
             <Grid title={t.dataTitle} items={t.data} />
             <Grid title={t.oursTitle} items={t.ours} />
