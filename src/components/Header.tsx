@@ -75,7 +75,7 @@ function buildMenus(t: Dictionary['nav']): Menu[] {
 }
 
 // Change the id when the banner changes, so visitors who closed the old one see the new one.
-const BANNER_ID = 'bci-meeting-and-fun27';
+const BANNER_ID = 'bci-meeting-fun27-neural-interfaces';
 const BANNER_EVENT = 'ntx-banner-dismissed';
 
 function bannerDismissed() {
@@ -241,7 +241,10 @@ export default function Header({ lang, t }: { lang: Locale; t: Dictionary }) {
                                 {t.banner.title} <ArrowRight width={14} height={14} aria-hidden="true" />
                             </a>
                             <a href="https://itrusst.org/fun27/submission/" target="_blank" rel="noopener noreferrer" className={styles.ticketLink}>
-                                FUN27 <ArrowRight width={14} height={14} aria-hidden="true" />
+                                {t.banner.fun27} <ArrowRight width={14} height={14} aria-hidden="true" />
+                            </a>
+                            <a href="https://www.nans.org/neural-interfaces/#abstracts" target="_blank" rel="noopener noreferrer" className={styles.ticketLink}>
+                                {t.banner.neuralInterfaces} <ArrowRight width={14} height={14} aria-hidden="true" />
                             </a>
                         </div>
                         <button type="button" className={styles.bannerClose} onClick={dismissBanner} aria-label={t.banner.close}>

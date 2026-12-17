@@ -66,8 +66,10 @@ const fr = {
     events: 'Événements',
   },
   banner: {
-    badge: 'Résumés avant le 15 janv.',
-    title: '12e Rencontre internationale sur les ICM',
+    badge: 'Résumés attendus',
+    title: '12e Rencontre internationale sur les ICM · 15 janv.',
+    fun27: 'FUN27 · 15 janv.',
+    neuralInterfaces: 'Neural Interfaces 2027 · 17 févr.',
     close: 'Masquer cette annonce',
   },
   notTranslated:
