@@ -17,6 +17,7 @@ export const isLocale = (value: string): value is Locale => (LOCALES as readonly
 const FR_SEGMENTS: Record<string, string> = {
   about: 'a-propos',
   community: 'communaute',
+  chapters: 'sections',
   growth: 'croissance',
   'chapter-guidelines': 'lignes-directrices',
   'start-a-chapter': 'fonder-une-section',
@@ -91,7 +92,7 @@ export function parsePublicPath(pathname: string): [Locale, string] {
 // Pages whose body text exists in French. Every other page shows the French menu and footer
 // with its English text and a notice. Add a route here when its French version is merged.
 export const TRANSLATED_ROUTES = new Set<string>([
-  '/', '/events', '/about', '/community',
+  '/', '/events', '/about', '/community', '/chapters',
   '/join-the-team', '/donate', '/transparency', '/code-of-conduct', '/privacy',
   '/learn', '/education', '/education/webinars', '/primer', '/glossary', '/safety-and-ethics', '/students', '/newsletter',
   '/content-lab', '/rooms', '/reports', '/ecosystem', '/funding', '/projects', '/learn/syllabus', '/compute', '/news',

@@ -8,7 +8,7 @@ import { LEARN_LAB_PATHS, PRIMER_CHECKS, primerCheckPath } from '@/content/learn
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = 'https://neurotechx.org';
   const routes = [
-    '', '/about', '/community', '/community/growth', '/community/chapter-guidelines',
+    '', '/about', '/community', '/chapters', '/community/growth', '/community/chapter-guidelines',
     '/community/start-a-chapter',
     '/learn', '/education', '/education/webinars', '/education/getting-started', '/education/resources', '/primer',
     '/glossary', '/safety-and-ethics', '/learn/syllabus', '/compute',
