@@ -123,6 +123,21 @@ export const CHAPTERS: Chapter[] = [
   { name: 'NeuroTechX Melbourne', city: 'Melbourne, Australia', status: 'inactive', url: JOIN },
 ];
 
+// Chapters that no longer run and have no current link. They are listed on /chapters so the
+// record stays complete; add one here when a chapter closes and its link dies.
+export type PastChapter = { name: string; city: string; note?: string; fr?: { note?: string } };
+
+export const PAST_CHAPTERS: PastChapter[] = [
+  { name: 'Amsterdam', city: 'Amsterdam, Netherlands' },
+  { name: 'Munich', city: 'Munich, Germany' },
+  { name: 'Singapore', city: 'Singapore' },
+  {
+    name: 'Montevideo', city: 'Montevideo, Uruguay',
+    note: 'Its Meetup group closed in 2024 for lack of an organizer.',
+    fr: { note: "Son groupe Meetup a fermé en 2024, faute d'organisateur ou d'organisatrice." },
+  },
+];
+
 export const STUDENT_CLUBS: StudentClub[] = [
   ...studentClubs.map(({ name, university, website }) => ({ name, school: university, url: website })),
   // Additional groups from the Global NeuroHack roster without directory profiles.
@@ -148,6 +163,9 @@ const FR_PLACES: [string, string][] = [
   [', Nigeria', ', Nigéria'],
   [', India', ', Inde'],
   [', Australia', ', Australie'],
+  [', Netherlands', ', Pays-Bas'],
+  [', Germany', ', Allemagne'],
+  ['Singapore', 'Singapour'],
 ];
 
 export function cityIn(city: string, lang: 'en' | 'fr'): string {
