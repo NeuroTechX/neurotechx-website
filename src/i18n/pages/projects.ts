@@ -101,6 +101,14 @@ export default bilingual(
       topics: ['Modèles de fondation', 'Audit', 'EEG', 'pyRiemann'],
       kind: 'Python · Laboratoire ouvert',
     },
+    dlReview: {
+      name: "Apprentissage profond pour l'EEG, 2019-2026 : une revue critique",
+      description:
+        "Revue critique de la littérature, assistée par IA, qui fait suite à la revue systématique de Roy et coll. (2019) : jeux de données et évaluation, architectures, modèles de fondation EEG, applications cliniques et interfaces cerveau-machine. Texte et code ouverts.",
+      topics: ['Apprentissage profond', 'EEG', 'Revue de littérature', 'Modèles de fondation'],
+      kind: 'Revue ouverte',
+      read: 'Lire la revue',
+    },
     timeflux: {
       name: 'Timeflux',
       description:
@@ -114,6 +122,14 @@ export default bilingual(
         "Bibliothèque PyTorch d'apprentissage profond géométrique sur les matrices symétriques définies positives (SPDNet, TSMNet, EEGSPDNet) pour le décodage neuronal.",
       topics: ['PyTorch', 'Riemannien', 'EEG'],
       kind: 'Bibliothèque',
+    },
+    brainAge: {
+      name: 'Banc d’essai M/EEG sur l’âge cérébral et Coffeine',
+      description:
+        "Banc d'essai reproductible de prédiction de l'âge cérébral par M/EEG au repos (Engemann, Gramfort, Banville et coll., NeuroImage 2022) et bibliothèque Coffeine, accompagnés de notre leçon couvrant notre extension en cours aux modèles de fondation sur TDBRAIN et HBN, les travaux cliniques chez Roche et les pièges statistiques issus de l'IRM.",
+      topics: ['Âge cérébral', 'Biomarqueurs', 'Riemannien', 'Modèles de fondation'],
+      kind: 'Banc d’essai et leçon',
+      lesson: 'Lire la leçon',
     },
   },
   {
@@ -213,6 +229,14 @@ export default bilingual(
       topics: ['Foundation Models', 'Audit', 'EEG', 'pyRiemann'],
       kind: 'Python · Open Lab',
     },
+    dlReview: {
+      name: 'Deep Learning for EEG, 2019-2026: A Critical Review',
+      description:
+        'An AI-assisted critical literature review following up the Roy et al. (2019) systematic review: datasets and evaluation practice, architectures, EEG foundation models, clinical applications and brain-computer interfaces. Open text and code.',
+      topics: ['Deep Learning', 'EEG', 'Literature Review', 'Foundation Models'],
+      kind: 'Open Review',
+      read: 'Read the review',
+    },
     timeflux: {
       name: 'Timeflux',
       description:
@@ -226,6 +250,14 @@ export default bilingual(
         'Pure PyTorch library for geometric deep learning on Symmetric Positive Definite covariance matrices (SPDNet, TSMNet, EEGSPDNet) for neural decoding.',
       topics: ['PyTorch', 'Riemannian', 'EEG'],
       kind: 'Library',
+    },
+    brainAge: {
+      name: 'M/EEG Brain-Age Benchmark & Coffeine',
+      description:
+        'Reusable resting-state M/EEG brain-age benchmark (Engemann, Gramfort, Banville et al., NeuroImage 2022) and the Coffeine covariance toolkit, paired with our lesson covering our ongoing foundation-model benchmark extension on TDBRAIN and HBN, Roche clinical biomarker studies, and statistical pitfalls learned from MRI.',
+      topics: ['Brain Age', 'Biomarkers', 'Riemannian', 'Foundation Models'],
+      kind: 'Benchmark & Lesson',
+      lesson: 'Read the lesson',
     },
   },
 );

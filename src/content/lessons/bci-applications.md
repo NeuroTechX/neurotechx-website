@@ -127,7 +127,7 @@ This series of articles discuss how you can you use Neurofeedback as a mechanism
 
 #### Brain Ageing
 
-One of the more common services which neurofeedback clinics provide is to combat brain ageing. Researchers are studying whether QEEG markers can help predict future cognitive decline and the onset of Alzheimer's. These markers are still a research topic, not an established clinical test.
+One of the more common services which neurofeedback clinics provide is to combat brain ageing. Researchers are studying whether QEEG markers can help predict future cognitive decline and the onset of Alzheimer's. These markers are still a research topic, not an established clinical test. For how resting-state M/EEG is used today to estimate population "brain age", harmonize multi-site clinical cohorts, and avoid the statistical traps discovered in MRI brain-age studies, see our lesson [Electrophysiological Brain Age and Population Biomarkers](/learn/brain-age-and-biomarkers) and the open [M/EEG Brain-Age Benchmark](https://meeg-ml-benchmarks.github.io/brain-age-benchmark-paper/).
 
 **References**
 
