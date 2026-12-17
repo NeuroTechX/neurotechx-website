@@ -50,6 +50,7 @@ export const studentClubs: StudentClub[] = [
         university: "University of Manchester",
         location: "Manchester, UK",
         website: "https://linktr.ee/neurotechnologysociety",
+        github: "https://github.com/UoM-Neurotechnology-Society",
         description: "Student society running talks on EEG, neuroimaging and neuromorphic computing, plus a Python for Everyone series. Recorded sessions are on its YouTube channel."
     },
     {
@@ -89,6 +90,8 @@ export const studentClubs: StudentClub[] = [
         university: "University of Oxford",
         location: "Oxford, UK",
         website: "https://oxneurotech.com/",
+        github: "https://github.com/OxNeurotech",
+        email: "oxneurotech@gmail.com",
         description: "Students use EEG signals in projects on music and cognitive load, and host talks on neurotechnology."
     },
     {
