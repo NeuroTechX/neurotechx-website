@@ -92,6 +92,55 @@ export default bilingual(
       ]
     }
   ],
+  "labTitle": "Cages intelligentes et pilotage d'expériences",
+  "labIntro": "Les modèles qui relient circuits neuronaux, corps et comportement exigent de longs enregistrements synchronisés d'animaux qui se comportent librement. Ces entreprises et ces projets ouverts construisent les cages, les habitats et les systèmes de pilotage qui les recueillent.",
+  "lab": [
+    {
+      "name": "Netholabs",
+      "href": "https://netholabs.com/",
+      "text": "Une entreprise qui bâtit des infrastructures expérimentales, des jeux de données couvrant plusieurs espèces et des modèles de fondation d'organismes vivants. Ses systèmes recueillent ensemble, en continu, des données neuronales et comportementales."
+    },
+    {
+      "name": "Olden Labs",
+      "href": "https://oldenlabs.com/",
+      "text": "Fabricant des couvercles intelligents DOME : un suivi en cage d'hébergement assisté par l'IA, avec des données continues sur l'activité, le comportement et la santé d'animaux hébergés en groupe."
+    },
+    {
+      "name": "Cambridge Phenotyping",
+      "href": "https://cambridgephenotyping.com/",
+      "text": "Fabricant de la Smart-Kage, une cage d'hébergement automatisée pour le phénotypage des comportements naturels et de la cognition chez la souris."
+    },
+    {
+      "name": "JAX Envision",
+      "href": "https://www.jax.org/envision",
+      "text": "La plateforme de recherche en cage d'hébergement du Jackson Laboratory : des mesures comportementales et physiologiques continues, analysées par l'IA."
+    },
+    {
+      "name": "Aeon",
+      "href": "https://aeon.swc.ucl.ac.uk/",
+      "text": "Une plateforme ouverte du Sainsbury Wellcome Centre pour étudier les bases neuronales des comportements naturels sur des semaines ou des mois, dans un habitat modulaire où vivent les animaux."
+    },
+    {
+      "name": "Bonsai",
+      "href": "https://bonsai-rx.org/",
+      "text": "Un langage de programmation visuel ouvert pour orchestrer des capteurs, acquérir des données et piloter des expériences en temps réel."
+    },
+    {
+      "name": "Harp",
+      "href": "https://harp-tech.org/",
+      "text": "Une norme ouverte pour l'acquisition de données et le pilotage d'expériences en temps réel. Chaque appareil horodate les événements dans le matériel selon une horloge commune."
+    },
+    {
+      "name": "ONIX",
+      "href": "https://open-ephys.org/onix",
+      "text": "Du matériel et des logiciels d'Open Ephys pour les expériences de neurosciences avec des animaux libres de leurs mouvements."
+    },
+    {
+      "name": "pyControl",
+      "href": "https://pycontrol.readthedocs.io/",
+      "text": "Du matériel ouvert et un logiciel Python pour piloter des expériences comportementales."
+    }
+  ],
   "toolsTitle": "Outils, bancs d'essai et cours ouverts",
   "tools": [
     {
@@ -292,6 +341,55 @@ export default bilingual(
           "href": "https://kennedylab.org/"
         }
       ]
+    }
+  ],
+  "labTitle": "Smart cages and experiment control",
+  "labIntro": "Models that link neural circuits, bodies and behavior need long, synchronized recordings of animals behaving freely. These companies and open projects build the cages, habitats and control systems that collect them.",
+  "lab": [
+    {
+      "name": "Netholabs",
+      "href": "https://netholabs.com/",
+      "text": "A company building experimental infrastructure, cross-species datasets and foundation models of living organisms. Its systems collect continuous neural and behavioral data together."
+    },
+    {
+      "name": "Olden Labs",
+      "href": "https://oldenlabs.com/",
+      "text": "Maker of DOME smart lids: AI-enabled home cage monitoring with continuous activity, behavior and health data on group-housed animals."
+    },
+    {
+      "name": "Cambridge Phenotyping",
+      "href": "https://cambridgephenotyping.com/",
+      "text": "Maker of the Smart-Kage, an automated home cage for phenotyping natural behaviors and cognition in mice."
+    },
+    {
+      "name": "JAX Envision",
+      "href": "https://www.jax.org/envision",
+      "text": "The Jackson Laboratory's home cage research platform: continuous behavioral and physiological measurements with AI-powered analysis."
+    },
+    {
+      "name": "Aeon",
+      "href": "https://aeon.swc.ucl.ac.uk/",
+      "text": "An open-source platform from the Sainsbury Wellcome Centre for studying the neural basis of natural behaviors over weeks to months, in a modular habitat where the animals live."
+    },
+    {
+      "name": "Bonsai",
+      "href": "https://bonsai-rx.org/",
+      "text": "An open-source visual programming language for orchestrating sensors, acquiring data and controlling experiments in real time."
+    },
+    {
+      "name": "Harp",
+      "href": "https://harp-tech.org/",
+      "text": "An open standard for real-time data acquisition and experimental control. Every device timestamps events in hardware against a shared clock."
+    },
+    {
+      "name": "ONIX",
+      "href": "https://open-ephys.org/onix",
+      "text": "Open Ephys hardware and software for neuroscience experiments with freely moving animals."
+    },
+    {
+      "name": "pyControl",
+      "href": "https://pycontrol.readthedocs.io/",
+      "text": "Open-source hardware and Python software for controlling behavioral experiments."
     }
   ],
   "toolsTitle": "Open-source tools, benchmarks and courses",
