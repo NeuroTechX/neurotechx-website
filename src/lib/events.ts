@@ -244,6 +244,18 @@ export const EVENTS: NtxEvent[] = [
   },
   // ── 2027 ──
   {
+    name: 'Neural Interfaces 2027', tag: 'Conference', dateLabel: 'May 20–22, 2027 · abstracts due Feb 17', end: '2027-05-22',
+    start: '2027-05-20',
+    location: 'Arlington, VA', url: 'https://www.nans.org/neural-interfaces/',
+    organizer: { name: 'North American Neuromodulation Society', url: 'https://www.nans.org/' },
+    desc: 'The North American Neuromodulation Society meeting on neural prosthetics, brain-computer interfaces and bioelectronic medicine. Abstracts for oral presentations and posters are due February 17, 2027.',
+    fr: {
+      dateLabel: '20 au 22 mai 2027 · résumés avant le 17 févr.',
+      location: 'Arlington (Virginie)',
+      desc: 'La rencontre de la North American Neuromodulation Society sur les prothèses neuronales, les interfaces cerveau-machine et la médecine bioélectronique. Les résumés pour les présentations orales et par affiches sont attendus le 17 février 2027.',
+    },
+  },
+  {
     name: 'FUN27 — Focused Ultrasound Neuromodulation Conference', tag: 'Conference', dateLabel: 'May 25–28, 2027 · abstracts due Jan 15', end: '2027-05-28',
     start: '2027-05-25',
     location: 'Washington University in St. Louis', url: 'https://itrusst.org/fun27',

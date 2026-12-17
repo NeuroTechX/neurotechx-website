@@ -64,8 +64,10 @@ const en: Dictionary = {
     events: 'Events',
   },
   banner: {
-    badge: 'Abstracts due Jan 15',
-    title: '12th International BCI Meeting',
+    badge: 'Abstracts due',
+    title: '12th International BCI Meeting · Jan 15',
+    fun27: 'FUN27 · Jan 15',
+    neuralInterfaces: 'Neural Interfaces 2027 · Feb 17',
     close: 'Hide this announcement',
   },
   notTranslated: 'This page is not translated yet.',
