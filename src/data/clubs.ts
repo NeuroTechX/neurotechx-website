@@ -14,7 +14,7 @@ export const studentClubs: StudentClub[] = [
         name: "NeuroTech Berkeley",
         university: "University of California, Berkeley",
         location: "Berkeley, CA",
-        website: "https://neurotech.berkeley.edu",
+        website: "https://neurotech.studentorg.berkeley.edu/",
         github: "https://github.com/NeuroTech-Berkeley",
         description: "Focusing on BCI projects, education, and the annual California Neurotechnology Conference."
     },
@@ -40,10 +40,13 @@ export const studentClubs: StudentClub[] = [
         description: "Student committee dedicated to neurotechnology and biomedical engineering."
     },
     {
-        name: "Synapse",
+        name: "McGill NeuroTech",
         university: "McGill University",
         location: "Montréal, QC",
-        description: "McGill's undergraduate neurotechnology group."
+        website: "https://mcgillneurotech.wixsite.com/mcgill-neurotech",
+        github: "https://github.com/NTX-McGill",
+        email: "mcgillneurotech@gmail.com",
+        description: "Undergraduate-led group building brain-computer interface projects, with monthly BCI Nights and a year-long team project."
     },
     {
         name: "UoM NeuroTech Society",
