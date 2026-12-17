@@ -4,7 +4,7 @@ import Link from '@/components/LocaleLink';
 import MotorImageryLab from '@/components/learn/MotorImageryLab';
 import { erpText } from '@/content/learn/erp-averaging';
 import {
-    BRAINDECODE_GPU_LAB, EEGBCI_DATASET, MOABB_DOCS, MOABB_REPO, MOTOR_IMAGERY_NOTEBOOK, ODC_BY, motorImageryText,
+    BRAINDECODE_GPU_LAB, EEGBCI_DATASET, MOABB_DOCS, MOABB_REPO, MOTOR_IMAGERY_COLAB, MOTOR_IMAGERY_NOTEBOOK, ODC_BY, motorImageryText,
 } from '@/content/learn/motor-imagery';
 import { ERP_LAB_PATH, MOTOR_IMAGERY_PATH } from '@/content/learn/primer-chapters';
 import { alternatesFor, pageLocale } from '@/i18n';
@@ -50,7 +50,10 @@ export default async function MotorImageryPage({ params }: Props) {
                 <h2 className="mb-3 text-2xl font-bold">{t.pyTitle}</h2>
                 <p className="mb-3 max-w-prose text-sm text-muted-foreground sm:text-base">{t.pyBody}</p>
                 <p className="mb-5 max-w-prose text-sm text-muted-foreground sm:text-base">{t.moabbBody}</p>
-                <a href={MOTOR_IMAGERY_NOTEBOOK} download className="inline-flex rounded-full bg-neuro-accent px-5 py-2 text-sm font-bold text-background hover:text-background hover:brightness-110">{t.download}</a>
+                <div className="flex flex-wrap gap-3">
+                    <a href={MOTOR_IMAGERY_NOTEBOOK} download className="inline-flex rounded-full bg-neuro-accent px-5 py-2 text-sm font-bold text-background hover:text-background hover:brightness-110">{t.download}</a>
+                    <a href={MOTOR_IMAGERY_COLAB} target="_blank" rel="noopener noreferrer" className="inline-flex rounded-full border border-[var(--border-strong)] px-5 py-2 text-sm font-bold hover:brightness-110">{t.colab}</a>
+                </div>
                 <p className="mt-2 text-sm text-muted-foreground">{t.setup}</p>
                 <h3 className="mb-2 mt-6 font-semibold">{t.resultsTitle}</h3>
                 <ul className="grid list-disc gap-1 pl-5 text-sm text-muted-foreground">
