@@ -93,6 +93,7 @@ const en: Dictionary = {
       jobs: 'Jobs',
       ecosystem: 'Ecosystem',
       compute: 'Free compute (NSG)',
+      neuroai: 'NeuroAI',
       guide: 'Chapter & club guide',
       handbook: 'Volunteer handbook',
       about: 'About',

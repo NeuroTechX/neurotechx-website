@@ -96,6 +96,7 @@ const fr = {
       jobs: 'Emplois',
       ecosystem: 'Écosystème',
       compute: 'Calcul gratuit (NSG)',
+      neuroai: 'NeuroIA',
       guide: 'Guide des sections et clubs',
       handbook: 'Guide des bénévoles',
       about: 'À propos',
