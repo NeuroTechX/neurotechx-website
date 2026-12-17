@@ -39,9 +39,16 @@ jobs:
       - name: Execute notebooks
         working-directory: ${{ runner.temp }}
         run: |
+          failed=""
           for notebook in "$GITHUB_WORKSPACE"/public/learn/notebooks/*.ipynb; do
-            echo "::group::$(basename "$notebook")"
+            name="$(basename "$notebook")"
+            echo "::group::$name"
             cp "$notebook" .
-            jupyter execute "$(basename "$notebook")"
+            # Keep going after a failure so one run reports every broken notebook.
+            jupyter execute "$name" || failed="$failed $name"
             echo "::endgroup::"
           done
+          if [ -n "$failed" ]; then
+            echo "::error::Notebooks that failed:$failed"
+            exit 1
+          fi
