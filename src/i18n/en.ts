@@ -97,6 +97,7 @@ const en: Dictionary = {
       focusedUltrasound: 'Focused ultrasound',
       implantedBci: 'Implanted BCI',
       opmMeg: 'Wearable MEG',
+      adaptiveDbs: 'Adaptive DBS',
       guide: 'Chapter & club guide',
       handbook: 'Volunteer handbook',
       about: 'About',

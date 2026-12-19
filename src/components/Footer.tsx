@@ -64,6 +64,7 @@ function footerSections(t: Dictionary['footer']) {
                 { name: l.focusedUltrasound, href: '/focused-ultrasound' },
                 { name: l.implantedBci, href: '/implanted-bci' },
                 { name: l.opmMeg, href: '/opm-meg' },
+                { name: l.adaptiveDbs, href: '/adaptive-dbs' },
                 { name: l.guide, href: '/guide' },
                 { name: l.handbook, href: '/handbook' },
             ],
