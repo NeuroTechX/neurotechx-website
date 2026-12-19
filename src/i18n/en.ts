@@ -100,6 +100,7 @@ const en: Dictionary = {
       adaptiveDbs: 'Adaptive DBS',
       temporalInterference: 'Temporal interference',
       neurorights: 'Neurorights',
+      tms: 'TMS',
       guide: 'Chapter & club guide',
       handbook: 'Volunteer handbook',
       about: 'About',
