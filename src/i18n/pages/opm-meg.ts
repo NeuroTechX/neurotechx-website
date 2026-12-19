@@ -117,7 +117,7 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: 'Quatre groupes à suivre',
+      title: 'Cinq groupes à suivre',
       intro: 'Dont deux au Canada.',
       items: [
         {
@@ -140,6 +140,15 @@ export default bilingual<TopicText>(
           by: 'Biosignal Lab, Dalhousie University, Halifax',
           text: "Le laboratoire dispose d'un système de 16 capteurs OPM dans un blindage cylindrique, financé par la Fondation canadienne pour l'innovation.",
           links: [{ label: 'Biosignal Lab', href: 'https://dalbiosignallab.github.io/about' }],
+        },
+        {
+          name: 'Read Montague et Brittany Howell',
+          by: 'Fralin Biomedical Research Institute at VTC, Virginia Tech',
+          text: "Le Human Magnetometry Laboratory, à Roanoke, est l'un des premiers laboratoires de magnétométrie à pompage optique aux États-Unis, conçu pour enregistrer deux personnes qui interagissent face à face. Une subvention des NIH y finance la mesure de l'activité cérébrale pendant des interactions naturelles entre parent et nourrisson.",
+          links: [
+            { label: "L'annonce du laboratoire (2021)", href: 'https://news.vt.edu/articles/2021/05/virginia-tech-launches--next-generation--human-brain-imaging-lab.html' },
+            { label: "L'étude sur les nourrissons (2025)", href: 'https://news.vt.edu/articles/2025/12/research_fralinbiomed_howellmontmeg.html' },
+          ],
         },
         {
           name: 'Svenja Knappe',
@@ -301,7 +310,7 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: 'Four groups to follow',
+      title: 'Five groups to follow',
       intro: 'Two of them in Canada.',
       items: [
         {
@@ -324,6 +333,15 @@ export default bilingual<TopicText>(
           by: 'Biosignal Lab, Dalhousie University, Halifax',
           text: 'The lab has a 16-sensor OPM system in a cylindrical shield, funded by the Canada Foundation for Innovation.',
           links: [{ label: 'Biosignal Lab', href: 'https://dalbiosignallab.github.io/about' }],
+        },
+        {
+          name: 'Read Montague and Brittany Howell',
+          by: 'Fralin Biomedical Research Institute at VTC, Virginia Tech',
+          text: "The Human Magnetometry Laboratory in Roanoke is one of the first optically pumped magnetometry laboratories in the United States, built to record two people interacting face to face. An NIH grant funds its work on measuring brain activity during natural parent-infant interactions.",
+          links: [
+            { label: 'The lab announcement (2021)', href: 'https://news.vt.edu/articles/2021/05/virginia-tech-launches--next-generation--human-brain-imaging-lab.html' },
+            { label: 'The infant study (2025)', href: 'https://news.vt.edu/articles/2025/12/research_fralinbiomed_howellmontmeg.html' },
+          ],
         },
         {
           name: 'Svenja Knappe',
