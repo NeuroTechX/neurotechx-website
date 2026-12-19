@@ -49,6 +49,39 @@ export default bilingual<TopicText>(
       ],
     },
     {
+      title: 'À San Francisco : tFUS Society et NeuroTechX SF',
+      intro: "La tFUS Society est un groupe de San Francisco qui veut accélérer la neuromodulation par ultrasons focalisés transcrâniens en partageant informations, ressources et idées. En 2024, elle a tenu ses rencontres avec NeuroTechX SF.",
+      items: [
+        {
+          name: 'Mechanisms of Action',
+          by: '19 juin 2024 · San Francisco',
+          text: "La 2e rencontre : une présentation et une discussion guidée autour d'une question, pourquoi les ultrasons modifient-ils l'activité des neurones?",
+          links: [{ label: "Page de l'événement", href: 'https://luma.com/1zp6j9h1' }],
+        },
+        {
+          name: 'tFUS Society avec Keith Murphy',
+          by: '25 septembre 2024 · San Francisco',
+          text: "Le cofondateur d'Attune Neurosciences sur la neuromodulation par ultrasons, ses applications possibles et les avancées de son entreprise.",
+          links: [{ label: "Page de l'événement", href: 'https://luma.com/iv5rl1tl' }],
+        },
+        {
+          name: 'The State of Research & Development',
+          by: '6 novembre 2024 · Studio 55, San Francisco',
+          text: "L'état des travaux du groupe et sa feuille de route sur six mois, dont Project Sonus : la simulation et la reproduction ouvertes d'un article sur l'inversion de forme d'onde complète par ultrasons pour imager le cerveau humain.",
+          links: [{ label: "Page de l'événement", href: 'https://luma.com/e5kwzyvq' }],
+        },
+        {
+          name: 'Neurotech GTM and Product',
+          by: '4 décembre 2024 · Studio 55, San Francisco',
+          text: "Une discussion sur le marché de la neurotech, hier et aujourd'hui : ce qui a fait le succès de produits et d'entreprises, et ce que cela implique pour la mise en marché des ultrasons.",
+          links: [
+            { label: "Page de l'événement", href: 'https://luma.com/0up7tkrk' },
+            { label: 'Calendrier de la tFUS Society', href: 'https://luma.com/tfussociety' },
+          ],
+        },
+      ],
+    },
+    {
       title: 'Quatre articles à lire',
       intro: "Les trois premiers viennent d'ITRUSST; le quatrième porte sur l'usage auprès de patients.",
       items: [
@@ -162,6 +195,7 @@ export default bilingual<TopicText>(
       title: 'Du côté de NeuroTechX',
       intro: '',
       items: [
+        { name: 'Labo de neuromodulation', href: '/learn/labs/neuromodulation', text: "Visez une cible dans un modèle de tête réel et comparez les ultrasons focalisés à la TMS, à la tES et à l'interférence temporelle." },
         { name: 'Primer, chapitre 11', href: '/learn/primer/fus', text: 'Le chapitre du Neurotech Primer sur les ultrasons focalisés, avec une autoévaluation.' },
         { name: 'Événements', href: '/events', text: 'FUN27 et les autres rencontres à venir en neurotechnologie.' },
         { name: 'Glossaire', href: '/glossary', text: 'tFUS, LIFU et les autres sigles de la stimulation cérébrale, expliqués en une phrase.' },
@@ -211,6 +245,39 @@ export default bilingual<TopicText>(
           links: [
             { label: 'ISTU', href: 'https://istu.org/' },
             { label: 'ISTU 2026', href: 'https://istu.org/istu-2026-trondheim/' },
+          ],
+        },
+      ],
+    },
+    {
+      title: 'In San Francisco: tFUS Society and NeuroTechX SF',
+      intro: 'The tFUS Society is a San Francisco group that aims to accelerate transcranial focused ultrasound neuromodulation by sharing information, resources and ideas. In 2024 it held its meetings with NeuroTechX SF.',
+      items: [
+        {
+          name: 'Mechanisms of Action',
+          by: 'June 19, 2024 · San Francisco',
+          text: 'The second meeting: a presentation and guided discussion around one question, why does ultrasound affect neuronal activity?',
+          links: [{ label: 'Event page', href: 'https://luma.com/1zp6j9h1' }],
+        },
+        {
+          name: 'tFUS Society with Keith Murphy',
+          by: 'September 25, 2024 · San Francisco',
+          text: 'The co-founder of Attune Neurosciences on ultrasound neuromodulation, its potential applications and his company\'s advances.',
+          links: [{ label: 'Event page', href: 'https://luma.com/iv5rl1tl' }],
+        },
+        {
+          name: 'The State of Research & Development',
+          by: 'November 6, 2024 · Studio 55, San Francisco',
+          text: 'Where the group\'s work stood and its six-month roadmap, including Project Sonus: an open-source simulation and replication of a paper on ultrasonic full waveform inversion for imaging the human brain.',
+          links: [{ label: 'Event page', href: 'https://luma.com/e5kwzyvq' }],
+        },
+        {
+          name: 'Neurotech GTM and Product',
+          by: 'December 4, 2024 · Studio 55, San Francisco',
+          text: 'A discussion of the neurotech market, past and present: what made products and companies succeed, and what that means for bringing ultrasound to market.',
+          links: [
+            { label: 'Event page', href: 'https://luma.com/0up7tkrk' },
+            { label: 'tFUS Society calendar', href: 'https://luma.com/tfussociety' },
           ],
         },
       ],
@@ -329,6 +396,7 @@ export default bilingual<TopicText>(
       title: 'From NeuroTechX',
       intro: '',
       items: [
+        { name: 'Neuromodulation lab', href: '/learn/labs/neuromodulation', text: 'Aim at a target in a real head model and compare focused ultrasound with TMS, tES and temporal interference.' },
         { name: 'Primer chapter 11', href: '/learn/primer/fus', text: 'The Neurotech Primer chapter on focused ultrasound, with a self-check.' },
         { name: 'Events', href: '/events', text: 'FUN27 and the other upcoming neurotechnology meetings.' },
         { name: 'Glossary', href: '/glossary', text: 'tFUS, LIFU and the other brain stimulation acronyms, each explained in a sentence.' },
