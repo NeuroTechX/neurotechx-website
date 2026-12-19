@@ -196,6 +196,12 @@ export default bilingual(
             english: false,
           },
           {
+            name: 'Interférence temporelle : le principe, les critiques et les outils ouverts',
+            body: "Viser des structures profondes par stimulation électrique, sans chirurgie : ce qui est montré, ce qui reste débattu, les articles clés et les outils de modélisation.",
+            href: '/temporal-interference',
+            english: false,
+          },
+          {
             name: 'Brainhack Global',
             body: 'Des hackathons de science ouverte du cerveau partout dans le monde, ouverts aux débutants.',
             href: 'https://brainhack.org/',
@@ -523,6 +529,12 @@ export default bilingual(
             name: 'Adaptive deep brain stimulation: approvals, papers and open tools',
             body: "From continuous stimulation to closed loop: what is authorized for Parkinson's disease and epilepsy, the key papers, and open tools and data.",
             href: '/adaptive-dbs',
+            english: false,
+          },
+          {
+            name: 'Temporal interference stimulation: the principle, the criticisms and open tools',
+            body: "Aiming electrical stimulation at deep structures without surgery: what has been shown, what is still debated, the key papers and the modelling tools.",
+            href: '/temporal-interference',
             english: false,
           },
           {
