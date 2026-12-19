@@ -202,6 +202,12 @@ export default bilingual(
             english: false,
           },
           {
+            name: 'Neurodroits et données neuronales : les lois, les critiques et le Canada',
+            body: "L'idée des neurodroits, ses critiques, les lois adoptées au Chili et dans des États américains, la position du Commissariat à la protection de la vie privée du Canada et les textes internationaux.",
+            href: '/neurorights',
+            english: false,
+          },
+          {
             name: 'Brainhack Global',
             body: 'Des hackathons de science ouverte du cerveau partout dans le monde, ouverts aux débutants.',
             href: 'https://brainhack.org/',
@@ -535,6 +541,12 @@ export default bilingual(
             name: 'Temporal interference stimulation: the principle, the criticisms and open tools',
             body: "Aiming electrical stimulation at deep structures without surgery: what has been shown, what is still debated, the key papers and the modelling tools.",
             href: '/temporal-interference',
+            english: false,
+          },
+          {
+            name: 'Neurorights and neural data: the laws, the critics and Canada',
+            body: "The idea of neurorights, its critics, the laws passed in Chile and in US states, the position of the Office of the Privacy Commissioner of Canada and the international texts.",
+            href: '/neurorights',
             english: false,
           },
           {
