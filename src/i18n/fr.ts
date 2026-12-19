@@ -98,6 +98,7 @@ const fr = {
       compute: 'Calcul gratuit (NSG)',
       neuroai: 'NeuroIA',
       focusedUltrasound: 'Ultrasons focalisés',
+      implantedBci: 'ICM implantées',
       guide: 'Guide des sections et clubs',
       handbook: 'Guide des bénévoles',
       about: 'À propos',

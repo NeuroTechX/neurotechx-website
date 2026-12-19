@@ -178,6 +178,12 @@ export default bilingual(
             english: false,
           },
           {
+            name: 'ICM implantées : essais, articles clés et données ouvertes',
+            body: "Trois façons d'atteindre le cerveau, l'état de la réglementation, les études chez l'humain, et les jeux de données ouverts pour s'exercer au décodage.",
+            href: '/implanted-bci',
+            english: false,
+          },
+          {
             name: 'Brainhack Global',
             body: 'Des hackathons de science ouverte du cerveau partout dans le monde, ouverts aux débutants.',
             href: 'https://brainhack.org/',
@@ -487,6 +493,12 @@ export default bilingual(
             name: 'Focused ultrasound: meetings, consensus papers and open tools',
             body: 'Three uses of one technology, the FUN27 conference, the ITRUSST consensus papers, and the open tools for simulating and planning stimulation.',
             href: '/focused-ultrasound',
+            english: false,
+          },
+          {
+            name: 'Implanted BCI: studies, key papers and open data',
+            body: 'Three ways to reach the brain, where regulation stands, the human studies, and open datasets for practising decoding.',
+            href: '/implanted-bci',
             english: false,
           },
           {

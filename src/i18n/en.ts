@@ -95,6 +95,7 @@ const en: Dictionary = {
       compute: 'Free compute (NSG)',
       neuroai: 'NeuroAI',
       focusedUltrasound: 'Focused ultrasound',
+      implantedBci: 'Implanted BCI',
       guide: 'Chapter & club guide',
       handbook: 'Volunteer handbook',
       about: 'About',
