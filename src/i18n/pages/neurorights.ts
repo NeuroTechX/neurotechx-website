@@ -174,6 +174,15 @@ export default bilingual<TopicText>(
       intro: "",
       items: [
         {
+          name: "Nita Farahany",
+          by: "Duke University School of Law",
+          text: "Spécialiste des enjeux éthiques, juridiques et sociaux des technologies émergentes, et auteure de The Battle for Your Brain (2023).",
+          links: [
+            { label: "Page à Duke", href: "https://law.duke.edu/fac/farahany" },
+            { label: "Le livre", href: "https://us.macmillan.com/books/9781250272959/thebattleforyourbrain/" },
+          ],
+        },
+        {
           name: "Jennifer Chandler",
           by: "Université d'Ottawa",
           text: "Titulaire de la Chaire de recherche du Canada (niveau 1) sur le droit et l'éthique des technologies du cerveau.",
@@ -190,12 +199,6 @@ export default bilingual<TopicText>(
           by: "Université technique de Munich",
           text: "Coauteur de la proposition de 2017, il étudie le développement éthiquement durable des systèmes d'IA et des neurotechnologies.",
           links: [{ label: "Page à la TUM", href: "https://www.professoren.tum.de/en/ienca-marcello" }],
-        },
-        {
-          name: "Nita Farahany",
-          by: "Duke University School of Law",
-          text: "Spécialiste des enjeux éthiques, juridiques et sociaux des technologies émergentes, et auteure de The Battle for Your Brain (2023).",
-          links: [{ label: "Page à Duke", href: "https://law.duke.edu/fac/farahany" }],
         },
       ],
     },
@@ -407,6 +410,15 @@ export default bilingual<TopicText>(
       intro: "",
       items: [
         {
+          name: "Nita Farahany",
+          by: "Duke University School of Law",
+          text: "A scholar of the ethical, legal and social implications of emerging technologies, and the author of The Battle for Your Brain (2023).",
+          links: [
+            { label: "Duke page", href: "https://law.duke.edu/fac/farahany" },
+            { label: "The book", href: "https://us.macmillan.com/books/9781250272959/thebattleforyourbrain/" },
+          ],
+        },
+        {
           name: "Jennifer Chandler",
           by: "University of Ottawa",
           text: "Holds the Canada Research Chair (Tier 1) in the Law and Ethics of Brain Technologies.",
@@ -423,12 +435,6 @@ export default bilingual<TopicText>(
           by: "Technical University of Munich",
           text: "Co-author of the 2017 proposal. He studies the ethically sustainable development of AI systems and neurotechnologies.",
           links: [{ label: "TUM page", href: "https://www.professoren.tum.de/en/ienca-marcello" }],
-        },
-        {
-          name: "Nita Farahany",
-          by: "Duke University School of Law",
-          text: "A scholar of the ethical, legal and social implications of emerging technologies, and the author of The Battle for Your Brain (2023).",
-          links: [{ label: "Duke page", href: "https://law.duke.edu/fac/farahany" }],
         },
       ],
     },
