@@ -152,8 +152,11 @@ export default bilingual<TopicText>(
         {
           name: "Tim Denison",
           by: "University of Oxford",
-          text: "Son groupe met au point des dispositifs médicaux instrumentés qui permettent de prototyper des algorithmes adaptatifs sur des échelles de temps allant de la milliseconde à plusieurs jours.",
-          links: [{ label: "Denison Group", href: "https://www.bndu.ox.ac.uk/groups/denison-group" }],
+          text: "Son groupe met au point des dispositifs médicaux instrumentés qui permettent de prototyper des algorithmes adaptatifs sur des échelles de temps allant de la milliseconde à plusieurs jours. Ancien Technical Fellow de Medtronic, il est aussi cofondateur et ingénieur en chef d'Amber Therapeutics.",
+          links: [
+            { label: "Denison Group", href: "https://www.bndu.ox.ac.uk/groups/denison-group" },
+            { label: "Amber Therapeutics", href: "https://amber-tx.com/" },
+          ],
         },
       ],
     },
@@ -181,6 +184,7 @@ export default bilingual<TopicText>(
         { name: "Newronika", href: "https://www.newronika.com/", text: "Une entreprise italienne qui fabrique AlphaDBS, un stimulateur adaptatif portant le marquage CE et expérimental aux États-Unis." },
         { name: "Boston Scientific", href: "https://www.bostonscientific.com/en-US/products/deep-brain-stimulation-systems/vercise-genus-dbs-system.html", text: "Fabricant du système Vercise Genus. Nous n'avons trouvé aucune autorisation de stimulation adaptative pour ce système." },
         { name: "Abbott", href: "https://www.abbott.com/en-us/corpnewsroom/products-and-innovation/liberta-rc-dbs-system-is-fda-approved-3-things-to-know", text: "Fabricant du système rechargeable Liberta RC. Nous n'avons trouvé aucune autorisation de stimulation adaptative pour ce système." },
+        { name: "Amber Therapeutics", href: "https://amber-tx.com/", text: "La boucle fermée hors du cerveau : fondée en 2021, notamment par Tim Denison, l'entreprise met au point Picostim, un implant qui stimule le nerf pudendal et mesure la réponse du corps, pour traiter l'incontinence urinaire mixte chez la femme." },
         { name: "INBRAIN Neuroelectronics", href: "https://inbrain.tech/", text: "Une entreprise de Barcelone qui met au point des interfaces neuronales en graphène, encore expérimentales." },
       ],
     },
@@ -361,8 +365,11 @@ export default bilingual<TopicText>(
         {
           name: "Tim Denison",
           by: "University of Oxford",
-          text: "His group develops instrumented medical devices for prototyping adaptive algorithms across timescales from milliseconds to days.",
-          links: [{ label: "Denison Group", href: "https://www.bndu.ox.ac.uk/groups/denison-group" }],
+          text: "His group develops instrumented medical devices for prototyping adaptive algorithms across timescales from milliseconds to days. A former Technical Fellow at Medtronic, he is also co-founder and Chief Engineer of Amber Therapeutics.",
+          links: [
+            { label: "Denison Group", href: "https://www.bndu.ox.ac.uk/groups/denison-group" },
+            { label: "Amber Therapeutics", href: "https://amber-tx.com/" },
+          ],
         },
       ],
     },
@@ -390,6 +397,7 @@ export default bilingual<TopicText>(
         { name: "Newronika", href: "https://www.newronika.com/", text: "An Italian company that makes AlphaDBS, an adaptive stimulator that is CE-marked and investigational in the United States." },
         { name: "Boston Scientific", href: "https://www.bostonscientific.com/en-US/products/deep-brain-stimulation-systems/vercise-genus-dbs-system.html", text: "Maker of the Vercise Genus system. We found no authorization for adaptive stimulation with it." },
         { name: "Abbott", href: "https://www.abbott.com/en-us/corpnewsroom/products-and-innovation/liberta-rc-dbs-system-is-fda-approved-3-things-to-know", text: "Maker of the rechargeable Liberta RC system. We found no authorization for adaptive stimulation with it." },
+        { name: "Amber Therapeutics", href: "https://amber-tx.com/", text: "Closed loop outside the brain: founded in 2021 by a group that includes Tim Denison, the company is developing Picostim, an implant that stimulates the pudendal nerve and senses the body's response, to treat mixed urinary incontinence in women." },
         { name: "INBRAIN Neuroelectronics", href: "https://inbrain.tech/", text: "A Barcelona company developing graphene neural interfaces, still investigational." },
       ],
     },
