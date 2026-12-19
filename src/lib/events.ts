@@ -13,9 +13,12 @@ export type NtxEvent = {
   fr?: { dateLabel?: string; location?: string; desc: string };
   // Who runs the event, for schema.org data only. Fill it only where the event's own page says so.
   organizer?: { name: string; url?: string };
-  // True only where the event's own page says attendance is free. Adds a zero-price offer to
-  // the schema.org data; paid or unknown prices are left out.
+  // True only where the event's own page says attendance is free. Paid or unknown prices are left out.
   free?: boolean;
+  // The date registration opened or will open (YYYY-MM-DD), from the event's own page. With `free`
+  // it adds a zero-price offer to the schema.org data. Leave it out while that date is unknown:
+  // Google reports an offer without it as incomplete.
+  registrationOpens?: string;
 };
 
 // NeuroTechX-relevant neurotech/neuroscience conference calendar.
