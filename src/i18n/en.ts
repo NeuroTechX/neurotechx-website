@@ -94,6 +94,7 @@ const en: Dictionary = {
       ecosystem: 'Ecosystem',
       compute: 'Free compute (NSG)',
       neuroai: 'NeuroAI',
+      focusedUltrasound: 'Focused ultrasound',
       guide: 'Chapter & club guide',
       handbook: 'Volunteer handbook',
       about: 'About',

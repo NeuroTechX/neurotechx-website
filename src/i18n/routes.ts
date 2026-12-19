@@ -52,6 +52,7 @@ const FR_SEGMENTS: Record<string, string> = {
   syllabus: 'plan-de-session',
   compute: 'calcul',
   neuroai: 'neuroia',
+  'focused-ultrasound': 'ultrasons-focalises',
   news: 'nouvelles',
   neurohack: 'neurohack',
   'california-neurotechnology-conference': 'conference-californienne-neurotechnologie',
@@ -96,7 +97,7 @@ export const TRANSLATED_ROUTES = new Set<string>([
   '/', '/events', '/about', '/community', '/chapters',
   '/join-the-team', '/donate', '/transparency', '/code-of-conduct', '/privacy',
   '/learn', '/education', '/education/webinars', '/primer', '/glossary', '/safety-and-ethics', '/students', '/newsletter',
-  '/content-lab', '/rooms', '/reports', '/ecosystem', '/funding', '/projects', '/learn/syllabus', '/compute', '/neuroai', '/news',
+  '/content-lab', '/rooms', '/reports', '/ecosystem', '/funding', '/projects', '/learn/syllabus', '/compute', '/neuroai', '/focused-ultrasound', '/news',
   '/events/neurohack', '/events/california-neurotechnology-conference',
   ...LEARN_LAB_PATHS, ...PRIMER_CHECKS.map(({ slug }) => primerCheckPath(slug)),
 ]);
