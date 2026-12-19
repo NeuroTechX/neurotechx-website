@@ -99,6 +99,7 @@ const fr = {
       neuroai: 'NeuroIA',
       focusedUltrasound: 'Ultrasons focalisés',
       implantedBci: 'ICM implantées',
+      opmMeg: 'MEG portable',
       guide: 'Guide des sections et clubs',
       handbook: 'Guide des bénévoles',
       about: 'À propos',

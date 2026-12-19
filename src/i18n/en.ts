@@ -96,6 +96,7 @@ const en: Dictionary = {
       neuroai: 'NeuroAI',
       focusedUltrasound: 'Focused ultrasound',
       implantedBci: 'Implanted BCI',
+      opmMeg: 'Wearable MEG',
       guide: 'Chapter & club guide',
       handbook: 'Volunteer handbook',
       about: 'About',

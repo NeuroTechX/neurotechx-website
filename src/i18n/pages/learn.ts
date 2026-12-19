@@ -184,6 +184,12 @@ export default bilingual(
             english: false,
           },
           {
+            name: 'MEG portable (OPM-MEG) : rencontres, articles et outils ouverts',
+            body: "Ce qui distingue les magnétomètres à pompage optique de la MEG classique, les articles clés, les fabricants, et les outils et jeux de données ouverts.",
+            href: '/opm-meg',
+            english: false,
+          },
+          {
             name: 'Brainhack Global',
             body: 'Des hackathons de science ouverte du cerveau partout dans le monde, ouverts aux débutants.',
             href: 'https://brainhack.org/',
@@ -499,6 +505,12 @@ export default bilingual(
             name: 'Implanted BCI: studies, key papers and open data',
             body: 'Three ways to reach the brain, where regulation stands, the human studies, and open datasets for practising decoding.',
             href: '/implanted-bci',
+            english: false,
+          },
+          {
+            name: 'Wearable MEG (OPM-MEG): meetings, papers and open tools',
+            body: 'How optically pumped magnetometers differ from conventional MEG, the key papers, the makers, and open tools and datasets.',
+            href: '/opm-meg',
             english: false,
           },
           {
