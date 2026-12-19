@@ -292,6 +292,18 @@ export const EVENTS: NtxEvent[] = [
     },
   },
   {
+    name: 'Sculpted Light in the Brain 2027', tag: 'Conference', dateLabel: 'Jun 23–25, 2027 · abstracts due Apr 1', end: '2027-06-25',
+    start: '2027-06-23',
+    location: 'Mission Bay Conference Center at UCSF, San Francisco', url: 'https://sculptedlight.org/',
+    organizer: { name: 'SLBA', url: 'https://sculptedlight.org/' },
+    desc: 'A meeting of neuroscientists, optics researchers and computer scientists who build and use technologies to observe and control neural activity with shaped light in the awake, behaving brain. Registration is open; early-bird pricing ends and abstracts for selected talks and travel awards are due April 1, 2027.',
+    fr: {
+      dateLabel: '23 au 25 juin 2027 · résumés avant le 1er avr.',
+      location: 'Mission Bay Conference Center at UCSF, San Francisco',
+      desc: "Une rencontre de chercheurs en neurosciences, en optique et en informatique qui conçoivent et utilisent des technologies pour observer et contrôler l'activité neuronale par la lumière façonnée dans le cerveau éveillé et en comportement. Les inscriptions sont ouvertes; le tarif hâtif se termine et les résumés pour les présentations sélectionnées et les bourses de voyage sont attendus le 1er avril 2027.",
+    },
+  },
+  {
     name: 'SBMT 2027: 24th Annual Neurotech Convention', tag: 'Conference', dateLabel: 'Mar 14–17, 2027', end: '2027-03-17',
     start: '2027-03-14',
     location: 'Los Angeles Convention Center', url: 'https://www.worldbrainmapping.org/sbmt_2027/',
