@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
 import Link from '@/components/LocaleLink';
-import { ArrowUpRight, Building2, Compass, Mail, Users } from 'lucide-react';
+import { ArrowUpRight, BadgeCheck, Briefcase, Building2, Compass, Mail, Users } from 'lucide-react';
 import PageHeader from '@/components/PageHeader';
 import JobsBrowser from '@/components/JobsBrowser';
 import JobCategoryLinks from '@/components/JobCategoryLinks';
 import { loadJobs } from '@/lib/jobs';
+import { loadOpenToWork } from '@/lib/openToWork';
 import { alternatesFor, format, pageLocale, type Locale } from '@/i18n';
 import text from '@/i18n/pages/jobs';
 
@@ -20,6 +21,9 @@ export const revalidate = 14400;
 // Where employers send job postings. Listing is free and at NeuroTechX's discretion (ED, 2026-11-20).
 const EMPLOYER_CONTACT = 'info@neurotechx.org';
 
+// Where members send an open-to-work profile. Profiles are added by hand to src/data/open-to-work.json.
+const CANDIDATE_CONTACT = 'jobs@neurotechx.com';
+
 const OTHER_BOARDS = [
   { key: 'futures', name: 'NeuroTech Futures', href: 'https://neurotechjobs.io' },
   { key: 'reccy', name: 'reccy neuro', href: 'https://neuro.reccy.dev/' },
@@ -33,6 +37,7 @@ export default async function JobsPage({ params }: PageProps<'/[lang]/jobs'>) {
   const t = text[lang];
   const { jobs, employers, linked, checkedAt } = await loadJobs();
   const hiring = employers.filter((e) => e.openRoles > 0);
+  const openToWork = loadOpenToWork();
   const checked = new Intl.DateTimeFormat(DATE_LOCALE[lang], {
     month: 'short',
     day: 'numeric',
@@ -60,6 +65,91 @@ export default async function JobsPage({ params }: PageProps<'/[lang]/jobs'>) {
       <p className="mt-4 text-sm text-muted-foreground">
         {format(t.checked, { date: checked.format(new Date(checkedAt)) })}
       </p>
+
+      <section id="open-to-work" className="mt-20 scroll-mt-24">
+        <h2 className="mb-2 flex items-center gap-2 text-2xl font-serif font-bold">
+          <Briefcase className="h-6 w-6 text-neuro-accent" /> {t.openHeading}
+        </h2>
+        <p className="mb-6 max-w-3xl text-muted-foreground">{t.openBody}</p>
+        {openToWork.length === 0 ? (
+          <p className="mb-6 text-sm text-muted-foreground">{t.openEmpty}</p>
+        ) : (
+          <ul className="mb-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {openToWork.map((p) => (
+              <li key={p.id} className="flex flex-col rounded-xl border border-[var(--border)] bg-[var(--surface-1)] p-5">
+                <h3 className="font-bold">{p.name}</h3>
+                <p className="mt-1 text-sm">{p.seeking}</p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  {p.location}
+                  {p.remote ? ` · ${t.openRemote}` : ''}
+                </p>
+                <ul className="mt-3 flex flex-wrap gap-1.5">
+                  {p.skills.map((skill) => (
+                    <li key={skill} className="rounded-full border border-[var(--border)] px-2.5 py-0.5 text-xs text-muted-foreground">
+                      {skill}
+                    </li>
+                  ))}
+                </ul>
+                {p.built && (
+                  <p className="mt-3 flex-1 text-sm">
+                    <span className="text-muted-foreground">{t.openBuilt}: </span>
+                    {p.built.href ? (
+                      <a href={p.built.href} target="_blank" rel="noopener noreferrer" className="font-semibold hover:text-neuro-accent">
+                        {p.built.title}
+                      </a>
+                    ) : (
+                      <span className="font-semibold">{p.built.title}</span>
+                    )}
+                    {p.built.context && (
+                      <span className="mt-1 flex items-center gap-1 text-xs font-semibold text-neuro-accent">
+                        <BadgeCheck className="h-3.5 w-3.5" /> {t.openContext[p.built.context]}
+                      </span>
+                    )}
+                  </p>
+                )}
+                <a
+                  href={p.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-neuro-accent hover:underline"
+                >
+                  {t.openContact} <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
+        <div className="grid gap-8 md:grid-cols-2">
+          <div className="rounded-2xl border border-neuro-accent/20 bg-neuro-accent/5 p-8">
+            <h3 className="mb-3 text-xl font-bold">{t.openAddHeading}</h3>
+            <p className="mb-6 text-muted-foreground">{t.openAddBody}</p>
+            <a
+              href={`mailto:${CANDIDATE_CONTACT}?subject=${encodeURIComponent(t.openAddSubject)}&body=${encodeURIComponent(t.openAddTemplate)}`}
+              className="inline-flex items-center gap-2 rounded-full bg-neuro-accent px-7 py-3 font-bold text-[var(--background)] transition hover:brightness-110"
+            >
+              {t.openAddCta}
+            </a>
+          </div>
+          <div className="rounded-2xl border border-[var(--border-strong)] bg-[var(--surface-1)] p-8">
+            <h3 className="mb-3 text-xl font-bold">{t.resumeHeading}</h3>
+            <p className="mb-4 text-muted-foreground">{t.resumeBody}</p>
+            <ul className="space-y-2 text-sm">
+              {t.resumeSteps.map((step) => (
+                <li key={step.label}>
+                  {'href' in step && step.href ? (
+                    <Link href={step.href} className="font-semibold text-neuro-accent hover:underline">
+                      {step.label}
+                    </Link>
+                  ) : (
+                    <span className="font-semibold">{step.label}</span>
+                  )}{' '}
+                  <span className="text-muted-foreground">{step.body}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
 
       <section className="mt-20">
         <h2 className="mb-2 flex items-center gap-2 text-2xl font-serif font-bold">
@@ -163,6 +253,11 @@ export default async function JobsPage({ params }: PageProps<'/[lang]/jobs'>) {
           >
             {format(t.hiringEmail, { email: EMPLOYER_CONTACT })}
           </a>
+          <p className="mt-5">
+            <a href="#open-to-work" className="font-semibold text-neuro-accent hover:underline">
+              {t.hiringCandidates}
+            </a>
+          </p>
         </section>
 
         <section className="rounded-2xl border border-[var(--border-strong)] bg-[var(--surface-1)] p-8">

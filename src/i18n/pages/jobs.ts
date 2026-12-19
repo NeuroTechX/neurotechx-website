@@ -33,6 +33,31 @@ export default bilingual(
       "Envoyez-nous vos offres d'emploi ou le lien de votre page carrières. L'affichage est gratuit et laissé à la discrétion de NeuroTechX. Une fois votre entreprise ajoutée, ses postes apparaissent ici et restent à jour d'eux-mêmes.",
     hiringSubject: "Offre d'emploi pour la page Emplois de NeuroTechX",
     hiringEmail: 'Écrire à {email}',
+    hiringCandidates: 'Ou parcourez les membres disponibles pour un emploi',
+    openHeading: 'Membres disponibles pour un emploi',
+    openBody:
+      "Des membres de NeuroTechX qui cherchent un emploi, un stage ou des mandats de consultation. Chaque profil a été envoyé par le membre, qui a accepté qu'il soit affiché ici. Joignez-les par leur propre lien.",
+    openEmpty: 'Aucun profil pour l\'instant. Soyez la première personne à ajouter le vôtre.',
+    openRemote: 'Ouvert au télétravail',
+    openBuilt: 'Réalisation',
+    openContext: { hackathon: 'Hackathon NeuroTechX', club: 'Projet de club étudiant', chapter: 'Projet de chapitre', lab: 'Labo NeuroTechX' },
+    openContact: 'Profil',
+    openAddHeading: 'Ajoutez votre profil',
+    openAddBody:
+      "Envoyez-nous quelques lignes : ce que vous cherchez, où, jusqu'à cinq compétences, une chose que vous avez réalisée et un lien vers votre LinkedIn ou votre GitHub. Un projet de hackathon, de club étudiant ou de chapitre compte, et c'est souvent ce qu'un employeur veut voir. Nous publions seulement ce que vous envoyez, jamais un fichier de CV, une adresse courriel ou un numéro de téléphone. Les profils restent en ligne six mois, et vous pouvez demander le retrait du vôtre en tout temps.",
+    openAddCta: 'Envoyer votre profil par courriel',
+    openAddSubject: 'Disponible pour un emploi : mon profil pour la page Emplois de NeuroTechX',
+    openAddTemplate:
+      "Nom :\nCe que je cherche (emploi, stage, consultation) :\nOù (ville ou région; télétravail?) :\nCompétences (cinq au plus) :\nUne chose que j'ai réalisée (titre et lien; précisez s'il s'agit d'un projet de hackathon NeuroTechX, de club étudiant ou de chapitre) :\nMon LinkedIn, mon GitHub ou mon site :\n\nJ'accepte que NeuroTechX publie les renseignements ci-dessus sur sa page Emplois pendant six mois. Je peux en demander le retrait en tout temps.",
+    resumeHeading: 'Vous nous avez envoyé votre CV?',
+    resumeBody:
+      "Merci. NeuroTechX est géré par des bénévoles et ne place pas de candidats ni ne transmet de CV aux employeurs : un CV dans notre boîte de réception ne mène donc pas à un emploi à lui seul. Voici ce qui aide vraiment :",
+    resumeSteps: [
+      { label: 'Ajoutez un profil ci-dessus', body: 'pour que les employeurs qui consultent cette page vous trouvent.' },
+      { label: 'Filtrez la liste par stages', body: "et postulez sur la page de l'employeur.", href: '/jobs/internships' },
+      { label: 'Réalisez quelque chose à montrer', body: 'dans un chapitre, un club étudiant, un hackathon ou nos labos pratiques.', href: '/learn' },
+      { label: 'Joignez la communauté', body: 'où les membres partagent des offres.', href: '/community' },
+    ],
     otherHeading: 'Autres endroits où chercher',
     pathsHeading: 'Entrer en neurotech : parcours courants',
     pathsLead:
@@ -229,6 +254,31 @@ export default bilingual(
       "Email us your job postings or the link to your careers page. Listing is free and at NeuroTechX's discretion. Once your company is added, its roles appear here and stay up to date on their own.",
     hiringSubject: 'Job posting for the NeuroTechX jobs page',
     hiringEmail: 'Email {email}',
+    hiringCandidates: 'Or browse members who are open to work',
+    openHeading: 'Members open to work',
+    openBody:
+      'NeuroTechX members looking for a job, an internship or consulting work. Each profile was sent in by the member, who agreed to have it shown here. Reach them through their own link.',
+    openEmpty: 'No profiles yet. Be the first to add yours.',
+    openRemote: 'Open to remote',
+    openBuilt: 'Built',
+    openContext: { hackathon: 'NeuroTechX hackathon', club: 'Student club project', chapter: 'Chapter project', lab: 'NeuroTechX lab' },
+    openContact: 'Profile',
+    openAddHeading: 'Add your profile',
+    openAddBody:
+      'Send us a few lines: what you are looking for, where, up to five skills, one thing you built, and a link to your LinkedIn or GitHub. A hackathon, student club or chapter project counts, and is often what an employer wants to see. We publish only what you send, never a resume file, an email address or a phone number. Profiles stay up for six months, and you can ask us to remove yours at any time.',
+    openAddCta: 'Email your profile',
+    openAddSubject: 'Open to work: my profile for the NeuroTechX jobs page',
+    openAddTemplate:
+      "Name:\nWhat I am looking for (job, internship, consulting):\nWhere (city or region; remote?):\nSkills (up to five):\nOne thing I built (title and link; say if it was a NeuroTechX hackathon, student club or chapter project):\nMy LinkedIn, GitHub or site:\n\nI agree that NeuroTechX may publish the information above on its jobs page for six months. I can ask for it to be removed at any time.",
+    resumeHeading: 'Sent us your resume?',
+    resumeBody:
+      "Thank you. NeuroTechX is run by volunteers and does not place candidates or pass resumes to employers, so a resume in our inbox will not lead to a job on its own. Here is what does help:",
+    resumeSteps: [
+      { label: 'Add a profile above', body: 'so employers browsing this page can find you.' },
+      { label: 'Filter the list for internships', body: 'and apply on the employer\'s own page.', href: '/jobs/internships' },
+      { label: 'Build something you can show', body: 'through a chapter, a student club, a hackathon or our hands-on labs.', href: '/learn' },
+      { label: 'Join the community', body: 'where members share openings.', href: '/community' },
+    ],
     otherHeading: 'Other places to look',
     pathsHeading: 'Breaking into neurotech: common career paths',
     pathsLead:
