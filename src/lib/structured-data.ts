@@ -35,10 +35,19 @@ export function eventJsonLd(event: NtxEvent, lang: Locale, extra: Record<string,
     ...(event.organizer
       ? { organizer: { '@type': 'Organization', name: event.organizer.name, ...(event.organizer.url ? { url: event.organizer.url } : {}) } }
       : {}),
-    ...(event.free
+    ...(event.free ? { isAccessibleForFree: true } : {}),
+    // An offer only when we know when registration opens, so it can carry the `validFrom` and
+    // `availability` fields that Google expects with it.
+    ...(event.free && event.registrationOpens
       ? {
-          isAccessibleForFree: true,
-          offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', url },
+          offers: {
+            '@type': 'Offer',
+            price: '0',
+            priceCurrency: 'USD',
+            url,
+            validFrom: event.registrationOpens,
+            availability: `https://schema.org/${new Date(event.registrationOpens) <= new Date() ? 'InStock' : 'PreOrder'}`,
+          },
         }
       : {}),
     ...extra,

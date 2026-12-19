@@ -13,9 +13,12 @@ export type NtxEvent = {
   fr?: { dateLabel?: string; location?: string; desc: string };
   // Who runs the event, for schema.org data only. Fill it only where the event's own page says so.
   organizer?: { name: string; url?: string };
-  // True only where the event's own page says attendance is free. Adds a zero-price offer to
-  // the schema.org data; paid or unknown prices are left out.
+  // True only where the event's own page says attendance is free. Paid or unknown prices are left out.
   free?: boolean;
+  // The date registration opened or will open (YYYY-MM-DD), from the event's own page. With `free`
+  // it adds a zero-price offer to the schema.org data. Leave it out while that date is unknown:
+  // Google reports an offer without it as incomplete.
+  registrationOpens?: string;
 };
 
 // NeuroTechX-relevant neurotech/neuroscience conference calendar.
@@ -289,6 +292,18 @@ export const EVENTS: NtxEvent[] = [
       dateLabel: '7 au 10 juin 2027 · résumés avant le 15 janv.',
       location: 'Šibenik, Croatie',
       desc: 'La rencontre de la BCI Society. Les résumés pour les présentations orales et par affiches sont attendus le 15 janvier 2027.',
+    },
+  },
+  {
+    name: 'Sculpted Light in the Brain 2027', tag: 'Conference', dateLabel: 'Jun 23–25, 2027 · abstracts due Apr 1', end: '2027-06-25',
+    start: '2027-06-23',
+    location: 'Mission Bay Conference Center at UCSF, San Francisco', url: 'https://sculptedlight.org/',
+    organizer: { name: 'SLBA', url: 'https://sculptedlight.org/' },
+    desc: 'A meeting of neuroscientists, optics researchers and computer scientists who build and use technologies to observe and control neural activity with shaped light in the awake, behaving brain. Registration is open; early-bird pricing ends and abstracts for selected talks and travel awards are due April 1, 2027.',
+    fr: {
+      dateLabel: '23 au 25 juin 2027 · résumés avant le 1er avr.',
+      location: 'Mission Bay Conference Center at UCSF, San Francisco',
+      desc: "Une rencontre de chercheurs en neurosciences, en optique et en informatique qui conçoivent et utilisent des technologies pour observer et contrôler l'activité neuronale par la lumière façonnée dans le cerveau éveillé et en comportement. Les inscriptions sont ouvertes; le tarif hâtif se termine et les résumés pour les présentations sélectionnées et les bourses de voyage sont attendus le 1er avril 2027.",
     },
   },
   {
