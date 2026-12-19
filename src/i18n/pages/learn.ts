@@ -208,6 +208,12 @@ export default bilingual(
             english: false,
           },
           {
+            name: 'SMT et ses variantes : protocoles, convulsions magnétiques et SMT-EEG',
+            body: "Les protocoles de stimulation magnétique transcrânienne, ce que la FDA a autorisé, la thérapie par convulsions magnétiques, la SMT-EEG, les nouvelles entreprises et le Canada.",
+            href: '/tms',
+            english: false,
+          },
+          {
             name: 'Brainhack Global',
             body: 'Des hackathons de science ouverte du cerveau partout dans le monde, ouverts aux débutants.',
             href: 'https://brainhack.org/',
@@ -547,6 +553,12 @@ export default bilingual(
             name: 'Neurorights and neural data: the laws, the critics and Canada',
             body: "The idea of neurorights, its critics, the laws passed in Chile and in US states, the position of the Office of the Privacy Commissioner of Canada and the international texts.",
             href: '/neurorights',
+            english: false,
+          },
+          {
+            name: 'TMS and its variants: protocols, magnetic seizures and TMS-EEG',
+            body: "The protocols of transcranial magnetic stimulation, what the FDA has cleared, magnetic seizure therapy, TMS-EEG, the newer companies and Canada.",
+            href: '/tms',
             english: false,
           },
           {
