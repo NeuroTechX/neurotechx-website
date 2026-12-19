@@ -6,7 +6,7 @@ import { bilingual } from '../text';
 export default bilingual<TopicText>(
 {
   title: "Stimulation magnétique transcrânienne (SMT) et ses variantes",
-  description: "La SMT en bref : les protocoles, ce que la FDA a autorisé, la thérapie par convulsions magnétiques, la SMT-EEG, les nouvelles entreprises, les outils ouverts et le Canada.",
+  description: "La SMT en bref : les protocoles, ce que la FDA a autorisé, la thérapie par convulsions magnétiques, la SMT-EEG, le couplage coeur-cerveau, les nouvelles entreprises, les outils ouverts et le Canada.",
   eyebrow: "Apprendre",
   subtitle: "Une bobine posée sur le cuir chevelu, de brèves impulsions magnétiques et un courant induit dans le cortex. Depuis 1985, cette idée a donné des traitements autorisés pour la dépression, une thérapie par convulsions encore à l'étude et une façon de sonder le cerveau avec l'EEG. Cette page décrit la recherche et la réglementation; elle ne constitue pas un avis médical.",
   overview: {
@@ -327,6 +327,64 @@ export default bilingual<TopicText>(
       ],
     },
     {
+      title: "Le coeur comme témoin : le couplage coeur-cerveau",
+      intro: "La SMT du cortex moteur fait bouger le pouce; la SMT préfrontale n'a pas de signe aussi simple. Le groupe de Martijn Arns à la fondation Brainclinics, à Nimègue, propose d'utiliser la fréquence cardiaque : une stimulation qui atteint la voie fronto-vagale fait suivre au coeur le cycle marche-arrêt de la stimulation. La méthode sert à choisir le site et l'intensité; elle reste un outil de recherche. Une entité issue de Brainclinics distribue un logiciel pour la mesurer.",
+      items: [
+        {
+          name: "Les premiers résultats",
+          by: "Iseger et al. · Brain Stimulation · 2017",
+          text: "Dix sujets en bonne santé, sept sites de stimulation : F3 et F4 ont donné le plus fort ralentissement du coeur, mais chez 20 à 40 % des sujets le meilleur site était FC3 ou FC4. Les auteurs ont nommé la méthode SMT guidée par la réponse neurocardiaque (NCG-TMS).",
+          links: [
+            {
+              label: "PubMed",
+              href: "https://pubmed.ncbi.nlm.nih.gov/28545770/",
+            },
+            {
+              label: "L'explication de Brainclinics",
+              href: "https://brainclinics.com/research/articles/tms-induced-heart-brain-coupling-hbc",
+            },
+          ],
+        },
+        {
+          name: "Le couplage au rythme du protocole",
+          by: "Dijkstra et al. · Biological Psychiatry Global Open Science · 2023",
+          text: "À partir du seul électrocardiogramme, analysé à l'insu, les auteurs ont distingué les séances de stimulation thêta réelles des séances simulées (exactitude de 83 % et de 89,5 % dans deux études) et observé un effet dose-réponse propre au site. Ils qualifient ces résultats de préliminaires.",
+          links: [
+            {
+              label: "PubMed",
+              href: "https://pubmed.ncbi.nlm.nih.gov/37881544/",
+            },
+          ],
+        },
+        {
+          name: "Une vérification indépendante",
+          by: "Feng et al. · Translational Psychiatry · 2026",
+          text: "Une équipe de Leipzig a mesuré le couplage sur trois séances chez des participants en bonne santé : il dépend du site et de l'intensité, avec les effets les plus constants au site F3 latéral, au-delà de l'influence de la douleur et des autres effets secondaires.",
+          links: [
+            {
+              label: "PubMed",
+              href: "https://pubmed.ncbi.nlm.nih.gov/41654496/",
+            },
+          ],
+        },
+        {
+          name: "Le lien avec la réponse clinique",
+          by: "Dijkstra et al. · Brain Stimulation · 2025",
+          text: "Une courte communication, sans résumé sur PubMed, dont le titre rapporte une association entre le couplage coeur-cerveau induit par la SMT et la réponse clinique précoce dans la dépression.",
+          links: [
+            {
+              label: "PubMed",
+              href: "https://pubmed.ncbi.nlm.nih.gov/40976281/",
+            },
+            {
+              label: "Heart-Brain Connect Live",
+              href: "https://brainclinics.com/solutions/heart-brain-connect-live",
+            },
+          ],
+        },
+      ],
+    },
+    {
       title: "Six personnes à suivre",
       intro: "Les postes sont ceux qu'affichent leurs établissements en décembre 2026.",
       items: [
@@ -410,6 +468,17 @@ export default bilingual<TopicText>(
             {
               label: "Site du congrès",
               href: "https://www.elsevier.com/events/conferences/all/international-brain-stimulation-conference",
+            },
+          ],
+        },
+        {
+          name: "Masterclass SMT et psychédéliques de Brainclinics",
+          by: "Nimègue, Pays-Bas · 17 au 19 mars 2027",
+          text: "Trois jours organisés par la fondation Brainclinics, avec un cours de certification en SMT.",
+          links: [
+            {
+              label: "Brainclinics",
+              href: "https://brainclinics.com/masterclass/masterclass-2027",
             },
           ],
         },
@@ -610,7 +679,7 @@ export default bilingual<TopicText>(
 },
 {
   title: "Transcranial magnetic stimulation (TMS) and its variants",
-  description: "TMS in brief: the protocols, what the FDA has cleared, magnetic seizure therapy, TMS-EEG, the newer companies, open tools and Canada.",
+  description: "TMS in brief: the protocols, what the FDA has cleared, magnetic seizure therapy, TMS-EEG, heart-brain coupling, the newer companies, open tools and Canada.",
   eyebrow: "Learn",
   subtitle: "A coil on the scalp, brief magnetic pulses and a current induced in the cortex. Since 1985 that idea has produced cleared treatments for depression, a seizure therapy still under study and a way to probe the brain with EEG. This page describes research and regulation; it is not medical advice.",
   overview: {
@@ -931,6 +1000,64 @@ export default bilingual<TopicText>(
       ],
     },
     {
+      title: "The heart as a read-out: heart-brain coupling",
+      intro: "Motor TMS makes the thumb twitch; prefrontal TMS has no sign that simple. Martijn Arns's group at the Brainclinics Foundation in Nijmegen proposes using heart rate: stimulation that reaches the frontal-vagal pathway makes the heart follow the on/off cycle of the stimulation. The method is meant for choosing the site and the intensity; it remains a research tool. A Brainclinics spin-off distributes software to measure it.",
+      items: [
+        {
+          name: "The first results",
+          by: "Iseger et al. · Brain Stimulation · 2017",
+          text: "Ten healthy subjects, seven stimulation sites: F3 and F4 gave the largest heart rate deceleration, but in 20 to 40% of subjects the best site was FC3 or FC4. The authors named the method neuro-cardiac-guided TMS (NCG-TMS).",
+          links: [
+            {
+              label: "PubMed",
+              href: "https://pubmed.ncbi.nlm.nih.gov/28545770/",
+            },
+            {
+              label: "Brainclinics explainer",
+              href: "https://brainclinics.com/research/articles/tms-induced-heart-brain-coupling-hbc",
+            },
+          ],
+        },
+        {
+          name: "Coupling at the rhythm of the protocol",
+          by: "Dijkstra et al. · Biological Psychiatry Global Open Science · 2023",
+          text: "From the electrocardiogram alone, analyzed blind, the authors told real theta burst sessions from sham ones (accuracy 83% and 89.5% in two studies) and saw a site-specific dose-response effect. They call these results preliminary.",
+          links: [
+            {
+              label: "PubMed",
+              href: "https://pubmed.ncbi.nlm.nih.gov/37881544/",
+            },
+          ],
+        },
+        {
+          name: "An independent check",
+          by: "Feng et al. · Translational Psychiatry · 2026",
+          text: "A Leipzig team measured the coupling over three sessions in healthy participants: it depends on site and intensity, with the most consistent effects at the F3 lateral site, beyond the influence of pain and other side effects.",
+          links: [
+            {
+              label: "PubMed",
+              href: "https://pubmed.ncbi.nlm.nih.gov/41654496/",
+            },
+          ],
+        },
+        {
+          name: "The link with clinical response",
+          by: "Dijkstra et al. · Brain Stimulation · 2025",
+          text: "A short report, with no abstract on PubMed, whose title reports an association between TMS-induced heart-brain coupling and early clinical response in depression.",
+          links: [
+            {
+              label: "PubMed",
+              href: "https://pubmed.ncbi.nlm.nih.gov/40976281/",
+            },
+            {
+              label: "Heart-Brain Connect Live",
+              href: "https://brainclinics.com/solutions/heart-brain-connect-live",
+            },
+          ],
+        },
+      ],
+    },
+    {
       title: "Six people to follow",
       intro: "Positions are those shown by their institutions in December 2026.",
       items: [
@@ -1014,6 +1141,17 @@ export default bilingual<TopicText>(
             {
               label: "Conference site",
               href: "https://www.elsevier.com/events/conferences/all/international-brain-stimulation-conference",
+            },
+          ],
+        },
+        {
+          name: "Brainclinics TMS & Psychedelic Masterclass",
+          by: "Nijmegen, the Netherlands · March 17 to 19, 2027",
+          text: "Three days organized by the Brainclinics Foundation, with a TMS certification course.",
+          links: [
+            {
+              label: "Brainclinics",
+              href: "https://brainclinics.com/masterclass/masterclass-2027",
             },
           ],
         },
