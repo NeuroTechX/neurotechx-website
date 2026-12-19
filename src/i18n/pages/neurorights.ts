@@ -215,12 +215,14 @@ export default bilingual<TopicText>(
   cardSections: [
     {
       title: "Les textes internationaux",
-      intro: "Aucun n'est une loi : ce sont des recommandations, des rapports et des déclarations.",
+      intro: "Aucun n'est une loi : ce sont des recommandations, des rapports, des déclarations et des cadres volontaires.",
       items: [
         { name: "UNESCO", href: "https://www.unesco.org/en/ethics-neurotech/recommendation", text: "La Recommandation sur l'éthique des neurotechnologies, adoptée par la Conférence générale en novembre 2025." },
         { name: "OCDE", href: "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0457", text: "La Recommandation du Conseil sur l'innovation responsable dans le domaine des neurotechnologies, adoptée en 2019." },
         { name: "Nations Unies", href: "https://documents.un.org/doc/undoc/gen/g24/133/28/pdf/g2413328.pdf", text: "Le rapport de 2024 du Comité consultatif du Conseil des droits de l'homme sur les neurotechnologies et les droits de la personne." },
         { name: "Comité juridique interaméricain", href: "https://www.oas.org/en/sla/iajc/docs/CJI-RES_281_CII-O-23_corr1_ENG.pdf", text: "Une déclaration de dix principes sur les neurosciences, les neurotechnologies et les droits de la personne, adoptée en mars 2023." },
+        { name: "Organisation mondiale de la Santé", href: "https://www.who.int/publications/i/item/9789240109049", text: "Une analyse, publiée en juin 2025, des possibilités et des défis de la neurotechnologie pour la santé mondiale : neuro-imagerie, interfaces cerveau-ordinateur, neuromodulation et dispositifs neurologiques." },
+        { name: "Forum économique mondial", href: "https://www.weforum.org/publications/earning-trust-in-neurotechnology", text: "Earning Trust in Neurotechnology présente les NeuroTrust Commitments et le NeuroTrust Index, élaborés par son conseil sur la neurotechnologie avec le Cognitive Futures Lab de Duke University." },
         { name: "Contrôleur européen de la protection des données", href: "https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2024-06-03-techdispatch-12024-neurodata_en", text: "TechDispatch 1/2024, un dossier sur les neurodonnées publié en juin 2024." },
       ],
     },
@@ -461,12 +463,14 @@ export default bilingual<TopicText>(
   cardSections: [
     {
       title: "International texts",
-      intro: "None of these is a law: they are recommendations, reports and declarations.",
+      intro: "None of these is a law: they are recommendations, reports, declarations and voluntary frameworks.",
       items: [
         { name: "UNESCO", href: "https://www.unesco.org/en/ethics-neurotech/recommendation", text: "The Recommendation on the Ethics of Neurotechnology, adopted by the General Conference in November 2025." },
         { name: "OECD", href: "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0457", text: "The Recommendation of the Council on Responsible Innovation in Neurotechnology, adopted in 2019." },
         { name: "United Nations", href: "https://documents.un.org/doc/undoc/gen/g24/133/28/pdf/g2413328.pdf", text: "The 2024 report of the Human Rights Council Advisory Committee on neurotechnology and human rights." },
         { name: "Inter-American Juridical Committee", href: "https://www.oas.org/en/sla/iajc/docs/CJI-RES_281_CII-O-23_corr1_ENG.pdf", text: "A declaration of ten principles on neuroscience, neurotechnologies and human rights, adopted in March 2023." },
+        { name: "World Health Organization", href: "https://www.who.int/publications/i/item/9789240109049", text: "A landscape analysis, published in June 2025, of the opportunities and challenges for neurotechnology in global health: neuroimaging, brain-computer interfaces, neuromodulation and neurological devices." },
+        { name: "World Economic Forum", href: "https://www.weforum.org/publications/earning-trust-in-neurotechnology", text: "Earning Trust in Neurotechnology introduces the NeuroTrust Commitments and NeuroTrust Index, developed by its Global Future Council on Neurotechnology with Duke University's Cognitive Futures Lab." },
         { name: "European Data Protection Supervisor", href: "https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2024-06-03-techdispatch-12024-neurodata_en", text: "TechDispatch 1/2024, a briefing on neurodata published in June 2024." },
       ],
     },
