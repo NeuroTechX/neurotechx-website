@@ -395,7 +395,7 @@ export default bilingual<TopicText>(
     },
     {
       title: 'Centers of Excellence',
-      intro: 'The Focused Ultrasound Foundation's program recognizes sites for excellence in translational and clinical research, training and patient care.',
+      intro: "The Focused Ultrasound Foundation's program recognizes sites for excellence in translational and clinical research, training and patient care.",
       items: [
         { name: 'Virginia Tech', href: 'https://www.fusfoundation.org/posts/the-focused-ultrasound-foundation-designates-virginia-tech-as-a-center-of-excellence/', text: 'Designated in June 2024. The program spans Roanoke, Blacksburg and Washington, DC and includes the Fralin Biomedical Research Institute at VTC; its aims include brain and behavioral disorders such as addiction.' },
         { name: 'Sunnybrook Health Sciences Centre', href: 'https://research.sunnybrook.ca/research/centres/centre-of-excellence-in-focused-ultrasound/', text: "In Toronto, Canada's first focused ultrasound Centre of Excellence, designated in 2016." },
