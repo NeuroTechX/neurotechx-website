@@ -102,6 +102,7 @@ const fr = {
       opmMeg: 'MEG portable',
       adaptiveDbs: 'SCP adaptative',
       temporalInterference: 'Interférence temporelle',
+      neurorights: 'Neurodroits',
       guide: 'Guide des sections et clubs',
       handbook: 'Guide des bénévoles',
       about: 'À propos',
