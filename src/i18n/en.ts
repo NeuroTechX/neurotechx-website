@@ -98,6 +98,7 @@ const en: Dictionary = {
       implantedBci: 'Implanted BCI',
       opmMeg: 'Wearable MEG',
       adaptiveDbs: 'Adaptive DBS',
+      temporalInterference: 'Temporal interference',
       guide: 'Chapter & club guide',
       handbook: 'Volunteer handbook',
       about: 'About',

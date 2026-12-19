@@ -101,6 +101,7 @@ const fr = {
       implantedBci: 'ICM implantées',
       opmMeg: 'MEG portable',
       adaptiveDbs: 'SCP adaptative',
+      temporalInterference: 'Interférence temporelle',
       guide: 'Guide des sections et clubs',
       handbook: 'Guide des bénévoles',
       about: 'À propos',
