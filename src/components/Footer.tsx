@@ -67,6 +67,7 @@ function footerSections(t: Dictionary['footer']) {
                 { name: l.adaptiveDbs, href: '/adaptive-dbs' },
                 { name: l.temporalInterference, href: '/temporal-interference' },
                 { name: l.neurorights, href: '/neurorights' },
+                { name: l.tms, href: '/tms' },
                 { name: l.guide, href: '/guide' },
                 { name: l.handbook, href: '/handbook' },
             ],
