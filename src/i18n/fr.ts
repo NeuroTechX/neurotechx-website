@@ -100,6 +100,7 @@ const fr = {
       focusedUltrasound: 'Ultrasons focalisés',
       implantedBci: 'ICM implantées',
       opmMeg: 'MEG portable',
+      adaptiveDbs: 'SCP adaptative',
       guide: 'Guide des sections et clubs',
       handbook: 'Guide des bénévoles',
       about: 'À propos',

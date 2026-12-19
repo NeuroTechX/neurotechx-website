@@ -40,6 +40,13 @@ export const podcasts: Podcast[] = [
         href: 'https://podcasts.apple.com/us/podcast/neural-implant-podcast-the-people-behind-brain/id1225709429',
     },
     {
+        name: 'Stimulating Brains',
+        by: 'Andreas Horn',
+        about: 'Interviews with experts in deep brain stimulation, non-invasive neuromodulation, functional brain imaging and neuroanatomy, with more than 80 episodes.',
+        fr: "Des entrevues avec des spécialistes de la stimulation cérébrale profonde, de la neuromodulation non invasive, de l'imagerie fonctionnelle et de la neuroanatomie, avec plus de 80 épisodes.",
+        href: 'https://podcasts.apple.com/us/podcast/stimulating-brains/id1515006419',
+    },
+    {
         name: 'Neural Threads',
         by: 'Amirreza Bahramani and Rudy Gelb-Bicknell',
         about: 'Discussions of recent neuroscience papers and how ideas in the field have developed, hosted by two doctoral students at UCL’s Sainsbury Wellcome Centre.',

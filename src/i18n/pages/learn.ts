@@ -190,6 +190,12 @@ export default bilingual(
             english: false,
           },
           {
+            name: 'Stimulation cérébrale profonde adaptative : autorisations, articles et outils ouverts',
+            body: "De la stimulation continue à la boucle fermée : ce qui est autorisé pour la maladie de Parkinson et l'épilepsie, les articles clés, et les outils et données ouverts.",
+            href: '/adaptive-dbs',
+            english: false,
+          },
+          {
             name: 'Brainhack Global',
             body: 'Des hackathons de science ouverte du cerveau partout dans le monde, ouverts aux débutants.',
             href: 'https://brainhack.org/',
@@ -511,6 +517,12 @@ export default bilingual(
             name: 'Wearable MEG (OPM-MEG): meetings, papers and open tools',
             body: 'How optically pumped magnetometers differ from conventional MEG, the key papers, the makers, and open tools and datasets.',
             href: '/opm-meg',
+            english: false,
+          },
+          {
+            name: 'Adaptive deep brain stimulation: approvals, papers and open tools',
+            body: "From continuous stimulation to closed loop: what is authorized for Parkinson's disease and epilepsy, the key papers, and open tools and data.",
+            href: '/adaptive-dbs',
             english: false,
           },
           {
