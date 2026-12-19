@@ -172,6 +172,12 @@ export default bilingual(
             english: false,
           },
           {
+            name: 'Ultrasons focalisés : rencontres, consensus et outils ouverts',
+            body: "Trois usages d'une même technologie, la conférence FUN27, les articles de consensus d'ITRUSST, et les outils ouverts pour simuler et planifier la stimulation.",
+            href: '/focused-ultrasound',
+            english: false,
+          },
+          {
             name: 'Brainhack Global',
             body: 'Des hackathons de science ouverte du cerveau partout dans le monde, ouverts aux débutants.',
             href: 'https://brainhack.org/',
@@ -475,6 +481,12 @@ export default bilingual(
             name: 'NeuroAI: meetings, roadmaps and open tools',
             body: 'The MAIN conference in Montréal, two recent roadmaps, and the open-source tools and datasets that connect neuroscience and AI.',
             href: '/neuroai',
+            english: false,
+          },
+          {
+            name: 'Focused ultrasound: meetings, consensus papers and open tools',
+            body: 'Three uses of one technology, the FUN27 conference, the ITRUSST consensus papers, and the open tools for simulating and planning stimulation.',
+            href: '/focused-ultrasound',
             english: false,
           },
           {

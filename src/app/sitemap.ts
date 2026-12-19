@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '', '/about', '/community', '/chapters', '/community/growth', '/community/chapter-guidelines',
     '/community/start-a-chapter',
     '/learn', '/education', '/education/webinars', '/education/getting-started', '/education/resources', '/primer',
-    '/glossary', '/safety-and-ethics', '/learn/syllabus', '/compute', '/neuroai',
+    '/glossary', '/safety-and-ethics', '/learn/syllabus', '/compute', '/neuroai', '/focused-ultrasound',
     ...LEARN_LAB_PATHS, ...PRIMER_CHECKS.map(({ slug }) => primerCheckPath(slug)),
     '/news', '/events', '/events/neurohack', '/events/california-neurotechnology-conference', '/projects', '/ecosystem', '/reports', '/content-lab', '/rooms', '/newsletter', '/jobs', '/funding', '/join-the-team',
     '/transparency', '/donate', '/students', '/students/start-a-club', '/code-of-conduct', '/privacy',

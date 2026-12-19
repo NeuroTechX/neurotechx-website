@@ -97,6 +97,7 @@ const fr = {
       ecosystem: 'Écosystème',
       compute: 'Calcul gratuit (NSG)',
       neuroai: 'NeuroIA',
+      focusedUltrasound: 'Ultrasons focalisés',
       guide: 'Guide des sections et clubs',
       handbook: 'Guide des bénévoles',
       about: 'À propos',
