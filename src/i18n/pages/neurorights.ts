@@ -170,7 +170,7 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: "Cinq personnes à suivre",
+      title: "Six personnes à suivre",
       intro: "",
       items: [
         {
@@ -189,6 +189,15 @@ export default bilingual<TopicText>(
           links: [
             { label: "Équipe de BrainMind", href: "https://brainmind.org/team" },
             { label: "Initiative de neuroéthique", href: "https://brainmind.org/neuroethics" },
+          ],
+        },
+        {
+          name: "Ricardo Chavarriaga",
+          by: "Haute école des sciences appliquées de Zurich (ZHAW)",
+          text: "Il dirige le groupe Responsible AI Innovation. Il a fait partie de la délégation suisse aux négociations de la recommandation de l'UNESCO et a présidé jusqu'en 2026 le groupe de l'IEEE Standards Association sur les neurotechnologies pour les interfaces cerveau-machine.",
+          links: [
+            { label: "Page à la ZHAW", href: "https://www.zhaw.ch/en/about-us/person/char" },
+            { label: "La ZHAW sur son rôle", href: "https://www.zhaw.ch/en/about-us/news/news-releases/news-detail/event-news/cai-contributes-actively-to-the-development-of-recommendations-on-the-responsible-development-of-neurotechnologies" },
           ],
         },
         {
@@ -418,7 +427,7 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: "Five people to follow",
+      title: "Six people to follow",
       intro: "",
       items: [
         {
@@ -437,6 +446,15 @@ export default bilingual<TopicText>(
           links: [
             { label: "BrainMind team", href: "https://brainmind.org/team" },
             { label: "Neuroethics Initiative", href: "https://brainmind.org/neuroethics" },
+          ],
+        },
+        {
+          name: "Ricardo Chavarriaga",
+          by: "Zurich University of Applied Sciences (ZHAW)",
+          text: "Leads the Responsible AI Innovation group. He joined the Swiss delegation in the negotiations on the UNESCO recommendation, and until 2026 chaired the IEEE Standards Association group on neurotechnologies for brain-machine interfaces.",
+          links: [
+            { label: "ZHAW page", href: "https://www.zhaw.ch/en/about-us/person/char" },
+            { label: "ZHAW on his role", href: "https://www.zhaw.ch/en/about-us/news/news-releases/news-detail/event-news/cai-contributes-actively-to-the-development-of-recommendations-on-the-responsible-development-of-neurotechnologies" },
           ],
         },
         {
