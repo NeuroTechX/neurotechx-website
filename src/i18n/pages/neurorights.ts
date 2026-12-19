@@ -170,7 +170,7 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: "Quatre personnes à suivre",
+      title: "Cinq personnes à suivre",
       intro: "",
       items: [
         {
@@ -180,6 +180,15 @@ export default bilingual<TopicText>(
           links: [
             { label: "Page à Duke", href: "https://law.duke.edu/fac/farahany" },
             { label: "Le livre", href: "https://us.macmillan.com/books/9781250272959/thebattleforyourbrain/" },
+          ],
+        },
+        {
+          name: "Diana Saville",
+          by: "BrainMind",
+          text: "Cofondatrice et présidente de BrainMind, dont l'initiative de neuroéthique a réuni en 2026 le sommet Asilomar for the Brain and Mind, consacré à des principes éthiques communs et à des outils pratiques pour une neuro-innovation responsable.",
+          links: [
+            { label: "Équipe de BrainMind", href: "https://brainmind.org/team" },
+            { label: "Initiative de neuroéthique", href: "https://brainmind.org/neuroethics" },
           ],
         },
         {
@@ -220,6 +229,7 @@ export default bilingual<TopicText>(
       intro: "",
       items: [
         { name: "International Neuroethics Society", href: "https://neuroethicssociety.org/meeting/", text: "Une association d'étudiants, de chercheurs et de professionnels. Sa prochaine rencontre annuelle a lieu à Madrid et en ligne, du 7 au 9 avril 2027." },
+        { name: "BrainMind", href: "https://brainmind.org/neuroethics", text: "Une communauté privée en sciences du cerveau. Son initiative de neuroéthique offre un cours d'introduction gratuit et cinq outils éthiques pour les jeunes entreprises." },
         { name: "Neurorights Foundation", href: "https://neurorightsfoundation.org/", text: "Une organisation qui veut que les neurotechnologies servent le bien commun et soient protégées contre les abus." },
         { name: "Institute of Neuroethics", href: "https://instituteofneuroethics.org/", text: "Un groupe de réflexion et d'action consacré à la neuroéthique." },
         { name: "Centre for Neurotechnology and Law", href: "https://www.neurotechlaw.com/", text: "Un centre qui réunit des spécialistes des neurosciences et du droit." },
@@ -406,7 +416,7 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: "Four people to follow",
+      title: "Five people to follow",
       intro: "",
       items: [
         {
@@ -416,6 +426,15 @@ export default bilingual<TopicText>(
           links: [
             { label: "Duke page", href: "https://law.duke.edu/fac/farahany" },
             { label: "The book", href: "https://us.macmillan.com/books/9781250272959/thebattleforyourbrain/" },
+          ],
+        },
+        {
+          name: "Diana Saville",
+          by: "BrainMind",
+          text: "Co-founder and President of BrainMind, whose Neuroethics Initiative convened the 2026 summit Asilomar for the Brain and Mind, on shared ethical principles and practical tools for responsible neuroinnovation.",
+          links: [
+            { label: "BrainMind team", href: "https://brainmind.org/team" },
+            { label: "Neuroethics Initiative", href: "https://brainmind.org/neuroethics" },
           ],
         },
         {
@@ -456,6 +475,7 @@ export default bilingual<TopicText>(
       intro: "",
       items: [
         { name: "International Neuroethics Society", href: "https://neuroethicssociety.org/meeting/", text: "An association of students, scholars and professionals. Its next annual meeting is in Madrid and online, April 7–9, 2027." },
+        { name: "BrainMind", href: "https://brainmind.org/neuroethics", text: "A private community in brain science. Its Neuroethics Initiative offers a free crash course and five ethical tools for startups." },
         { name: "Neurorights Foundation", href: "https://neurorightsfoundation.org/", text: "An organization working to ensure that neurotechnologies are used for social good and safeguarded from misuse." },
         { name: "Institute of Neuroethics", href: "https://instituteofneuroethics.org/", text: "A think and do tank devoted to neuroethics." },
         { name: "Centre for Neurotechnology and Law", href: "https://www.neurotechlaw.com/", text: "A centre that brings together expertise in neuroscience and law." },
