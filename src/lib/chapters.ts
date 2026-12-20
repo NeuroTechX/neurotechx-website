@@ -64,8 +64,8 @@ export const CHAPTERS: Chapter[] = [
   {
     name: 'NeuroTechMTL', city: 'Montreal', status: 'restarting', featured: true,
     note: 'Where NeuroTechX began — the Montreal chapter is restarting.',
-    url: 'https://x.com/NeuroTechMTL', linkLabel: '@NeuroTechMTL', slack: '#_montreal',
-    fr: { note: 'Là où NeuroTechX est née — la section de Montréal redémarre.' },
+    url: JOIN, linkLabel: 'Get involved', slack: '#_montreal',
+    fr: { note: 'Là où NeuroTechX est née — la section de Montréal redémarre.', linkLabel: 'Participer' },
   },
   {
     name: 'NeuroTechX Houston', city: 'Houston', status: 'active', featured: true,
@@ -89,15 +89,15 @@ export const CHAPTERS: Chapter[] = [
   // ── Other chapters ──
   { name: 'Barcelona', city: 'Barcelona', status: 'active', url: JOIN },
   { name: 'Boston', city: 'Boston', status: 'active', url: 'https://x.com/neurotechbos' },
-  { name: 'Los Angeles', city: 'Los Angeles', status: 'active', url: 'https://x.com/neurotechla' },
-  { name: 'Oslo', city: 'Oslo', status: 'active', url: 'https://x.com/neurotechoslo' },
+  { name: 'Los Angeles', city: 'Los Angeles', status: 'inactive', url: 'https://x.com/neurotechla' },
+  { name: 'Oslo', city: 'Oslo', status: 'inactive', url: 'https://x.com/neurotechoslo' },
   { name: 'Washington DC', city: 'Washington DC', status: 'active', url: 'https://x.com/neurotechdc' },
   { name: 'Tel Aviv', city: 'Tel Aviv', status: 'active', url: 'https://x.com/neurotechtlv' },
   { name: 'Vancouver', city: 'Vancouver', status: 'active', url: 'https://x.com/neurotechvan' },
-  { name: 'Waterloo', city: 'Waterloo', status: 'active', url: 'https://x.com/neurotechkw' },
+  { name: 'Waterloo', city: 'Waterloo', status: 'inactive', url: 'https://x.com/neurotechkw' },
   { name: 'Lima', city: 'Lima', status: 'inactive', url: 'https://x.com/NeuroTechLIMA' },
-  { name: 'Ottawa', city: 'Ottawa', status: 'active', url: 'https://x.com/neurotechott' },
-  { name: 'Hamilton', city: 'Hamilton', status: 'active', url: 'https://x.com/NeuroTechHa' },
+  { name: 'Ottawa', city: 'Ottawa', status: 'inactive', url: 'https://x.com/neurotechott' },
+  { name: 'Hamilton', city: 'Hamilton', status: 'inactive', url: 'https://x.com/NeuroTechHa' },
 
   // ── Latin America ──
   { name: 'La Paz', city: 'La Paz, Bolivia', status: 'active', url: 'https://www.instagram.com/neurotechxbolivia/' },
