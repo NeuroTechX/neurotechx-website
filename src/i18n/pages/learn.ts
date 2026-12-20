@@ -214,6 +214,12 @@ export default bilingual(
             english: false,
           },
           {
+            name: "Modèles de fondation pour l'EEG",
+            body: "Les modèles préentraînés sur de grands corpus d'EEG, ce qu'en disent les bancs d'essai indépendants, les données et outils ouverts, et le Canada.",
+            href: '/eeg-foundation-models',
+            english: false,
+          },
+          {
             name: 'Brainhack Global',
             body: 'Des hackathons de science ouverte du cerveau partout dans le monde, ouverts aux débutants.',
             href: 'https://brainhack.org/',
@@ -559,6 +565,12 @@ export default bilingual(
             name: 'TMS and its variants: protocols, magnetic seizures and TMS-EEG',
             body: "The protocols of transcranial magnetic stimulation, what the FDA has cleared, magnetic seizure therapy, TMS-EEG, the newer companies and Canada.",
             href: '/tms',
+            english: false,
+          },
+          {
+            name: 'EEG foundation models and benchmarks',
+            body: "The models pretrained on large EEG corpora, what independent benchmarks say about them, open data and tools, and Canada.",
+            href: '/eeg-foundation-models',
             english: false,
           },
           {
