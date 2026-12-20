@@ -220,6 +220,12 @@ export default bilingual(
             english: false,
           },
           {
+            name: 'Organoïdes et calcul biologique',
+            body: "Le calcul avec des neurones vivants : les articles clés et leur critique, les plateformes accessibles, les outils ouverts, l'éthique et le Canada.",
+            href: '/biological-computing',
+            english: false,
+          },
+          {
             name: 'Brainhack Global',
             body: 'Des hackathons de science ouverte du cerveau partout dans le monde, ouverts aux débutants.',
             href: 'https://brainhack.org/',
@@ -571,6 +577,12 @@ export default bilingual(
             name: 'EEG foundation models and benchmarks',
             body: "The models pretrained on large EEG corpora, what independent benchmarks say about them, open data and tools, and Canada.",
             href: '/eeg-foundation-models',
+            english: false,
+          },
+          {
+            name: 'Organoid and biological computing',
+            body: "Computing with living neurons: the key papers and their critics, the platforms you can access, open tools, the ethics and Canada.",
+            href: '/biological-computing',
             english: false,
           },
           {
