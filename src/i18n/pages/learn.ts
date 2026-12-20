@@ -221,7 +221,7 @@ export default bilingual(
           },
           {
             name: 'Organoïdes et calcul biologique',
-            body: "Le calcul avec des neurones vivants : les articles clés et leur critique, les plateformes accessibles, les outils ouverts, l'éthique et le Canada.",
+            body: "Le calcul avec des neurones vivants : les articles clés et leur critique, les plateformes accessibles, les outils ouverts et l'éthique.",
             href: '/biological-computing',
             english: false,
           },
@@ -581,7 +581,7 @@ export default bilingual(
           },
           {
             name: 'Organoid and biological computing',
-            body: "Computing with living neurons: the key papers and their critics, the platforms you can access, open tools, the ethics and Canada.",
+            body: "Computing with living neurons: the key papers and their critics, the platforms you can access, open tools and the ethics.",
             href: '/biological-computing',
             english: false,
           },

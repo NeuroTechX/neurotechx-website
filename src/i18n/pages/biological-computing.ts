@@ -6,7 +6,7 @@ import { bilingual } from '../text';
 export default bilingual<TopicText>(
 {
   title: "Organoïdes et calcul biologique",
-  description: "Le calcul avec des neurones vivants en bref : les articles clés et leur critique, les plateformes accessibles, les outils et données ouverts, l'éthique, les rencontres de 2027 et le Canada.",
+  description: "Le calcul avec des neurones vivants en bref : les articles clés et leur critique, les plateformes accessibles, les outils et données ouverts, l'éthique et les rencontres de 2027.",
   eyebrow: "Apprendre",
   subtitle: "Des neurones cultivés sur une matrice d'électrodes peuvent être stimulés et enregistrés en boucle fermée, puis branchés à une tâche. On parle d'intelligence organoïde, d'intelligence biologique synthétique ou de calcul biologique. Le domaine est jeune, ses résultats sont modestes et ses mots sont contestés. Cette page rassemble les sources.",
   overview: {
@@ -471,32 +471,6 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: "Au Canada",
-      intro: "Nous avons vérifié des articles, pas des programmes, et n'avons trouvé aucune entreprise canadienne de calcul biologique. Écrivez-nous s'il manque un laboratoire.",
-      items: [
-        {
-          name: "Polytechnique Montréal et McGill",
-          href: "https://pubmed.ncbi.nlm.nih.gov/42113887/",
-          text: "Ebrahimi et ses collègues (2026) décrivent des électrodes sur circuit imprimé, recouvertes de PEDOT, pour enregistrer des organoïdes cérébraux; l'impédance est ramenée à 3 à 5 kΩ à 1 kHz.",
-        },
-        {
-          name: "Université d'Ottawa",
-          href: "https://pubmed.ncbi.nlm.nih.gov/38371467/",
-          text: "Ozgun et ses collègues (2024) suivent en temps réel un assembloïde relié à une matrice de microélectrodes.",
-        },
-        {
-          name: "Un regard critique du Manitoba",
-          href: "https://pubmed.ncbi.nlm.nih.gov/36863319/",
-          text: "Fuat Balci, de l'Université du Manitoba, est le premier auteur de la réponse de 2023 à DishBrain.",
-        },
-        {
-          name: "Deux rencontres en 2027",
-          href: "https://can-acn.org/meeting-2027/",
-          text: "Le Congrès canadien de neurosciences à Calgary en juin, et les Rencontres Till et McCulloch à Montréal en novembre.",
-        },
-      ],
-    },
-    {
       title: "Chez NeuroTechX",
       intro: "Pour aller plus loin sur ce site.",
       items: [
@@ -527,7 +501,7 @@ export default bilingual<TopicText>(
 },
 {
   title: "Organoid and biological computing",
-  description: "Computing with living neurons in brief: the key papers and their critics, the platforms you can access, open tools and data, the ethics, the 2027 meetings and Canada.",
+  description: "Computing with living neurons in brief: the key papers and their critics, the platforms you can access, open tools and data, the ethics and the 2027 meetings.",
   eyebrow: "Learn",
   subtitle: "Neurons grown on an electrode array can be stimulated and recorded in a closed loop, then connected to a task. It goes by organoid intelligence, synthetic biological intelligence or biological computing. The field is young, its results are modest and its vocabulary is contested. This page gathers the sources.",
   overview: {
@@ -988,32 +962,6 @@ export default bilingual<TopicText>(
           name: "DANDI 001872",
           href: "https://dandiarchive.org/dandiset/001872",
           text: "\"The Statistical Analysis of Brain Organoid MEA Data\": about 261 GB.",
-        },
-      ],
-    },
-    {
-      title: "In Canada",
-      intro: "We verified papers, not programs, and found no Canadian biological computing company. Write to us if a lab is missing.",
-      items: [
-        {
-          name: "Polytechnique Montréal and McGill",
-          href: "https://pubmed.ncbi.nlm.nih.gov/42113887/",
-          text: "Ebrahimi and colleagues (2026) describe PEDOT-coated printed circuit board electrodes for recording brain organoids; impedance is brought down to 3 to 5 kΩ at 1 kHz.",
-        },
-        {
-          name: "University of Ottawa",
-          href: "https://pubmed.ncbi.nlm.nih.gov/38371467/",
-          text: "Ozgun and colleagues (2024) monitor in real time an assembloid coupled to a microelectrode array.",
-        },
-        {
-          name: "A critical voice from Manitoba",
-          href: "https://pubmed.ncbi.nlm.nih.gov/36863319/",
-          text: "Fuat Balci of the University of Manitoba is the first author of the 2023 response to DishBrain.",
-        },
-        {
-          name: "Two meetings in 2027",
-          href: "https://can-acn.org/meeting-2027/",
-          text: "The Canadian Neuroscience Meeting in Calgary in June, and the Till & McCulloch Meetings in Montréal in November.",
         },
       ],
     },
