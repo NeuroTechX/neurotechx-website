@@ -122,6 +122,42 @@ export default bilingual(
           body: "Boîte à outils Python conforme à BIDS pour l'évaluation et le contrôle de la qualité en MEG/EEG.",
           href: 'https://github.com/ANCPLabOldenburg/MEGqc',
         },
+        {
+          name: 'Bibliothèque EEG101',
+          body: "Plus de 350 lectures, outils et enregistrements à l'appui du Community Framework, avec des articles en libre accès de l'Action, dans un groupe Zotero public.",
+          href: 'https://www.eeg101.eu/library/',
+        },
+        {
+          name: 'Vidéothèque EEG101',
+          body: "Conférences enregistrées des symposiums d'EEG101 sur le rejet des artéfacts, le prétraitement et l'harmonisation de données multicentriques.",
+          href: 'https://www.eeg101.eu/video-hub/',
+        },
+      ],
+    },
+    manyLabs: {
+      title: 'Réplications #EEGManyLabs',
+      lead: 'Un effort international pour répliquer des résultats EEG influents dans plusieurs laboratoires, avec des protocoles évalués par les pairs avant la collecte des données (Registered Reports).',
+      items: [
+        {
+          name: '#EEGManyLabs : article fondateur (Pavlov et al., 2021)',
+          body: "Le plan : 27 études EEG influentes retenues, et les résultats clés de 20 d'entre elles à répliquer par des équipes d'au moins trois laboratoires indépendants.",
+          href: 'https://doi.org/10.1016/j.cortex.2021.03.013',
+        },
+        {
+          name: 'Traitement de la récompense : FRN et P300 (Paul et al., 2025)',
+          body: "Treize laboratoires reprennent Hajcak et al. (2005). Les deux composantes varient selon la valence et le caractère attendu du résultat : une réplication partielle de l'étude d'origine.",
+          href: 'https://doi.org/10.1016/j.cortex.2024.12.017',
+        },
+        {
+          name: 'N2pc et attention sélective (Constant et al., 2025)',
+          body: '779 jeux de données de 22 laboratoires dans 14 pays reprennent Eimer (1996). La N2pc pour les stimuli de forme est répliquée de façon robuste; la réplication directe pour les stimuli de couleur a techniquement échoué.',
+          href: 'https://doi.org/10.1016/j.cortex.2025.05.014',
+        },
+        {
+          name: 'Activité de délai controlatérale et mémoire de travail (Strzelczyk et al., 2026)',
+          body: "304 participants dans 10 laboratoires reprennent Vogel et Machizawa (2004). L'amplitude augmente bien avec le nombre d'éléments à retenir, mais la corrélation avec la capacité individuelle est faible (r = 0,15, contre 0,78 dans l'étude d'origine).",
+          href: 'https://doi.org/10.1016/j.cortex.2026.04.006',
+        },
       ],
     },
     devMeetings: {
@@ -536,6 +572,42 @@ export default bilingual(
           name: 'MEEGqc',
           body: 'BIDS-aligned Python toolbox for MEG/EEG quality assessment & control.',
           href: 'https://github.com/ANCPLabOldenburg/MEGqc',
+        },
+        {
+          name: 'EEG101 Library',
+          body: 'More than 350 readings, tools and recordings behind the Community Framework, with open-access papers from the Action, kept as a public Zotero group.',
+          href: 'https://www.eeg101.eu/library/',
+        },
+        {
+          name: 'EEG101 Video Hub',
+          body: 'Recorded talks from EEG101 symposia on artifact rejection, preprocessing and multi-site data harmonisation.',
+          href: 'https://www.eeg101.eu/video-hub/',
+        },
+      ],
+    },
+    manyLabs: {
+      title: '#EEGManyLabs Replications',
+      lead: 'An international effort to replicate influential EEG findings across many labs, with each protocol peer reviewed as a Registered Report before data collection.',
+      items: [
+        {
+          name: '#EEGManyLabs: the project paper (Pavlov et al., 2021)',
+          body: 'The plan: 27 influential EEG studies identified, with key findings from 20 of them to be replicated by teams of at least three independent laboratories.',
+          href: 'https://doi.org/10.1016/j.cortex.2021.03.013',
+        },
+        {
+          name: 'Reward processing: FRN and P300 (Paul et al., 2025)',
+          body: 'Thirteen labs repeat Hajcak et al. (2005). Both components were modulated by outcome valence and expectancy, which only partially replicates the original study.',
+          href: 'https://doi.org/10.1016/j.cortex.2024.12.017',
+        },
+        {
+          name: 'N2pc and selective attention (Constant et al., 2025)',
+          body: '779 datasets from 22 labs in 14 countries repeat Eimer (1996). The N2pc to form stimuli replicated robustly; the direct replication for color stimuli technically failed.',
+          href: 'https://doi.org/10.1016/j.cortex.2025.05.014',
+        },
+        {
+          name: 'Contralateral delay activity and working memory (Strzelczyk et al., 2026)',
+          body: '304 participants in 10 labs repeat Vogel and Machizawa (2004). Amplitude increased with set size as expected, but the correlation with individual capacity was small (r = .15, against .78 in the original).',
+          href: 'https://doi.org/10.1016/j.cortex.2026.04.006',
         },
       ],
     },
