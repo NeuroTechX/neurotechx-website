@@ -88,7 +88,7 @@ export default async function EducationPage({ params }: PageProps<'/[lang]/educa
             <div className="grid md:grid-cols-2 gap-8">
                 {/* Left Column */}
                 <div className="space-y-8">
-                    {[t.archives, t.tools, t.standards, t.devMeetings].map((group) => (
+                    {[t.archives, t.tools, t.standards, t.manyLabs, t.devMeetings].map((group) => (
                         <section key={group.title}>
                             <h2 className="text-2xl font-serif font-bold mb-4 flex items-center gap-2">{group.title}</h2>
                             <div className="card p-6 space-y-4">
