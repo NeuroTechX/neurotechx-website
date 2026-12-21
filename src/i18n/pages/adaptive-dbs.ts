@@ -198,10 +198,11 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: "Qui écouter",
+      title: "Qui écouter et lire",
       intro: "",
       items: [
         { name: "Stimulating Brains", href: "https://podcasts.apple.com/us/podcast/stimulating-brains/id1515006419", text: "Andreas Horn s'entretient avec des spécialistes de la stimulation cérébrale profonde, de la neuromodulation non invasive, de l'imagerie fonctionnelle et de la neuroanatomie. Plus de 80 épisodes, dont des entretiens récents avec Doris Wang et Eduardo Moraud sur la stimulation adaptative." },
+        { name: "Approches computationnelles de la stimulation en boucle fermée", href: "https://medium.com/@ym1942/computational-approaches-to-updating-stimulation-parameters-in-closed-loop-brain-stimulation-eca799c8ba0a", text: "Une série de quatre billets de blogue de Yuki Minai, en anglais, sur la façon de choisir les paramètres de stimulation : vue d'ensemble, méthodes sans modèle, méthodes fondées sur un modèle et apprentissage par renforcement. Le dernier billet prend pour exemple le choix d'un contact de SCP pour réduire la puissance bêta." },
       ],
     },
     {
@@ -420,10 +421,11 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: "Who to listen to",
+      title: "Who to listen to and read",
       intro: "",
       items: [
         { name: "Stimulating Brains", href: "https://podcasts.apple.com/us/podcast/stimulating-brains/id1515006419", text: "Andreas Horn interviews experts in deep brain stimulation, non-invasive neuromodulation, functional brain imaging and neuroanatomy. More than 80 episodes, including recent conversations with Doris Wang and Eduardo Moraud on adaptive stimulation." },
+        { name: "Computational approaches for closed-loop brain stimulation", href: "https://medium.com/@ym1942/computational-approaches-to-updating-stimulation-parameters-in-closed-loop-brain-stimulation-eca799c8ba0a", text: "A four-part blog series by Yuki Minai on how to choose stimulation parameters: an overview, model-free methods, model-based methods and reinforcement learning. The last post uses choosing a DBS contact to lower beta power as its example." },
       ],
     },
     {
