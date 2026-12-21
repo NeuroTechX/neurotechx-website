@@ -49,6 +49,14 @@ export const studentClubs: StudentClub[] = [
         description: "Undergraduate-led group building brain-computer interface projects, with monthly BCI Nights and a year-long team project."
     },
     {
+        name: "SynapsÉTS",
+        university: "École de technologie supérieure",
+        location: "Montréal, QC",
+        website: "https://synapsets.etsmtl.ca/",
+        email: "synapsets@ens.etsmtl.ca",
+        description: "Scientific student club specializing in brain-computer interfaces, with projects that include an exoskeleton."
+    },
+    {
         name: "UoM NeuroTech Society",
         university: "University of Manchester",
         location: "Manchester, UK",
