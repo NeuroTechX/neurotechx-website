@@ -12,11 +12,13 @@ import implantedBci from '@/i18n/pages/implanted-bci';
 import opmMeg from '@/i18n/pages/opm-meg';
 import neurorights from '@/i18n/pages/neurorights';
 import eegFoundationModels from '@/i18n/pages/eeg-foundation-models';
+import biologicalComputing from '@/i18n/pages/biological-computing';
 
 // Every topic page, in the order shown. A new topic page is added here and nowhere in the footer.
 const TOPICS = [
     { href: '/neuroai', text: neuroai },
     { href: '/eeg-foundation-models', text: eegFoundationModels },
+    { href: '/biological-computing', text: biologicalComputing },
     { href: '/implanted-bci', text: implantedBci },
     { href: '/opm-meg', text: opmMeg },
     { href: '/tms', text: tms },
