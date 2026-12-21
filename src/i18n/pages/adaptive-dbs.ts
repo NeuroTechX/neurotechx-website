@@ -58,8 +58,8 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: "Six articles à lire",
-      intro: "Quatre sur la maladie de Parkinson, un sur la dépression et un sur l'épilepsie.",
+      title: "Sept articles à lire",
+      intro: "Quatre sur la maladie de Parkinson, un sur la dépression, un sur l'épilepsie et un sur l'imagerie qui guide la programmation.",
       items: [
         {
           name: "Adaptive deep brain stimulation in advanced Parkinson disease",
@@ -113,6 +113,15 @@ export default bilingual<TopicText>(
           links: [
             { label: "Lire l'article", href: "https://doi.org/10.1212/WNL.0000000000010154" },
             { label: "PubMed", href: "https://pubmed.ncbi.nlm.nih.gov/32690786/" },
+          ],
+        },
+        {
+          name: "Automated Segmentation of Deep Brain Stimulation Targets: Implications for Image-Guided Programming",
+          by: "Wu et coll., 2026, Neuromodulation",
+          text: "Chez 40 patients, la segmentation automatique des plateformes commerciales de programmation guidée par l'image localisait bien le centre des cibles, mais donnait un noyau sous-thalamique 62 % plus petit que celui tracé par un expert. Les auteurs recommandent qu'un expert vérifie systématiquement ces segmentations.",
+          links: [
+            { label: "Lire l'article", href: "https://doi.org/10.1016/j.neurom.2026.11.006" },
+            { label: "PubMed", href: "https://pubmed.ncbi.nlm.nih.gov/43222019/" },
           ],
         },
       ],
@@ -271,8 +280,8 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: "Six papers to read",
-      intro: "Four on Parkinson's disease, one on depression and one on epilepsy.",
+      title: "Seven papers to read",
+      intro: "Four on Parkinson's disease, one on depression, one on epilepsy and one on the imaging that guides programming.",
       items: [
         {
           name: "Adaptive deep brain stimulation in advanced Parkinson disease",
@@ -326,6 +335,15 @@ export default bilingual<TopicText>(
           links: [
             { label: "Read the paper", href: "https://doi.org/10.1212/WNL.0000000000010154" },
             { label: "PubMed", href: "https://pubmed.ncbi.nlm.nih.gov/32690786/" },
+          ],
+        },
+        {
+          name: "Automated Segmentation of Deep Brain Stimulation Targets: Implications for Image-Guided Programming",
+          by: "Wu et al., 2026, Neuromodulation",
+          text: "In 40 patients, the automated segmentation used in commercial image-guided programming platforms located the centre of the targets well, but drew a subthalamic nucleus 62% smaller than an expert's manual segmentation. The authors recommend routine expert review of these segmentations.",
+          links: [
+            { label: "Read the paper", href: "https://doi.org/10.1016/j.neurom.2026.11.006" },
+            { label: "PubMed", href: "https://pubmed.ncbi.nlm.nih.gov/43222019/" },
           ],
         },
       ],
