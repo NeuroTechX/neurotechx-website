@@ -4,14 +4,17 @@ import { getDictionary, localizePath, type Locale } from '@/i18n';
 
 // Shared events grid (Upcoming/Past badges, sorted upcoming-first). Used on the
 // homepage and the community page so there's a single source of truth.
-// `upcomingOnly` drops past events; `limit` caps the count (e.g. homepage teaser).
+// `upcomingOnly` drops past events; `limit` caps the count (e.g. homepage teaser);
+// `home` leaves out events marked `offHome`.
 export default function EventsList({
   upcomingOnly = false,
   limit,
+  home = false,
   lang = 'en',
 }: {
   upcomingOnly?: boolean;
   limit?: number;
+  home?: boolean;
   lang?: Locale;
 } = {}) {
   const fr = lang === 'fr';
@@ -19,6 +22,7 @@ export default function EventsList({
   const tags: Record<string, string> = t.tags;
   let events = sortedEvents();
   if (upcomingOnly) events = events.filter((e) => !e.past);
+  if (home) events = events.filter((e) => !e.offHome);
   if (limit) events = events.slice(0, limit);
   return (
     <div className="grid gap-6 sm:grid-cols-2">

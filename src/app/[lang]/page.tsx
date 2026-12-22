@@ -84,7 +84,7 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
         <FlagshipEvents lang={lang} />
       </section>
 
-      {/* ── Events (next 4 upcoming) ── */}
+      {/* ── Events (next 3 upcoming) ── */}
       <section className="container pb-16 md:pb-20">
         <div className="mb-8 flex items-end justify-between gap-4">
           <div>
@@ -95,7 +95,7 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
             {t.allEvents} <ArrowRight width={15} height={15} />
           </Link>
         </div>
-        <EventsList upcomingOnly limit={4} lang={lang} />
+        <EventsList upcomingOnly home limit={3} lang={lang} />
         <Link href={href('/events')} className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-neuro-accent sm:hidden">
           {t.allEvents} <ArrowRight width={15} height={15} />
         </Link>

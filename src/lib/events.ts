@@ -19,6 +19,8 @@ export type NtxEvent = {
   // it adds a zero-price offer to the schema.org data. Leave it out while that date is unknown:
   // Google reports an offer without it as incomplete.
   registrationOpens?: string;
+  // True keeps the event out of the home page's short list; it still shows on /events.
+  offHome?: boolean;
 };
 
 // NeuroTechX-relevant neurotech/neuroscience conference calendar.
@@ -333,6 +335,7 @@ export const EVENTS: NtxEvent[] = [
     start: '2027-03-14',
     location: 'Los Angeles Convention Center', url: 'https://www.worldbrainmapping.org/sbmt_2027/',
     organizer: { name: 'Society for Brain Mapping and Therapeutics', url: 'https://www.worldbrainmapping.org/' },
+    offHome: true,
     desc: 'The annual convention of the Society for Brain Mapping and Therapeutics, on brain mapping, neuroscience, AI, medicine and neurotechnology.',
     fr: {
       dateLabel: '14 au 17 mars 2027',
