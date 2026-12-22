@@ -247,6 +247,28 @@ export const EVENTS: NtxEvent[] = [
   },
   // ── 2027 ──
   {
+    name: 'Pre-COSYNE Brainhack 2027', tag: 'Hackathon', dateLabel: 'Mar 9–10, 2027 · apply by Jan 10', end: '2027-03-10T18:00:00-05:00',
+    start: '2027-03-09',
+    location: 'Mila, Montréal, QC', url: 'https://pre-cosyne-brainhack.github.io/hackathon2027/',
+    desc: 'Two days of hacking on open tools for computational and systems neuroscience, just before COSYNE. Bring or join a project of your choice, or hack with TorchBrain alongside its developers. Applications received by January 10, 2027 get priority review; remaining spots are filled until January 31. An independent event, not part of COSYNE.',
+    fr: {
+      dateLabel: '9 et 10 mars 2027 · candidatures avant le 10 janv.',
+      location: 'Mila, Montréal (Québec)',
+      desc: "Deux jours de programmation collaborative sur les outils ouverts en neurosciences computationnelles et des systèmes, juste avant COSYNE. Apportez un projet ou joignez-vous à celui d'une autre équipe, ou travaillez avec TorchBrain aux côtés de ses développeurs. Les candidatures reçues d'ici le 10 janvier 2027 sont examinées en priorité; les places restantes sont attribuées jusqu'au 31 janvier. Un événement indépendant, qui ne fait pas partie de COSYNE.",
+    },
+  },
+  {
+    name: 'COSYNE 2027', tag: 'Conference', dateLabel: 'Mar 11–16, 2027', end: '2027-03-16',
+    start: '2027-03-11',
+    location: 'Montréal, QC', url: 'https://www.cosyne.org/',
+    desc: 'The Computational and Systems Neuroscience meeting. The main meeting runs March 11 to 14 at Fairmont The Queen Elizabeth, followed by workshops on March 15 and 16 at Le Westin Montréal. Early-bird registration ends February 2, 2027.',
+    fr: {
+      dateLabel: '11 au 16 mars 2027',
+      location: 'Montréal (Québec)',
+      desc: "La rencontre Computational and Systems Neuroscience. La rencontre principale a lieu du 11 au 14 mars au Fairmont Le Reine Elizabeth, suivie des ateliers les 15 et 16 mars au Westin Montréal. L'inscription hâtive se termine le 2 février 2027.",
+    },
+  },
+  {
     name: 'Neural Interfaces 2027', tag: 'Conference', dateLabel: 'May 20–22, 2027 · abstracts due Feb 17', end: '2027-05-22',
     start: '2027-05-20',
     location: 'Arlington, VA', url: 'https://www.nans.org/neural-interfaces/',
