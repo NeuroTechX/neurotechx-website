@@ -23,7 +23,8 @@ export const ROOMS: Room[] = [
   { id: 'lobby', jitsiName: 'NeuroTechX-Lobby' },
   {
     id: 'europe',
-    jitsiName: 'NeuroTechX-Europe',
+    jitsiName: 'NeuroTechX-Hacknight',
+    // The room the Paris Hacknights use (it is the link on their Luma event pages).
     // Paris Hacknights: Wednesdays, 9:30 AM Pacific.
     weekly: { weekday: 3, hour: 9, minute: 30, timeZone: 'America/Los_Angeles' },
   },
