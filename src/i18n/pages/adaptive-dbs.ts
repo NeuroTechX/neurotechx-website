@@ -58,8 +58,8 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: "Six articles à lire",
-      intro: "Quatre sur la maladie de Parkinson, un sur la dépression et un sur l'épilepsie.",
+      title: "Sept articles à lire",
+      intro: "Quatre sur la maladie de Parkinson, un sur la dépression, un sur l'épilepsie et un sur l'imagerie qui guide la programmation.",
       items: [
         {
           name: "Adaptive deep brain stimulation in advanced Parkinson disease",
@@ -113,6 +113,15 @@ export default bilingual<TopicText>(
           links: [
             { label: "Lire l'article", href: "https://doi.org/10.1212/WNL.0000000000010154" },
             { label: "PubMed", href: "https://pubmed.ncbi.nlm.nih.gov/32690786/" },
+          ],
+        },
+        {
+          name: "Automated Segmentation of Deep Brain Stimulation Targets: Implications for Image-Guided Programming",
+          by: "Wu et coll., 2026, Neuromodulation",
+          text: "Chez 40 patients, la segmentation automatique des plateformes commerciales de programmation guidée par l'image localisait bien le centre des cibles, mais donnait un noyau sous-thalamique 62 % plus petit que celui tracé par un expert. Les auteurs recommandent qu'un expert vérifie systématiquement ces segmentations.",
+          links: [
+            { label: "Lire l'article", href: "https://doi.org/10.1016/j.neurom.2026.11.006" },
+            { label: "PubMed", href: "https://pubmed.ncbi.nlm.nih.gov/43222019/" },
           ],
         },
       ],
@@ -189,10 +198,11 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: "Qui écouter",
+      title: "Qui écouter et lire",
       intro: "",
       items: [
         { name: "Stimulating Brains", href: "https://podcasts.apple.com/us/podcast/stimulating-brains/id1515006419", text: "Andreas Horn s'entretient avec des spécialistes de la stimulation cérébrale profonde, de la neuromodulation non invasive, de l'imagerie fonctionnelle et de la neuroanatomie. Plus de 80 épisodes, dont des entretiens récents avec Doris Wang et Eduardo Moraud sur la stimulation adaptative." },
+        { name: "Approches computationnelles de la stimulation en boucle fermée", href: "https://medium.com/@ym1942/computational-approaches-to-updating-stimulation-parameters-in-closed-loop-brain-stimulation-eca799c8ba0a", text: "Une série de quatre billets de blogue de Yuki Minai, en anglais, sur la façon de choisir les paramètres de stimulation : vue d'ensemble, méthodes sans modèle, méthodes fondées sur un modèle et apprentissage par renforcement. Le dernier billet prend pour exemple le choix d'un contact de SCP pour réduire la puissance bêta." },
       ],
     },
     {
@@ -271,8 +281,8 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: "Six papers to read",
-      intro: "Four on Parkinson's disease, one on depression and one on epilepsy.",
+      title: "Seven papers to read",
+      intro: "Four on Parkinson's disease, one on depression, one on epilepsy and one on the imaging that guides programming.",
       items: [
         {
           name: "Adaptive deep brain stimulation in advanced Parkinson disease",
@@ -326,6 +336,15 @@ export default bilingual<TopicText>(
           links: [
             { label: "Read the paper", href: "https://doi.org/10.1212/WNL.0000000000010154" },
             { label: "PubMed", href: "https://pubmed.ncbi.nlm.nih.gov/32690786/" },
+          ],
+        },
+        {
+          name: "Automated Segmentation of Deep Brain Stimulation Targets: Implications for Image-Guided Programming",
+          by: "Wu et al., 2026, Neuromodulation",
+          text: "In 40 patients, the automated segmentation used in commercial image-guided programming platforms located the centre of the targets well, but drew a subthalamic nucleus 62% smaller than an expert's manual segmentation. The authors recommend routine expert review of these segmentations.",
+          links: [
+            { label: "Read the paper", href: "https://doi.org/10.1016/j.neurom.2026.11.006" },
+            { label: "PubMed", href: "https://pubmed.ncbi.nlm.nih.gov/43222019/" },
           ],
         },
       ],
@@ -402,10 +421,11 @@ export default bilingual<TopicText>(
       ],
     },
     {
-      title: "Who to listen to",
+      title: "Who to listen to and read",
       intro: "",
       items: [
         { name: "Stimulating Brains", href: "https://podcasts.apple.com/us/podcast/stimulating-brains/id1515006419", text: "Andreas Horn interviews experts in deep brain stimulation, non-invasive neuromodulation, functional brain imaging and neuroanatomy. More than 80 episodes, including recent conversations with Doris Wang and Eduardo Moraud on adaptive stimulation." },
+        { name: "Computational approaches for closed-loop brain stimulation", href: "https://medium.com/@ym1942/computational-approaches-to-updating-stimulation-parameters-in-closed-loop-brain-stimulation-eca799c8ba0a", text: "A four-part blog series by Yuki Minai on how to choose stimulation parameters: an overview, model-free methods, model-based methods and reinforcement learning. The last post uses choosing a DBS contact to lower beta power as its example." },
       ],
     },
     {
