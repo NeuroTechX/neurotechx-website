@@ -288,5 +288,64 @@
     ],
     "apply": "Apply on Precision Neuroscience's careers page.",
     "source": "https://careers.kula.ai/precision-neuroscience/69470-ml-intern"
+  },
+  {
+    "id": "nia-therapeutics-electrical-engineer-mixed-signal",
+    "approved": true,
+    "company": "Nia Therapeutics",
+    "site": "https://niatherapeutics.com",
+    "title": "Senior or Staff Electrical Engineer, Mixed-Signal and Low-Power Systems",
+    "employment": "Full-time",
+    "location": "Allston, MA",
+    "remote": false,
+    "regions": [
+      "north-america"
+    ],
+    "topics": [
+      "neuromodulation"
+    ],
+    "role": "hardware",
+    "postedAt": "2026-12-24",
+    "expires": "2027-02-22",
+    "summary": "Nia Therapeutics is building an implanted brain stimulation system to treat memory loss from traumatic brain injury and degenerative disease. This role designs and tests the low-noise analog circuits that record neural activity and the low-power electronics of the implant and its wearable processor, working with the principal electrical engineer and the firmware team.",
+    "requirements": [
+      "BS in electrical engineering or a related field with 5+ years designing analog, mixed-signal or low-power electronics, or a master's with 3+ years, or a PhD in the area",
+      "Depth in low-noise analog design or in ultra-low-power or wirelessly powered electronics",
+      "A record of taking mixed-signal hardware from schematic and layout through bring-up and measurement",
+      "Working knowledge of embedded C or an FPGA hardware description language",
+      "Bench instrument experience, and Python or MATLAB for analysis",
+      "On site five days a week in Allston, MA"
+    ],
+    "apply": "Apply on Nia Therapeutics' careers board.",
+    "source": "https://apply.workable.com/nia-therapeutics/j/04430B53DB"
+  },
+  {
+    "id": "nia-therapeutics-senior-manufacturing-engineer",
+    "approved": true,
+    "company": "Nia Therapeutics",
+    "site": "https://niatherapeutics.com",
+    "title": "Senior Manufacturing Engineer",
+    "location": "Allston, MA",
+    "remote": false,
+    "regions": [
+      "north-america"
+    ],
+    "topics": [
+      "neuromodulation"
+    ],
+    "role": "hardware",
+    "postedAt": "2026-12-24",
+    "expires": "2027-02-22",
+    "summary": "Nia Therapeutics is building an implanted brain stimulation system to treat memory loss from traumatic brain injury and degenerative disease. This hands-on role develops and qualifies precision manufacturing processes for the implant, specifies and brings up process equipment (IQ/OQ/PQ), and sets up material handling and incoming inspection in the company's Allston lab.",
+    "requirements": [
+      "BS in mechanical, manufacturing or a related engineering field, or equivalent practical experience",
+      "5+ years in manufacturing, process or equipment engineering, including time on a production floor",
+      "A record of leading technical projects across people, vendors and deadlines",
+      "Has personally written and executed IQ/OQ/PQ protocols and reports for production equipment",
+      "Hands-on experience developing a precision fabrication or assembly process for small components",
+      "On site five days a week in Allston, MA"
+    ],
+    "apply": "Apply on Nia Therapeutics' careers board.",
+    "source": "https://apply.workable.com/nia-therapeutics/j/42DFC32053"
   }
 ]
