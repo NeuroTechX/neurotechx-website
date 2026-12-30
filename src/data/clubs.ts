@@ -186,4 +186,11 @@ export const studentClubs: StudentClub[] = [
         email: "neurotech.rice@gmail.com",
         description: "Student club helping Rice students learn about careers in neurotechnology and research in neuroengineering. It has run an industry panel and entered the NeuroTechX Student Club Competition."
     },
+    {
+        name: "CLANK",
+        university: "Arizona State University",
+        location: "Tempe, AZ",
+        website: "https://sundevilcentral.eoss.asu.edu/clank/home/",
+        description: "Undergraduate neural engineering club started in fall 2026. Members learn the essential tools of neurotechnology and plan monthly guest talks by researchers."
+    },
 ];
