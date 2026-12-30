@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from '@/components/LocaleLink';
-import { ArrowRight, Github, Globe, Mail, PlusCircle } from 'lucide-react';
+import { ArrowRight, Github, Globe, Mail, PlusCircle, Instagram } from 'lucide-react';
 import { studentClubs } from '@/data/clubs';
 import styles from './page.module.css';
 import { alternatesFor, pageLocale } from '@/i18n';
@@ -65,6 +65,11 @@ export default async function StudentClubsPage({ params }: PageProps<'/[lang]/st
                                             {club.github && (
                                                 <a href={club.github} target="_blank" rel="noopener noreferrer" className={styles.iconLink} title="GitHub">
                                                     <Github size={18} />
+                                                </a>
+                                            )}
+                                            {club.instagram && (
+                                                <a href={club.instagram} target="_blank" rel="noopener noreferrer" className={styles.iconLink} title="Instagram">
+                                                    <Instagram size={18} />
                                                 </a>
                                             )}
                                             {club.email && (
