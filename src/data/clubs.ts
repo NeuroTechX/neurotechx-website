@@ -5,6 +5,7 @@ export interface StudentClub {
     logo?: string; // Path to a logo in public/images/clubs
     website?: string;
     github?: string;
+    instagram?: string;
     email?: string;
     description: string;
 }
@@ -191,6 +192,8 @@ export const studentClubs: StudentClub[] = [
         university: "Arizona State University",
         location: "Tempe, AZ",
         website: "https://sundevilcentral.eoss.asu.edu/clank/home/",
+        instagram: "https://www.instagram.com/clank_at_asu/",
+        email: "clank.asu@gmail.com",
         description: "Undergraduate neural engineering club started in fall 2026. Members learn the essential tools of neurotechnology and plan monthly guest talks by researchers."
     },
 ];
