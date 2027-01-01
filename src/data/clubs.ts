@@ -196,4 +196,12 @@ export const studentClubs: StudentClub[] = [
         email: "clank.asu@gmail.com",
         description: "Undergraduate neural engineering club started in fall 2026. Members learn the essential tools of neurotechnology and plan monthly guest talks by researchers."
     },
+    {
+        name: "NexoScience",
+        university: "Gebze Technical University",
+        location: "Gebze, Türkiye",
+        website: "https://www.nexoscience.org/",
+        instagram: "https://www.instagram.com/nexo_science/",
+        description: "Student science community within the university's Molecular Biology and Genetics Club. It publishes the student magazines GENESIS and VALENCE and is starting NeuroTechX activities on campus."
+    },
 ];
