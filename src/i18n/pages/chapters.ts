@@ -16,6 +16,14 @@ export default bilingual(
     startTitle: 'Votre ville ne figure pas dans la liste?',
     startBody: 'Lisez le guide pour fonder une section, ou écrivez-nous pour corriger une fiche.',
     startLink: 'Fonder une section',
+    website: 'Site web',
+    contact: 'Écrire à la section',
+    editTitle: 'Vous animez une section?',
+    editBody:
+      "Vous pouvez mettre à jour la fiche de votre section vous-même : statut, description, liens, courriel et logo. Modifiez le fichier ci-dessous et proposez le changement; nous le relisons avant de le publier.",
+    codeStep1: '# 1. Modifiez ce fichier sur GitHub :',
+    codeStep2: '# 2. Ajoutez ou modifiez la fiche de votre section :',
+    editOnGithub: 'Modifier sur GitHub',
     back: '← Communauté',
   },
   {
@@ -33,6 +41,14 @@ export default bilingual(
     startTitle: "Don't see your city?",
     startBody: 'Read the guide to starting a chapter, or write to us to correct an entry.',
     startLink: 'Start a chapter',
+    website: 'Website',
+    contact: 'Email the chapter',
+    editTitle: 'Run a chapter?',
+    editBody:
+      'You can update your own chapter entry: status, description, links, contact email and logo. Edit the file below and propose the change; we review it before it goes live.',
+    codeStep1: '# 1. Edit this file on GitHub:',
+    codeStep2: '# 2. Add or update your chapter entry:',
+    editOnGithub: 'Edit on GitHub',
     back: '← Community',
   },
 );
