@@ -42,6 +42,9 @@ const FR_PLACES: [string, string][] = [
   [', Netherlands', ', Pays-Bas'],
   [', Germany', ', Allemagne'],
   ['Singapore', 'Singapour'],
+  [', Saudi Arabia', ', Arabie saoudite'],
+  ['Jeddah', 'Djeddah'],
+  [', Taiwan', ', Taïwan'],
 ];
 
 export function cityIn(city: string, lang: 'en' | 'fr'): string {
