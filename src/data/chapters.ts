@@ -85,7 +85,7 @@ export const CHAPTERS: Chapter[] = [
   },
 
   // ── Other chapters ──
-  { name: 'Barcelona', city: 'Barcelona', status: 'active', url: JOIN },
+  { name: 'Barcelona', city: 'Barcelona', status: 'inactive', url: JOIN },
   { name: 'Lyon', city: 'Lyon, France', status: 'soon', url: JOIN },
   { name: 'Amsterdam', city: 'Amsterdam, Netherlands', status: 'inactive', url: JOIN },
   { name: 'Munich', city: 'Munich, Germany', status: 'inactive', url: JOIN },
