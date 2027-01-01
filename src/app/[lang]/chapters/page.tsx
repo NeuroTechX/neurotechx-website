@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import { ArrowUpRight, Github, Globe, Instagram, Mail } from 'lucide-react';
+import { ArrowUpRight, CalendarDays, Github, Globe, Instagram, Mail, Twitter } from 'lucide-react';
 import Link from '@/components/LocaleLink';
 import PageHeader from '@/components/PageHeader';
 import { CHAPTERS, PAST_CHAPTERS, STATUS_COLOR, cityIn, type Chapter } from '@/lib/chapters';
@@ -37,10 +37,16 @@ export default async function ChaptersPage({ params }: PageProps<'/[lang]/chapte
                 <h3 className="text-lg font-bold leading-snug">{c.name}</h3>
             </div>
             {c.note && <p className="mb-4 text-sm text-muted-foreground">{(lang === 'fr' && c.fr?.note) || c.note}</p>}
-            {(c.website || c.github || c.instagram || c.email) && (
+            {(c.website || c.events || c.x || c.github || c.instagram || c.email) && (
                 <div className="mb-4 flex items-center gap-3">
                     {c.website && (
                         <a href={c.website} target="_blank" rel="noopener noreferrer" className={iconLink} title={t.website}><Globe size={18} /></a>
+                    )}
+                    {c.events && (
+                        <a href={c.events} target="_blank" rel="noopener noreferrer" className={iconLink} title={t.events}><CalendarDays size={18} /></a>
+                    )}
+                    {c.x && (
+                        <a href={c.x} target="_blank" rel="noopener noreferrer" className={iconLink} title="X"><Twitter size={18} /></a>
                     )}
                     {c.github && (
                         <a href={c.github} target="_blank" rel="noopener noreferrer" className={iconLink} title="GitHub"><Github size={18} /></a>

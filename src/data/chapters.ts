@@ -18,6 +18,8 @@ export type Chapter = {
   // Optional extras, shown as icons on the chapter's card on /chapters. Fill in what you have.
   logo?: string;       // path to a logo in public/images/chapters
   website?: string;
+  x?: string;          // X (Twitter) profile, when it is not already the primary link
+  events?: string;     // where the chapter lists its events (Luma, Meetup)
   github?: string;
   instagram?: string;
   email?: string;      // a public contact address for the chapter, not a personal one
@@ -45,12 +47,15 @@ export const CHAPTERS: Chapter[] = [
     name: 'NeuroTechX London', city: 'London · UK', status: 'active', featured: true,
     note: 'An active London chapter that also serves the wider UK community.',
     url: 'https://x.com/NeuroTechLDN', linkLabel: '@NeuroTechLDN', slack: '#_london',
+    events: 'https://www.meetup.com/neurotechldn/',
     fr: { note: 'Une section londonienne active qui rayonne dans tout le Royaume-Uni.' },
   },
   {
     name: 'Coglab', city: 'Paris', status: 'active', featured: true,
     note: 'NeuroTechX Paris — the Coglab community for cognitive science & neurotech.',
     url: 'https://coglab.fr/', linkLabel: 'coglab.fr', slack: '#_paris',
+    events: 'https://www.meetup.com/coglab/', x: 'https://x.com/SCogLab',
+    instagram: 'https://www.instagram.com/coglabparis/', github: 'https://github.com/SCogLab', email: 'contact@coglab.fr',
     fr: { note: 'NeuroTechX Paris — la communauté Coglab en sciences cognitives et en neurotech.' },
   },
   {
@@ -62,8 +67,8 @@ export const CHAPTERS: Chapter[] = [
   {
     name: 'NeuroTechMTL', city: 'Montreal', status: 'active', featured: true,
     note: 'Where NeuroTechX began.',
-    url: JOIN, linkLabel: 'Get involved', slack: '#_montreal',
-    fr: { note: 'Là où NeuroTechX est née.', linkLabel: 'Participer' },
+    url: 'https://x.com/NTXMontreal', linkLabel: '@NTXMontreal', slack: '#_montreal',
+    fr: { note: 'Là où NeuroTechX est née.' },
   },
   {
     name: 'NeuroTechX Houston', city: 'Houston', status: 'active', featured: true,
@@ -74,8 +79,8 @@ export const CHAPTERS: Chapter[] = [
   {
     name: 'NeuroTechX Salt Lake City', city: 'Salt Lake City', status: 'active', featured: true,
     note: 'The Utah community for neurotech and neuroengineering.',
-    url: JOIN, linkLabel: 'Get involved',
-    fr: { note: "La communauté de l'Utah en neurotech et en neuro-ingénierie.", linkLabel: 'Participer' },
+    url: 'https://luma.com/neurotechSLC', linkLabel: 'Events on Luma', x: 'https://x.com/NeuroTechSLC',
+    fr: { note: "La communauté de l'Utah en neurotech et en neuro-ingénierie.", linkLabel: 'Événements sur Luma' },
   },
   {
     name: 'NeuroTechX Berlin', city: 'Berlin', status: 'active', featured: true,
@@ -102,7 +107,7 @@ export const CHAPTERS: Chapter[] = [
 
   // ── Latin America ──
   { name: 'La Paz', city: 'La Paz, Bolivia', status: 'active', url: 'https://www.instagram.com/neurotechxbolivia/' },
-  { name: 'São Paulo', city: 'São Paulo, Brazil', status: 'active', url: 'https://www.instagram.com/ntxbrazil/' },
+  { name: 'São Paulo', city: 'São Paulo, Brazil', status: 'active', url: JOIN },
   { name: 'Buenos Aires', city: 'Buenos Aires, Argentina', status: 'active', url: 'https://x.com/neurotechba' },
 
   {
@@ -123,10 +128,10 @@ export const CHAPTERS: Chapter[] = [
   { name: 'Singapore', city: 'Singapore', status: 'inactive', url: JOIN },
 
   // ── NeuroTechX India ──
-  { name: 'NeuroTechX India · Bangalore', city: 'Bangalore, India', status: 'active', url: JOIN },
-  { name: 'NeuroTechX India · Kolkata', city: 'Kolkata, India', status: 'active', url: JOIN },
-  { name: 'NeuroTechX India · Mumbai', city: 'Mumbai, India', status: 'active', url: JOIN },
-  { name: 'NeuroTechX India · Chennai', city: 'Chennai, India', status: 'inactive', url: JOIN },
+  { name: 'NeuroTechX India · Bangalore', city: 'Bangalore, India', status: 'active', url: JOIN, instagram: 'https://www.instagram.com/neurotechx_india/', x: 'https://x.com/NeuroTech_India' },
+  { name: 'NeuroTechX India · Kolkata', city: 'Kolkata, India', status: 'active', url: JOIN, instagram: 'https://www.instagram.com/neurotechx_india/', x: 'https://x.com/NeuroTech_India' },
+  { name: 'NeuroTechX India · Mumbai', city: 'Mumbai, India', status: 'active', url: JOIN, instagram: 'https://www.instagram.com/neurotechx_india/', x: 'https://x.com/NeuroTech_India' },
+  { name: 'NeuroTechX India · Chennai', city: 'Chennai, India', status: 'inactive', url: JOIN, instagram: 'https://www.instagram.com/neurotechx_india/', x: 'https://x.com/NeuroTech_India' },
 
   // ── Australia (historical) ──
   { name: 'NeuroTechX Sydney', city: 'Sydney, Australia', status: 'inactive', url: JOIN },
