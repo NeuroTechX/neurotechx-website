@@ -17,6 +17,7 @@ export default bilingual(
     startBody: 'Lisez le guide pour fonder une section, ou écrivez-nous pour corriger une fiche.',
     startLink: 'Fonder une section',
     website: 'Site web',
+    events: 'Événements',
     contact: 'Écrire à la section',
     editTitle: 'Vous animez une section?',
     editBody:
@@ -42,6 +43,7 @@ export default bilingual(
     startBody: 'Read the guide to starting a chapter, or write to us to correct an entry.',
     startLink: 'Start a chapter',
     website: 'Website',
+    events: 'Events',
     contact: 'Email the chapter',
     editTitle: 'Run a chapter?',
     editBody:
