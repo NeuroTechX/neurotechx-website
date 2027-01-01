@@ -107,7 +107,7 @@ export const CHAPTERS: Chapter[] = [
 
   // ── Latin America ──
   { name: 'La Paz', city: 'La Paz, Bolivia', status: 'active', url: 'https://www.instagram.com/neurotechxbolivia/' },
-  { name: 'São Paulo', city: 'São Paulo, Brazil', status: 'active', url: JOIN },
+  { name: 'Brasília', city: 'Brasília, Brazil', status: 'active', url: 'https://www.instagram.com/neurotechxbsb/', x: 'https://x.com/NeuroTechXBSB' },
   { name: 'Buenos Aires', city: 'Buenos Aires, Argentina', status: 'active', url: 'https://x.com/neurotechba' },
 
   {
