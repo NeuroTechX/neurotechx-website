@@ -37,6 +37,12 @@
     "title": "Regulatory Affairs Lead",
     "employment": "Full-time",
     "location": "Singapore",
+    "addresses": [
+      {
+        "locality": "Singapore",
+        "country": "SG"
+      }
+    ],
     "remote": false,
     "regions": [
       "asia-pacific"
@@ -65,6 +71,12 @@
     "title": "TMS Technician",
     "employment": "Full-time",
     "location": "Singapore",
+    "addresses": [
+      {
+        "locality": "Singapore",
+        "country": "SG"
+      }
+    ],
     "remote": false,
     "regions": [
       "asia-pacific"
@@ -93,6 +105,13 @@
     "title": "Engineering Intern",
     "employment": "Internship",
     "location": "Pleasanton, CA",
+    "addresses": [
+      {
+        "locality": "Pleasanton",
+        "region": "CA",
+        "country": "US"
+      }
+    ],
     "remote": false,
     "regions": [
       "north-america"
@@ -118,6 +137,13 @@
     "title": "Implant Electronics & Systems Engineer",
     "employment": "Full-time, junior to senior",
     "location": "Houston, TX",
+    "addresses": [
+      {
+        "locality": "Houston",
+        "region": "TX",
+        "country": "US"
+      }
+    ],
     "remote": false,
     "regions": [
       "north-america"
@@ -148,6 +174,13 @@
     "title": "Research Coordinator, Human Neuroimaging & BCI",
     "employment": "Full-time",
     "location": "Waterloo, ON",
+    "addresses": [
+      {
+        "locality": "Waterloo",
+        "region": "ON",
+        "country": "CA"
+      }
+    ],
     "remote": false,
     "regions": [
       "north-america"
@@ -178,7 +211,20 @@
     "site": "https://www.kernel.com",
     "title": "Neurotech Operator",
     "employment": "Part-time, $20 to $25 per hour",
+    "salary": {
+      "currency": "USD",
+      "min": 20,
+      "max": 25,
+      "unit": "HOUR"
+    },
     "location": "Culver City, CA",
+    "addresses": [
+      {
+        "locality": "Culver City",
+        "region": "CA",
+        "country": "US"
+      }
+    ],
     "remote": false,
     "regions": [
       "north-america"
@@ -209,6 +255,13 @@
     "title": "Clinical Research Associate",
     "employment": "Full-time",
     "location": "Alameda, CA",
+    "addresses": [
+      {
+        "locality": "Alameda",
+        "region": "CA",
+        "country": "US"
+      }
+    ],
     "remote": false,
     "regions": [
       "north-america"
@@ -237,7 +290,25 @@
     "site": "https://www.precisionneuro.io",
     "title": "Senior Product Manager, Machine Learning",
     "employment": "Full-time, USD 170,000 to 195,000 a year",
+    "salary": {
+      "currency": "USD",
+      "min": 170000,
+      "max": 195000,
+      "unit": "YEAR"
+    },
     "location": "Santa Clara, CA or New York, NY",
+    "addresses": [
+      {
+        "locality": "Santa Clara",
+        "region": "CA",
+        "country": "US"
+      },
+      {
+        "locality": "New York",
+        "region": "NY",
+        "country": "US"
+      }
+    ],
     "remote": false,
     "regions": [
       "north-america"
@@ -266,7 +337,20 @@
     "site": "https://www.precisionneuro.io",
     "title": "ML Intern",
     "employment": "Internship, USD 28 to 30 per hour",
+    "salary": {
+      "currency": "USD",
+      "min": 28,
+      "max": 30,
+      "unit": "HOUR"
+    },
     "location": "New York, NY (hybrid)",
+    "addresses": [
+      {
+        "locality": "New York",
+        "region": "NY",
+        "country": "US"
+      }
+    ],
     "remote": false,
     "regions": [
       "north-america"
@@ -297,6 +381,13 @@
     "title": "Senior or Staff Electrical Engineer, Mixed-Signal and Low-Power Systems",
     "employment": "Full-time",
     "location": "Allston, MA",
+    "addresses": [
+      {
+        "locality": "Allston",
+        "region": "MA",
+        "country": "US"
+      }
+    ],
     "remote": false,
     "regions": [
       "north-america"
@@ -326,6 +417,13 @@
     "site": "https://niatherapeutics.com",
     "title": "Senior Manufacturing Engineer",
     "location": "Allston, MA",
+    "addresses": [
+      {
+        "locality": "Allston",
+        "region": "MA",
+        "country": "US"
+      }
+    ],
     "remote": false,
     "regions": [
       "north-america"
