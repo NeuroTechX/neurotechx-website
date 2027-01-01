@@ -26,6 +26,11 @@ export type PostedJob = {
   title: string;
   employment?: string;
   location: string;
+  // Where the role is based, for schema.org data only: city, region code and ISO country code,
+  // taken from `location`. One entry per place when the posting names more than one.
+  addresses?: { locality: string; region?: string; country: string }[];
+  // Pay range, for schema.org data only, and only where the posting states it.
+  salary?: { currency: string; min: number; max: number; unit: 'HOUR' | 'YEAR' };
   remote: boolean;
   regions: string[];
   topics: string[];

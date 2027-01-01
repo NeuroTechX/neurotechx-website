@@ -64,6 +64,22 @@ const EMPLOYMENT_TYPES: [RegExp, string][] = [
 
 const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
+// Structured addresses where the data has them, otherwise the location as written. Street address
+// and postal code are left out: postings do not give them.
+function jobLocation(job: PostedJob) {
+  if (!job.addresses?.length) return { '@type': 'Place', address: job.location };
+  const places = job.addresses.map((a) => ({
+    '@type': 'Place',
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: a.locality,
+      ...(a.region ? { addressRegion: a.region } : {}),
+      addressCountry: a.country,
+    },
+  }));
+  return places.length === 1 ? places[0] : places;
+}
+
 /** A role from src/data/posted-jobs.json. Job text is written in English. */
 export function jobPostingJsonLd(job: PostedJob, lang: Locale) {
   const requirements = job.requirements?.length
@@ -80,10 +96,17 @@ export function jobPostingJsonLd(job: PostedJob, lang: Locale) {
     inLanguage: 'en',
     url: absoluteUrl(`/jobs/posted/${job.id}`, lang),
     hiringOrganization: { '@type': 'Organization', name: job.company, ...(job.site ? { sameAs: job.site } : {}) },
-    ...(job.remote
-      ? { jobLocationType: 'TELECOMMUTE' }
-      : { jobLocation: { '@type': 'Place', address: job.location } }),
+    ...(job.remote ? { jobLocationType: 'TELECOMMUTE' } : { jobLocation: jobLocation(job) }),
     ...(employmentType ? { employmentType } : {}),
+    ...(job.salary
+      ? {
+          baseSalary: {
+            '@type': 'MonetaryAmount',
+            currency: job.salary.currency,
+            value: { '@type': 'QuantitativeValue', minValue: job.salary.min, maxValue: job.salary.max, unitText: job.salary.unit },
+          },
+        }
+      : {}),
   };
 }
 
