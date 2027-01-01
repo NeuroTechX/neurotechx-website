@@ -60,14 +60,14 @@ export const CHAPTERS: Chapter[] = [
   },
   {
     name: 'NeuroTechX Toronto', city: 'Toronto', status: 'active', featured: true,
-    note: 'The NeuroTechX community in Toronto.',
+    note: 'The NeuroTechX community in Toronto.', instagram: 'https://www.instagram.com/neurotechxto/',
     url: 'https://x.com/neurotechto', linkLabel: '@neurotechto', slack: '#_toronto',
     fr: { note: 'La communauté NeuroTechX de Toronto.' },
   },
   {
     name: 'NeuroTechMTL', city: 'Montreal', status: 'active', featured: true,
     note: 'Where NeuroTechX began.',
-    url: 'https://x.com/NTXMontreal', linkLabel: '@NTXMontreal', slack: '#_montreal',
+    url: 'https://x.com/NTXMontreal', linkLabel: '@NTXMontreal', instagram: 'https://www.instagram.com/neurotechmtl/', slack: '#_montreal',
     fr: { note: 'Là où NeuroTechX est née.' },
   },
   {
@@ -101,14 +101,14 @@ export const CHAPTERS: Chapter[] = [
   { name: 'Tel Aviv', city: 'Tel Aviv', status: 'active', url: 'https://x.com/neurotechtlv' },
   { name: 'Vancouver', city: 'Vancouver', status: 'restarting', url: 'https://x.com/neurotechvan' },
   { name: 'Waterloo', city: 'Waterloo', status: 'inactive', url: 'https://x.com/neurotechkw' },
-  { name: 'Lima', city: 'Lima', status: 'inactive', url: 'https://x.com/NeuroTechLIMA' },
+  { name: 'Lima', city: 'Lima', status: 'inactive', url: 'https://x.com/NeuroTechLIMA', instagram: 'https://www.instagram.com/neurotechx_lima/' },
   { name: 'Ottawa', city: 'Ottawa', status: 'inactive', url: 'https://x.com/neurotechott' },
   { name: 'Hamilton', city: 'Hamilton', status: 'inactive', url: 'https://x.com/NeuroTechHa' },
 
   // ── Latin America ──
   { name: 'La Paz', city: 'La Paz, Bolivia', status: 'active', url: 'https://www.instagram.com/neurotechxbolivia/' },
   { name: 'Brasília', city: 'Brasília, Brazil', status: 'active', url: 'https://www.instagram.com/neurotechxbsb/', x: 'https://x.com/NeuroTechXBSB' },
-  { name: 'Buenos Aires', city: 'Buenos Aires, Argentina', status: 'active', url: 'https://x.com/neurotechba' },
+  { name: 'Buenos Aires', city: 'Buenos Aires, Argentina', status: 'active', url: 'https://x.com/neurotechba', instagram: 'https://www.instagram.com/neurotechxba/' },
 
   {
     name: 'Montevideo', city: 'Montevideo, Uruguay', status: 'inactive', url: JOIN,
