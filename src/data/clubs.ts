@@ -28,13 +28,6 @@ export const studentClubs: StudentClub[] = [
     },
     // Add your club here via PR!
     {
-        name: "MINT (Michigan NeuroTech)",
-        university: "University of Michigan",
-        location: "Ann Arbor, MI",
-        website: "https://mint.engin.umich.edu/",
-        description: "Michigan's premier neurotechnology student design team."
-    },
-    {
         name: "Polycortex",
         university: "Polytechnique Montréal",
         location: "Montréal, QC",
