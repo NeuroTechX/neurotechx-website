@@ -213,4 +213,21 @@ export const studentClubs: StudentClub[] = [
         email: "neurotech-org@ncsu.edu",
         description: "Student club dedicated to educating students about neurotechnology, building hands-on projects and serving its campus and community. Projects include a Pong neurotechnology demo and low-cost Arduino communication switches for children at Hilltop Home, and the club hosted a BR41N.IO hackathon in April 2026."
     },
+    {
+        name: "CompNeuroSociety",
+        university: "Florida State University",
+        location: "Tallahassee, FL",
+        website: "https://compneurosociety.com/",
+        instagram: "https://www.instagram.com/compneurosocietyfsu/",
+        description: "FSU's computational neuroscience student organization. It runs free workshops, journal clubs and semester-long research projects for undergraduate and graduate students in every major, with no experience needed."
+    },
+    {
+        name: "Purdue IEEE Systems, Man, and Cybernetics (SMC)",
+        university: "Purdue University",
+        location: "West Lafayette, IN",
+        website: "https://www.purdueieee.org/committee/smc",
+        instagram: "https://www.instagram.com/purdue.ieee.smc",
+        email: "smc@purdueieee.org",
+        description: "Purdue IEEE committee, formerly the Neurotech Committee, developing EEG-based brain-computer interfaces for nervous system injury recovery. Members are building a 128-electrode EEG and using machine learning to turn neural signals into speech."
+    },
 ];
