@@ -230,4 +230,143 @@ export const studentClubs: StudentClub[] = [
         email: "smc@purdueieee.org",
         description: "Purdue IEEE committee, formerly the Neurotech Committee, developing EEG-based brain-computer interfaces for nervous system injury recovery. Members are building a 128-electrode EEG and using machine learning to turn neural signals into speech."
     },
+    {
+        name: "Neurotech Leuven",
+        university: "KU Leuven",
+        location: "Leuven, Belgium",
+        website: "https://www.ntxl.org/",
+        github: "https://github.com/NeuroTech-Leuven",
+        instagram: "https://www.instagram.com/neurotechleuven/",
+        email: "hq@ntxl.org",
+        description: "Community of students, researchers and professionals organising events and student projects that combine neuroscience with engineering, medical technology and computer science. Projects include a brain-computer interface, vibrotactile stimulation for Parkinson's and ultrasound neuromodulation."
+    },
+    {
+        name: "Neurotech@Davis",
+        university: "University of California, Davis",
+        location: "Davis, CA",
+        website: "https://neurotechdavis.com/",
+        github: "https://github.com/Neurotech-Davis",
+        instagram: "https://www.instagram.com/neurotechdavis/",
+        email: "davisneurotech@gmail.com",
+        description: "Student group focused on brain-computer interfaces and neurotechnology, with projects, research, education, consulting and publications divisions."
+    },
+    {
+        name: "Triton NeuroTech",
+        university: "University of California, San Diego",
+        location: "La Jolla, CA",
+        website: "https://tritonneurotech.com/",
+        github: "https://github.com/Triton-Neurotech",
+        instagram: "https://www.instagram.com/tritonneurotech/",
+        email: "hello@tritonneurotech.com",
+        description: "Student club building brain-computer interfaces, decoding EEG and EMG, and doing neurotech research. Open to all majors, with project teams, Saturday workdays and fall bootcamps."
+    },
+    {
+        name: "MIND",
+        university: "University of Calgary",
+        location: "Calgary, AB",
+        website: "https://minduofc.ca/",
+        github: "https://github.com/minduofc",
+        instagram: "https://www.instagram.com/mind.uofc/",
+        email: "uofc.mind@gmail.com",
+        description: "Mechatronics Integration of Neural Dynamics, a club founded in 2024 that focuses on brain-computer interfaces and assistive technologies for people with neuromuscular disabilities. Projects include a brain-controlled car, a custom EEG/EMG board and an exoskeleton arm."
+    },
+    {
+        name: "Neurotech UCB",
+        university: "Universidad Católica Boliviana \"San Pablo\"",
+        location: "La Paz, Bolivia",
+        website: "https://ntxucb.github.io/",
+        github: "https://github.com/ntxucb",
+        instagram: "https://www.instagram.com/neurotechucb/",
+        description: "Student neurotechnology initiative working on neuroscience problems with a technological, data-oriented approach and training others. It runs a Brain Awareness Week programme and EEG projects."
+    },
+    {
+        name: "SURGE NeuroTech Club",
+        university: "Dalhousie University",
+        location: "Halifax, NS",
+        website: "https://surge-neurotech-club.github.io/",
+        github: "https://github.com/SURGE-NeuroTech-Club",
+        email: "NeuroTechClub@dal.ca",
+        description: "Community of neuro-enthusiasts exploring and innovating in neurotechnology, with free drop-in meetings, tutorials and a neuro-hackathon. Open to any level of neuroscience or coding experience."
+    },
+    {
+        name: "WATOLINK",
+        university: "University of Waterloo",
+        location: "Waterloo, ON",
+        website: "https://www.watolink.ca/",
+        github: "https://github.com/WATOLINK",
+        instagram: "https://www.instagram.com/watolink_uw/",
+        email: "business.watolink@gmail.com",
+        description: "Student design team building EEG-based brain-computer interface applications, with BCI Wheelchair and BCI Gaming sub-teams. Winner of the 2022 NeuroTechX Student Clubs Competition."
+    },
+    {
+        name: "Synaptech",
+        university: "University of Washington",
+        location: "Seattle, WA",
+        website: "https://synaptechuw.org/",
+        github: "https://github.com/synaptech-uw",
+        instagram: "https://www.instagram.com/uwsynaptech/",
+        email: "synaptechuw@gmail.com",
+        description: "UW's neuroengineering student organization, open to all majors. Weekly meetings with hands-on mini projects and guest speakers, student project groups and EEG/EMG hardware lending."
+    },
+    {
+        name: "neuroTUM",
+        university: "Technical University of Munich",
+        location: "Munich, Germany",
+        website: "https://neurotum.com/",
+        github: "https://github.com/neuroTUM",
+        instagram: "https://www.instagram.com/neuro.tum/",
+        email: "team@neurotum.com",
+        description: "Student club at the intersection of neuroscience, electrical engineering and robotics. Projects include brain-controlled robotic arms for the Cybathlon, games controlled by neural signals and EEG devices."
+    },
+    {
+        name: "UBC MINT",
+        university: "University of British Columbia",
+        location: "Vancouver, BC",
+        website: "https://ubcmint.github.io/",
+        github: "https://github.com/UBCMint",
+        instagram: "https://www.instagram.com/ubcmint",
+        email: "mintbestubc@gmail.com",
+        description: "Multifaceted Innovation in NeuroTechnology, an undergraduate neurotech design team within the UBC Biomedical Engineering Student Team. Current projects include open-source tools for managing brain-signal data and a neurorobot."
+    },
+    {
+        name: "Brainstorm BGU",
+        university: "Ben-Gurion University of the Negev",
+        location: "Be'er Sheva, Israel",
+        website: "https://www.brainstormil.com/bgu",
+        instagram: "https://www.instagram.com/brainstormbgu/",
+        description: "The first Brainstorm chapter in Israel, started in 2018 by students in the Cognitive and Brain Science Department. It runs the annual BrainGurion hackathon."
+    },
+    {
+        name: "Neurotech @ Vanderbilt",
+        university: "Vanderbilt University",
+        location: "Nashville, TN",
+        website: "https://anchorlink.vanderbilt.edu/organization/vandyneurotech",
+        instagram: "https://www.instagram.com/vandyneurotech/",
+        description: "Gives students hands-on experience in neurotechnology and neuroengineering. Members are designing and building an EEG-controlled assistive feeding arm, and the club hosts guest lectures from academia and industry."
+    },
+    {
+        name: "NeurAlbertaTech",
+        university: "University of Alberta",
+        location: "Edmonton, AB",
+        website: "https://www.nat.ltd/",
+        github: "https://github.com/neuralbertatech",
+        instagram: "https://www.instagram.com/nat.ualberta/",
+        email: "team@neuralberta.tech",
+        description: "University of Alberta student chapter of the Network for Applied Technology (NAT). It supports neurotech project teams, workshops and networking, and NAT runs the annual natHacks hackathon."
+    },
+    {
+        name: "NeuroTech@UMD",
+        university: "University of Maryland",
+        location: "College Park, MD",
+        website: "https://terplink.umd.edu/organization/neurotech",
+        github: "https://github.com/NeuroTech-UMD",
+        description: "Student organization focused on neurotechnologies such as brain-computer interfaces, with weekly workshops and general body meetings."
+    },
+    {
+        name: "Wavesense",
+        university: "Tecnológico de Monterrey, Campus Guadalajara",
+        location: "Zapopan, Mexico",
+        instagram: "https://www.instagram.com/wavesense_gdl/",
+        description: "Student group focused on neurotechnology, using brain signals through brain-computer interfaces for project development. It has hosted the BR41N.IO hackathon on campus."
+    },
 ];
