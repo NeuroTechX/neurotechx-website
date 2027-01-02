@@ -204,4 +204,13 @@ export const studentClubs: StudentClub[] = [
         instagram: "https://www.instagram.com/nexo_science/",
         description: "Student science community within the university's Molecular Biology and Genetics Club. It publishes the student magazines GENESIS and VALENCE and is starting NeuroTechX activities on campus."
     },
+    {
+        name: "Neurotech at NC State",
+        university: "North Carolina State University",
+        location: "Raleigh, NC",
+        website: "https://ncsuneurotech.org/",
+        instagram: "https://www.instagram.com/neurotech.ncsu/",
+        email: "neurotech-org@ncsu.edu",
+        description: "Student club dedicated to educating students about neurotechnology, building hands-on projects and serving its campus and community. Projects include a Pong neurotechnology demo and low-cost Arduino communication switches for children at Hilltop Home, and the club hosted a BR41N.IO hackathon in April 2026."
+    },
 ];
